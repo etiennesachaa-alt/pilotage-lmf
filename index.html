@@ -246,6 +246,13 @@ body.gated header .ticker,body.gated nav.tabs,body.gated .who{display:none}
 .stk{display:flex;height:16px;border-radius:8px;overflow:hidden;margin:14px 0 8px;gap:2px}.stk i{display:block;height:100%}
 .stl{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--ink2)}.stl span{display:flex;align-items:center;gap:6px}.stl i{width:10px;height:10px;border-radius:3px;display:block}.stl b{font-weight:700;color:var(--ink)}
 .seg.sm button{padding:6px 10px;font-size:12px}
+.appicon{width:96px;height:96px;border-radius:22px;align-self:center;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+.gate h1.inh{font-size:24px;margin:4px 0 0;text-align:center}
+.steps{list-style:none;padding:0;margin:8px 0 0;display:flex;flex-direction:column;gap:10px;text-align:left}
+.steps li{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.steps li>span{flex:0 0 32px;height:32px;border-radius:50%;background:var(--bx);color:#EDEAE4;display:flex;align-items:center;justify-content:center;font-family:var(--cond);font-weight:700;font-size:17px}
+.steps svg{width:20px;height:20px;vertical-align:-4px;fill:none;stroke:currentColor;stroke-width:1.9}
+.steps small{color:var(--ink3)}
 .gm.err:empty{display:none}
 .gform{display:flex;flex-direction:column;gap:8px;text-align:left}
 .gform label{font-size:13px;color:var(--ink2);font-weight:600;margin-top:4px}
@@ -822,34 +829,44 @@ const fv=id=>{const e=document.getElementById(id);return e?e.value:''};
 function gmsg(t){const m=document.getElementById('gmsg');if(m)m.textContent=t}
 const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const installed=()=>navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;
-function installCard(){if(installed()||!isIOS)return'';let off=false;try{off=sessionStorage.getItem('lmf-noinstall')}catch(_){}if(off)return'';
-  return `<div class="inst"><b>Installe l'appli sur ton iPhone</b><ol><li>Touche le bouton Partager <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg></li><li>Choisis « Sur l'écran d'accueil »</li><li>Ouvre l'icône LMF et connecte-toi</li></ol><a href="#" data-act="noInstall">Continuer dans Safari</a></div>`}
-ACT.noInstall=t=>{try{sessionStorage.setItem('lmf-noinstall','1')}catch(_){}const c=t.closest('.inst');if(c)c.remove()};
+const inApp=/FBAN|FBAV|Instagram|WhatsApp|Line\/|Snapchat|Telegram|GSA\//i.test(navigator.userAgent)||(isIOS&&!/Safari\//.test(navigator.userAgent));
+const SHARE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg>';
+function needInstall(){if(installed()||!isIOS)return false;try{return !sessionStorage.getItem('lmf-noinstall')}catch(_){return true}}
+function vInstall(){gate(`<img class="appicon" src="icon-180.png" alt="">
+  <h1 class="inh">Mets LMF sur ton iPhone</h1>
+  ${inApp?`<p class="gm">Ouvre d'abord ce lien dans <b>Safari</b> (depuis WhatsApp ou Mail, l'icône ne peut pas être ajoutée).</p><button class="btn pri full" data-act="copyLink">Copier le lien</button>`
+  :`<p class="gm">Trois touches, une seule fois. Ensuite tu ouvres l'appli comme les autres.</p>
+  <ol class="steps"><li><span>1</span><div>Touche <b>Partager</b> ${SHARE}<br><small>en bas de Safari (ou ••• puis Partager)</small></div></li>
+  <li><span>2</span><div>Choisis <b>Sur l'écran d'accueil</b> ⊞</div></li><li><span>3</span><div>Touche <b>Ajouter</b>, puis ouvre l'icône <b>LMF</b></div></li></ol>`}
+  <p class="gm small" style="margin-top:18px"><a href="#" data-act="noInstall">Continuer sans installer</a></p>`)}
+ACT.noInstall=()=>{try{sessionStorage.setItem('lmf-noinstall','1')}catch(_){}lastMail()?vLogin():vSignup()};
+ACT.copyLink=async()=>{try{await navigator.clipboard.writeText(location.origin+location.pathname);toast('Lien copié')}catch(_){toast('Copie impossible')}};
 function lastMail(){try{return localStorage.getItem('lmf-mail')||''}catch(_){return''}}
-function vLogin(){gate(`${installCard()}<form class="gform" data-auth="login">
+function vLogin(){gate(`<form class="gform" data-auth="login">
   <label for="g_mail">Adresse e-mail</label><input id="g_mail" name="email" type="email" class="gin2" autocomplete="username" autocapitalize="none" spellcheck="false" value="${esc(lastMail())}">
   <label for="g_pw">Mot de passe</label><input id="g_pw" name="password" type="password" class="gin2" autocomplete="current-password">
   <button type="submit" class="btn pri full">Se connecter</button></form><p class="gm err" id="gmsg" role="status"></p>
-  <button class="btn full" data-act="toSignup">Créer un compte</button>
+  <button class="btn full" data-act="toSignup">Première fois ? Créer mon compte</button>
   <p class="gm small"><a href="#" data-act="forgot">Mot de passe oublié ?</a></p>`)}
-function vSignup(){gate(`<p class="gm">Créer mon compte</p><form class="gform" data-auth="signup">
+function vSignup(pre){gate(`<p class="gm"><b>Première fois ? Crée ton compte.</b></p><form class="gform" data-auth="signup">
   <label for="g_nom">Prénom</label><input id="g_nom" name="given-name" class="gin2" autocomplete="given-name">
-  <label for="g_mail">Adresse e-mail</label><input id="g_mail" name="email" type="email" class="gin2" autocomplete="username" autocapitalize="none" spellcheck="false">
+  <label for="g_mail">Adresse e-mail</label><input id="g_mail" name="email" type="email" class="gin2" autocomplete="username" autocapitalize="none" spellcheck="false" value="${esc(pre||'')}">
   <label for="g_pw">Mot de passe (8 caractères minimum)</label><input id="g_pw" name="new-password" type="password" class="gin2" autocomplete="new-password" minlength="8">
   <button type="submit" class="btn pri full">Créer mon compte</button></form><p class="gm err" id="gmsg" role="status"></p>
-  <p class="gm small">Déjà un compte ? <a href="#" data-act="toLogin">Se connecter</a></p>`)}
+  <button class="btn full" data-act="toLogin">J'ai déjà un compte</button>`)}
 function vWait(){gate(`<p class="gm"><b>Ta demande est envoyée.</b><br>Sacha doit l'accepter. Tu entreras ensuite automatiquement.</p>
   <button class="btn pri full" data-act="recheck">Vérifier maintenant</button><p class="gm err" id="gmsg" role="status"></p><p class="gm small"><a href="#" data-act="logout">Changer de compte</a></p>`);
   clearTimeout(NET.wt);NET.wt=setTimeout(()=>enter(true),12000)}
-ACT.recheck=()=>enter();ACT.toSignup=()=>vSignup();ACT.toLogin=()=>vLogin();
+ACT.recheck=()=>enter();ACT.toSignup=()=>vSignup(fv('g_mail').trim().toLowerCase());ACT.toLogin=()=>vLogin();
 ACT.forgot=()=>gmsg('Demande à Sacha : il te donne un mot de passe provisoire depuis l\'appli.');
 async function doLogin(){const mail=fv('g_mail').trim().toLowerCase(),pw=fv('g_pw');if(!mail||!pw){gmsg('Remplis les deux champs.');return}gmsg('Connexion…');
-  const r=await NET.sb.auth.signInWithPassword({email:mail,password:pw});if(r.error){gmsg(/invalid/i.test(r.error.message)?'E-mail ou mot de passe incorrect.':'Connexion impossible. Vérifie ta connexion internet.');return}
+  const r=await NET.sb.auth.signInWithPassword({email:mail,password:pw});if(r.error){gmsg(/invalid/i.test(r.error.message)?'E-mail ou mot de passe incorrect. Si tu n\'as pas encore de compte, touche « Créer mon compte » ci-dessous.':'Connexion impossible. Vérifie ta connexion internet.');return}
   try{localStorage.setItem('lmf-mail',mail)}catch(_){}enter()}
 async function doSignup(){const nom=fv('g_nom').trim(),mail=fv('g_mail').trim().toLowerCase(),pw=fv('g_pw');
   if(!nom||!mail||!pw){gmsg('Remplis les trois champs.');return}if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)){gmsg('Adresse e-mail incorrecte.');return}if(pw.length<8){gmsg('Mot de passe : 8 caractères minimum.');return}
   gmsg('Création…');const r=await NET.sb.auth.signUp({email:mail,password:pw,options:{data:{nom}}});
-  if(r.error){gmsg(/already|registered|exists/i.test(r.error.message)?'Un compte existe déjà avec cet e-mail : connecte-toi.':/password/i.test(r.error.message)?'Mot de passe refusé : choisis-en un plus long.':'Création impossible : '+r.error.message);return}
+  if(r.error&&/already|registered|exists/i.test(r.error.message)){const s2=await NET.sb.auth.signInWithPassword({email:mail,password:pw});if(!s2.error){try{localStorage.setItem('lmf-mail',mail)}catch(_){}enter();return}gmsg('Un compte existe déjà avec cet e-mail, avec un autre mot de passe.');return}
+  if(r.error){gmsg(/password/i.test(r.error.message)?'Mot de passe refusé : choisis-en un plus long.':'Création impossible : '+r.error.message);return}
   try{localStorage.setItem('lmf-mail',mail)}catch(_){}
   if(!r.data.session){const s=await NET.sb.auth.signInWithPassword({email:mail,password:pw});if(s.error){gmsg('Compte créé, reconnecte-toi.');return}}enter()}
 document.addEventListener('submit',e=>{const f=e.target.closest('form[data-auth]');if(!f)return;e.preventDefault();(f.dataset.auth==='login'?doLogin:doSignup)()});
@@ -906,7 +923,7 @@ async function live(){const sb=NET.sb;if(NET.chDb)return;NET.chDb=1;try{await sb
   document.addEventListener('visibilitychange',async()=>{if(document.visibilityState==='visible'&&NET&&!FLUSHING&&!PEND.edits.size){try{await loadAll();applyShared();softRender()}catch(_){}}})}
 async function bootOnline(){const C=window.LMF_CFG;if(!C||!window.supabase){gate('<p class="gm">Configuration manquante.</p>');return}
   NET={sb:window.supabase.createClient(C.url,C.key,{auth:{persistSession:true,autoRefreshToken:true}}),uid:null,nom:'',owner:false,ro:false,dlcap:null};
-  const s=(await NET.sb.auth.getSession()).data.session;if(s)enter();else vLogin()}
+  const s=(await NET.sb.auth.getSession()).data.session;if(s)enter();else if(needInstall())vInstall();else if(lastMail())vLogin();else vSignup()}
 if(ONLINE_BUILD&&'serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 async function boot(){
   if(ONLINE_BUILD){bootOnline();return}
