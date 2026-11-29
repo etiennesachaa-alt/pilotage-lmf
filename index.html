@@ -130,7 +130,7 @@ tr.tot td{font-weight:500;color:var(--ink)}
 .casc .rowf{padding:10px 0}
 .casc .rowf.sum{font-weight:500}
 .casc .v{font-variant-numeric:tabular-nums;white-space:nowrap}
-.alert{border-left:2px solid var(--ink3);background:var(--soft);padding:12px 14px;font-size:14px;display:flex;gap:10px;align-items:flex-start;font-weight:400;border-radius:0 var(--r) var(--r) 0}
+.alert{border:1px solid var(--line2);background:var(--soft);padding:12px 14px;font-size:14px;display:flex;gap:10px;align-items:flex-start;font-weight:400;border-radius:8px}
 .alert b{font-weight:500}
 .alert.w{border-color:var(--warn);background:var(--warnbg)} .alert.b{border-color:var(--bxt);background:rgba(90,36,48,.07)} .alert.i{border-color:var(--ink3)}
 .alert .ic{font-family:var(--serif);font-style:italic;font-size:18px;line-height:1}
@@ -289,10 +289,49 @@ button,.it,nav{-webkit-user-select:none;user-select:none;touch-action:manipulati
 .dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin:2px 1px 0}.lgd{display:flex;flex-wrap:wrap;gap:10px;font-size:11px;color:var(--ink3);margin:8px 0}.lgd i,.stl i.loc,.stl i.abo,.stl i.cou,.stl i.tou,.stl i.blo{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
 .pdet{border:1.5px solid var(--bx);margin:10px 0}.duo2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
 .stt{display:inline-block;color:#fff;font:600 10.5px var(--sans);padding:3px 7px;border-radius:999px;white-space:nowrap}
-.tbl{width:100%;border-collapse:collapse;font-size:13px}.tbl td,.tbl th{padding:6px 4px;border-top:1px solid var(--line);text-align:left;vertical-align:middle}.tbl th{font-weight:600;color:var(--ink3);font-size:11.5px;border-top:0}.tbl .n{text-align:right;white-space:nowrap}.tbl.dl{min-width:470px}.pv{margin:0 0 12px}.pvs{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}.pvs.z{overflow:auto;-webkit-overflow-scrolling:touch;max-height:70vh}.pvi{position:relative;width:100%}.pvs.z .pvi{width:300%;max-width:1800px}.pvi img{display:block;width:100%;height:auto}.pin{position:absolute;transform:translate(-50%,-50%);width:20px;height:20px;border-radius:50%;border:2px solid #fff;color:#fff;font:700 10px/16px var(--sans);padding:0;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,.35);cursor:pointer}.pvs.z .pin{width:26px;height:26px;font-size:12px;line-height:22px}.pin.on{outline:3px solid var(--ink);z-index:2}.pvb{display:flex;align-items:center;gap:10px;margin:8px 0}.pvc{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}.pvc>div{flex:1}.pvc .sq{margin-top:4px}.pvl{display:flex;flex-wrap:wrap;gap:6px}.pvl button{display:flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);border-radius:20px;padding:4px 10px 4px 4px;font:500 12px var(--sans);color:var(--ink);cursor:pointer}.pvl button.on{border-color:var(--ink)}.pvl i{width:18px;height:18px;border-radius:50%;color:#fff;font:700 10px/18px var(--sans);font-style:normal;text-align:center}.pvl span{color:var(--ink3)}.tbl.xh,.tbl.xl{font-size:12px}.tbl.xh td,.tbl.xl td,.tbl.xh th,.tbl.xl th{padding:5px 2px}.tbl.xh input{width:54px;padding-left:3px;padding-right:3px;font-size:13px}@media(max-width:420px){.card.calw{padding-left:10px;padding-right:10px}}.tbl.xh td:first-child{font-size:12.5px;line-height:1.3}.tbl.xh .fld{justify-content:flex-end}.tbl.wk7 input{width:36px}.tbl.wk7 td,.tbl.wk7 th{padding:4px 1px}.tbl.xl td:first-child{min-width:96px}.tbl.dl input{width:100%;min-width:0}.tbl.dl td:first-child{min-width:150px}.tbl.dl td:nth-child(2),.tbl.dl td:nth-child(3){width:58px}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}.tbl td,.tbl th{padding:6px 4px;border-top:1px solid var(--line);text-align:left;vertical-align:middle}.tbl th{font-weight:600;color:var(--ink3);font-size:11.5px;border-top:0}.tbl .n{text-align:right;white-space:nowrap}.tbl.dl{min-width:470px}.ptabs button.on{background:var(--pc)!important;border-color:var(--pc)!important;color:var(--pci,#fff)!important}.kps{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:4px 0 14px}.kps .kp{padding:12px}.kps .kp .v{font-size:26px}.kps .kp.kok .v{color:var(--ok)}.kps .kp.kko .v{color:var(--bad)}@media(max-width:520px){.kps{grid-template-columns:1fr 1fr}.kps .kp:last-child:nth-child(odd){grid-column:1/-1}}.bksim{display:inline-block;font:600 10.5px var(--cond);letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);border:1px solid var(--line);border-radius:3px;padding:4px 8px;margin:0 0 10px;background:var(--card)}.bkn{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin:2px 0 10px}.bkn1{display:flex;align-items:center;gap:6px;flex:1;min-width:250px}.bkn2{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.bkdt{position:relative;flex:1;text-align:center;cursor:pointer}.bkdt b{font:600 17px var(--serif);display:block;padding:6px 0}.bkdt input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}.bkfill{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 12px;margin-bottom:12px}.bkfill>div:first-child{font-size:13px}.bkfill b{font-weight:700}.bkbar{position:relative;height:6px;background:var(--soft);border-radius:3px;margin:8px 0 6px}.bkbar i{position:absolute;left:0;top:0;bottom:0;border-radius:3px}.bkbar em{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--ink)}.bkw{overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity;scroll-padding-left:54px;padding:0 0 4px}.bk{display:grid;column-gap:4px;position:relative;min-width:100%;width:max-content}.bkb,.bkf{position:relative;z-index:1}.bkh0,.bkt{position:sticky;left:0;z-index:3;background:var(--bg)}.bkh{scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;align-items:center;font:600 11px var(--cond);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);border-bottom:1px solid var(--line)}.bkh small{font:500 10.5px var(--sans);letter-spacing:0;text-transform:none;color:var(--ink3)}.bkh.tdy b{background:var(--ink);color:var(--k);padding:1px 6px;border-radius:3px}.bkt{font:600 11px var(--cond);letter-spacing:.04em;color:var(--ink3);padding-top:4px;text-align:right;padding-right:6px}.bkt.hp{color:var(--ink)}.bkt.hp::after{content:'';display:block;width:4px;height:4px;border-radius:50%;background:var(--ink);margin:3px 0 0 auto}.bkf{border:1px dashed var(--line);background:transparent;border-radius:5px;cursor:pointer;color:var(--ink3);font-size:18px;font-weight:300;padding:0}.bkf span{opacity:0;transition:opacity .12s}.bkf:hover span,.bkf:focus-visible span{opacity:1}.bkf.hp{background:var(--card);border-color:var(--line)}.bkb{border:0;border-radius:5px;text-align:left;padding:5px 7px;cursor:pointer;display:flex;flex-direction:column;justify-content:center;overflow:hidden;position:relative;min-width:0}.bkb b{font:600 12px/1.15 var(--sans);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.bkb span{font:500 10.5px/1.2 var(--sans);opacity:.85;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.bkb.cont b{font-weight:500;opacity:.8}.bkb.blo,.bklg i.blo{background:repeating-linear-gradient(45deg,#C9C4BA 0 4px,#E3DFD7 4px 8px);color:var(--ink2)}.bkb.sel,.bkf.sel{outline:2px solid var(--ink);outline-offset:1px}.bkb:focus-visible,.bkf:focus-visible{outline:2px solid var(--ink);outline-offset:1px}.bkcap{position:absolute;right:5px;top:4px;font:600 10px var(--cond)}.bknow{position:absolute;left:44px;right:0;height:0;border-top:2px solid #C8372D;z-index:4;pointer-events:none}.bknow span{position:absolute;left:-44px;top:-9px;background:#C8372D;color:#fff;font:600 10px var(--cond);padding:2px 4px;border-radius:3px}button.bkli{width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);font:inherit;color:inherit;cursor:pointer;display:flex;align-items:center}button.bkli:first-child{border-top:0}button.bkli:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}.rsw{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;align-items:start}@media(max-width:900px){.rsw{grid-template-columns:1fr}}.rsp{min-width:0}.rszb{display:flex;align-items:center;gap:6px;margin-bottom:6px}.rsplan{overflow:auto;-webkit-overflow-scrolling:touch;background:var(--card);border:1px solid var(--line);border-radius:8px;max-height:78vh;touch-action:pan-x pan-y}.rsplan svg{display:block;margin:0 auto;max-width:none;height:auto}.rstab{cursor:pointer;outline:none}.rstab:focus-visible rect:nth-last-of-type(1),.rstab:focus-visible>rect{stroke:#0E0E0D;stroke-width:2.5}.rsh select{font:600 13px var(--sans);padding:6px 8px;border:1px solid var(--line);border-radius:4px;background:var(--card)}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.rsl{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}.rslh{padding:10px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:8px;font-size:13px}.rslh input{font:400 14px var(--sans);padding:8px 10px;border:1px solid var(--line);border-radius:4px;background:var(--k)}.rsli{max-height:70vh;overflow:auto}.rsi{display:grid;grid-template-columns:44px 1fr auto auto;gap:4px 8px;align-items:center;width:100%;text-align:left;background:none;border:0;border-top:1px solid var(--line);padding:9px 10px;font:inherit;color:inherit;cursor:pointer}.rsi:first-child{border-top:0}.rsi:hover,.rsi:focus-visible{background:var(--soft)}.rsi.now{box-shadow:inset 3px 0 0 #6E7342}.rstm{font:600 13px var(--cond);letter-spacing:.04em}.rsn{font-weight:600;font-size:13.5px;min-width:0;overflow:hidden;text-overflow:ellipsis}.rsn small{display:block;font-weight:400;font-size:11px;color:var(--ink3)}.rsc{font-size:12px;color:var(--ink2)}.rstb{font:600 11px var(--cond);background:var(--soft);padding:2px 6px;border-radius:3px}.rsi .tag,.rsf{grid-column:2/-1;justify-self:start}.rsf{font-size:10.5px;color:var(--ink3)}.rstags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}.rstag{border:1px solid var(--line);background:var(--card);border-radius:14px;padding:5px 10px;font:500 12.5px var(--sans);color:var(--ink);cursor:pointer}.rstag.on{background:#6E7342;border-color:#6E7342;color:#fff}.rstag.fixed{cursor:default}.rsnt{display:flex;gap:6px;margin-top:6px}.rsnt input{flex:1;min-width:0;font:400 14px var(--sans);padding:7px 9px;border:1px solid var(--line);border-radius:4px;background:var(--card)}.rshist{background:var(--soft);border-radius:6px;padding:8px 10px;font-size:12.5px;margin:8px 0;display:flex;flex-direction:column;gap:2px}.rsbars{display:flex;align-items:flex-end;gap:3px;height:140px;padding-bottom:16px}.rsb{flex:1;position:relative;height:100%;display:flex;flex-direction:column-reverse}.rsb i{display:block;width:100%}.rsb i.m{background:#6E7342}.rsb i.s{background:#B5B9A0;border-radius:2px 2px 0 0}.rsb em{position:absolute;left:-1px;right:-1px;height:2px;background:var(--ink)}.rsb span{position:absolute;bottom:-16px;left:0;right:0;text-align:center;font-size:9.5px;color:var(--ink3)}.bklg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--ink2);margin:10px 0}.bklg span{display:inline-flex;align-items:center;gap:6px}.bklg i{width:14px;height:14px;border-radius:3px;display:inline-block}.bklg i.lib{border:1px dashed var(--line);background:transparent}.bklg i.lhp{border:1px dashed var(--line);background:var(--card)}.bkres{border-collapse:separate;border-spacing:3px;width:100%;min-width:420px}.bkres th{font:600 10.5px var(--cond);letter-spacing:.08em;text-transform:uppercase;color:var(--ink3);text-align:center}.bkres th[scope=row]{text-align:left;white-space:nowrap;padding-right:6px}.bkres th.tdy{color:var(--ink)}.bkres button{width:100%;height:34px;border:1px solid var(--line);border-radius:5px;font:600 11px var(--sans);cursor:pointer}.bkmo{border-collapse:separate;border-spacing:3px;width:100%;table-layout:fixed}.bkmo th{font:600 10px var(--cond);letter-spacing:.08em;text-transform:uppercase;color:var(--ink3)}.bkmo button{width:100%;min-height:62px;border:1px solid var(--line);background:var(--card);border-radius:5px;text-align:left;vertical-align:top;padding:4px;cursor:pointer;display:flex;flex-direction:column;gap:2px;font-size:11px}.bkmo button.tdy{border-color:var(--ink)}.bkmo td.e{border:0}.shbg{position:fixed;inset:0;background:rgba(14,14,13,.35);z-index:60}.sheet{position:fixed;z-index:61;background:var(--k);overflow-y:auto;padding:18px 18px calc(18px + env(safe-area-inset-bottom));box-shadow:0 -8px 30px rgba(0,0,0,.18)}@media(min-width:761px){.sheet{top:0;right:0;bottom:0;width:420px;border-left:1px solid var(--line)}}@media(max-width:760px){.sheet{left:0;right:0;bottom:0;max-height:88vh;border-radius:14px 14px 0 0}.sheet::before{content:'';display:block;width:40px;height:4px;border-radius:2px;background:var(--line);margin:-8px auto 12px}}.shh{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px}.shh>div{flex:1}.shh h2{margin:2px 0;font-size:24px}.shk{font:600 10.5px var(--cond);letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)}.shx{border:1px solid var(--line);background:none;border-radius:50%;width:34px;height:34px;font-size:20px;line-height:1;cursor:pointer}.shd h3{margin:8px 0 10px;font:600 22px var(--serif)}.shd .stt{display:inline-block;padding:3px 8px;border-radius:3px;font:600 10.5px var(--cond);letter-spacing:.1em;text-transform:uppercase}.shb{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.shb .btn{flex:1;min-width:120px}.shform{display:flex;flex-direction:column;gap:10px}.shf{display:flex;flex-direction:column;gap:4px;min-width:0}.shf>span{font:600 10.5px var(--cond);letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)}.shf input,.shf select,.shf textarea{width:100%;font:400 15px var(--sans);padding:9px 10px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink);box-sizing:border-box}.shf input:focus,.shf select:focus,.shf textarea:focus{outline:2px solid var(--ink);outline-offset:0}.sh2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.sh3{display:grid;grid-template-columns:1.3fr 1fr .8fr;gap:8px;padding-top:6px;border-top:1px solid var(--line)}.shc{display:flex;gap:8px;align-items:center;font-size:14px}.shseg{display:inline-flex;width:max-content}.skg{border-collapse:separate;border-spacing:3px;width:100%;min-width:640px}.skg th{font:600 10.5px var(--cond);letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);text-align:center;padding:2px}.skg th[scope=row]{text-align:left;min-width:96px;text-transform:none;letter-spacing:0;font:400 13px var(--sans);color:var(--ink)}.skg th[scope=row] small{display:block;font-size:11px;color:var(--ink3)}.skg td{vertical-align:top;text-align:center}.skb{display:block;border-radius:5px;padding:6px 4px;font:600 11.5px var(--sans)}.skb small,.skg td>small{display:block;font:500 10px var(--sans);opacity:.75;margin-top:2px}.sko{display:block;border:1px dashed var(--line);border-radius:5px;padding:9px 2px;font-size:10.5px;color:var(--ink3)}.skg th[scope=row]{min-width:118px;vertical-align:top}.skn{display:block;width:100%;box-sizing:border-box;border:0;border-bottom:1px solid var(--line);background:transparent;font:500 13px var(--sans);color:var(--ink);padding:4px 2px;margin-bottom:2px}.skn:focus,.skin:focus{outline:2px solid var(--ink);outline-offset:0}.skn::placeholder{color:var(--ink3);font-weight:400}.skf{border:0;background:none;padding:3px 0 0;font:600 10.5px var(--cond);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);cursor:pointer;text-decoration:underline}.skblank .skin{border-style:dotted}.skin{width:100%;box-sizing:border-box;border:1px dashed var(--line);border-radius:5px;padding:8px 2px;text-align:center;font:600 11.5px var(--sans);background:transparent}.skin.on{border:0}.skt{white-space:nowrap}.skt small{display:block;font-size:10px;color:var(--ink3)}.ofg{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;margin-bottom:16px}.ofc{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;display:flex;flex-direction:column;gap:6px}.ofn{font:600 11px var(--cond);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2)}.ofp{font:600 26px var(--serif)}.ofp small{font:400 12px var(--sans);color:var(--ink3);margin-left:2px}.ofs{margin-top:auto}.pv{margin:0 0 12px}.pvs{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}.pvs.z{overflow:auto;-webkit-overflow-scrolling:touch;max-height:70vh}.pvi{position:relative;width:100%}.pvs.z .pvi{width:300%;max-width:1800px}.pvi img{display:block;width:100%;height:auto}.pin{position:absolute;transform:translate(-50%,-50%);width:20px;height:20px;border-radius:50%;border:2px solid #fff;color:#fff;font:700 10px/16px var(--sans);padding:0;text-align:center;box-shadow:0 1px 3px rgba(0,0,0,.35);cursor:pointer}.pvs.z .pin{width:26px;height:26px;font-size:12px;line-height:22px}.pin.on{outline:3px solid var(--ink);z-index:2}.pvb{display:flex;align-items:center;gap:10px;margin:8px 0}.pvc{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px}.pvc>div{flex:1}.pvc .sq{margin-top:4px}.pvl{display:flex;flex-wrap:wrap;gap:6px}.pvl button{display:flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--card);border-radius:20px;padding:4px 10px 4px 4px;font:500 12px var(--sans);color:var(--ink);cursor:pointer}.pvl button.on{border-color:var(--ink)}.pvl i{width:18px;height:18px;border-radius:50%;color:#fff;font:700 10px/18px var(--sans);font-style:normal;text-align:center}.pvl span{color:var(--ink3)}.tbl.xh,.tbl.xl{font-size:12px}.tbl.xh td,.tbl.xl td,.tbl.xh th,.tbl.xl th{padding:5px 2px}.tbl.xh input{width:54px;padding-left:3px;padding-right:3px;font-size:13px}@media(max-width:420px){.card.calw{padding-left:10px;padding-right:10px}}.tbl.xh td:first-child{font-size:12.5px;line-height:1.3}.tbl.xh .fld{justify-content:flex-end}.tbl.wk7 input{width:36px}.tbl.wk7 td,.tbl.wk7 th{padding:4px 1px}.tbl.xl td:first-child{min-width:96px}.tbl.dl input{width:100%;min-width:0}.tbl.dl td:first-child{min-width:150px}.tbl.dl td:nth-child(2),.tbl.dl td:nth-child(3){width:58px}
 .lvl{display:flex;height:12px;border-radius:3px;overflow:hidden;margin:4px 0 6px}.sq{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}
 .wkb{display:flex;align-items:flex-end;gap:4px;height:110px}.wkb div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}.wkb i{display:block;width:100%;background:#2F5D50;border-radius:2px 2px 0 0;min-height:2px}.wkb span{font-size:9px;color:var(--ink3);margin-top:3px}
 .devp{display:none}@media print{body.pdv #view>*{display:none!important}body.pdv #view>.devp{display:block!important}body.pdv .foot{display:none}}
+
+.alert .ic{width:22px;height:22px;flex:0 0 22px;border-radius:50%;display:grid;place-items:center;background:var(--ink3);color:#fff;font:700 12px/1 var(--sans);margin-top:-1px}
+.alert.w .ic{background:var(--warn)}.alert.b .ic{background:var(--bx)}.alert.w{border-color:rgba(134,89,27,.18)}.alert.b{border-color:rgba(90,36,48,.15)}
+.ofn{display:flex;align-items:center;gap:7px}.ofn::before{content:'';width:9px;height:9px;border-radius:2px;background:var(--pc);flex:0 0 9px}
+/* ---- finition 29/11 : coupe du bâtiment, en-têtes de pôle, surfaces du navigateur ---- */
+::selection{background:rgba(90,36,48,.2);color:inherit}
+input,textarea,select{caret-color:#5A2430;accent-color:#5A2430}
+*{scrollbar-width:thin;scrollbar-color:rgba(14,14,13,.28) transparent}
+a{text-underline-offset:3px;text-decoration-thickness:1px}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.tbl td,.tbl th,.kp .v,.rsc,.rstm,.skt{font-variant-numeric:tabular-nums}
+.back{padding:10px 0;margin-bottom:2px;min-height:38px;letter-spacing:.14em}
+.rst{min-width:30px;min-height:30px}
+.rowf.st{flex-direction:column;align-items:stretch;gap:6px}
+.cal th{white-space:normal;overflow-wrap:anywhere;hyphens:auto;vertical-align:bottom;padding:2px 2px 4px}
+.bsec{margin:18px 0 26px;border-top:3px solid var(--ink)}
+.bfl{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;padding:14px 0;border-bottom:3px solid var(--ink);position:relative}
+.bfl:last-child{border-bottom-width:5px}
+.bfl .lv{font:500 38px/0.9 var(--serif);letter-spacing:-.01em;padding-top:2px}
+.bfl .lv small{display:block;font:600 10px/1.3 var(--cond);letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);margin-top:8px}
+.btl{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:8px}
+.pt{background:var(--c);color:var(--ci);border:0;border-radius:8px;padding:12px 13px 11px;min-height:132px;display:flex;flex-direction:column;align-items:flex-start;gap:3px;cursor:pointer;text-align:left;font:inherit;position:relative;transition:transform .18s cubic-bezier(.2,.8,.2,1),box-shadow .18s cubic-bezier(.2,.8,.2,1)}
+.pt:hover{transform:translateY(-2px);box-shadow:0 10px 22px -12px rgba(14,14,13,.55)}
+.pt:active{transform:translateY(0)}
+.pt:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.pt svg{width:28px;height:28px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:auto}
+.pt .pn{font:600 16px/1.15 var(--sans);margin-top:10px;color:inherit}
+.pt .ps{font-size:11.5px;line-height:1.3;opacity:.82;color:inherit!important}
+.pt .pk{font:600 21px/1 var(--cond);letter-spacing:.01em;margin-top:8px;padding-top:7px;border-top:1px solid currentColor;border-top-color:color-mix(in srgb,currentColor 28%,transparent);width:100%;color:inherit}
+.pt .pk small{display:block;font:500 11px/1.3 var(--sans);opacity:.82;color:inherit;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:560px){.bfl{grid-template-columns:1fr;gap:10px}.bfl .lv{display:flex;align-items:baseline;gap:10px;font-size:30px}.bfl .lv small{margin:0}.btl{grid-template-columns:repeat(2,minmax(0,1fr))}.pt{min-height:124px;padding:11px}.pt .pk{font-size:19px}}
+.phd{display:flex;align-items:center;gap:14px;margin:0 0 4px;padding:14px 16px;border-radius:10px;background:var(--pct)}
+.phd .pi{width:48px;height:48px;flex:0 0 48px;border-radius:12px;background:var(--pc);display:grid;place-items:center}
+.phd .pi svg{width:27px;height:27px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.phd .phm{flex:1;min-width:0}.phd h1{margin:0;font-size:30px;line-height:1.05}
+.phd .phs{font-size:13px;color:var(--ink2);margin-top:3px}
+.phd .phl{font:500 26px/1 var(--serif);color:var(--ink);white-space:nowrap;align-self:flex-start}
+@media(max-width:560px){.phd{padding:12px;gap:12px}.phd .pi{width:42px;height:42px;flex-basis:42px;border-radius:10px}.phd h1{font-size:25px}.phd .phl{font-size:18px}}
+.ptabs button.on{box-shadow:0 2px 6px -3px rgba(14,14,13,.4)}
 </style>
 <link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="LMF"><meta name="robots" content="noindex,nofollow"></head>
 <body>
@@ -544,10 +583,10 @@ function chart(months){
   const sm=innerWidth<600,W=sm?360:640,H=sm?210:200,pl=sm?40:46,pr=6,pt=10,pb=24,n=months.length,mx=Math.max(...months.map(m=>m.ca))*1.08,mn=Math.min(0,...months.map(m=>m.ebitda))*1.3;
   const y=v=>pt+(H-pt-pb)*(1-(v-mn)/(mx-mn)),bw=(W-pl-pr)/n;let s=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Chiffre d'affaires et EBITDA par mois">`;
   niceTicks(mn,mx,4).forEach(t=>s+=`<line x1="${pl}" x2="${W-pr}" y1="${y(t)}" y2="${y(t)}" stroke="rgba(14,14,13,.08)"/><text x="${pl-6}" y="${y(t)+4}" text-anchor="end" font-family="Barlow Condensed" font-weight="600" font-size="12" fill="#6F6C67">${kE(t)}</text>`);
-  months.forEach((m,i)=>{const x=pl+i*bw;s+=`<rect x="${x+bw*.16}" y="${y(m.ca)}" width="${bw*.68}" height="${Math.max(0,y(0)-y(m.ca))}" rx="3" fill="rgba(14,14,13,.16)"><title>Mois ${i+1} : CA ${eur0(m.ca)}</title></rect><text x="${x+bw/2}" y="${H-7}" text-anchor="middle" font-family="Barlow Condensed" font-weight="600" font-size="12" fill="#6F6C67">${i+1}</text>`});
+  months.forEach((m,i)=>{const x=pl+i*bw;s+=`<rect x="${x+bw*.16}" y="${y(m.ca)}" width="${bw*.68}" height="${Math.max(0,y(0)-y(m.ca))}" rx="3" fill="#B5B9A0"><title>Mois ${i+1} : CA ${eur0(m.ca)}</title></rect><text x="${x+bw/2}" y="${H-7}" text-anchor="middle" font-family="Barlow Condensed" font-weight="600" font-size="12" fill="#6F6C67">${i+1}</text>`});
   s+=`<line x1="${pl}" x2="${W-pr}" y1="${y(0)}" y2="${y(0)}" stroke="rgba(14,14,13,.35)"/><polyline fill="none" stroke="#5A2430" stroke-width="1.5" points="${months.map((m,i)=>`${pl+i*bw+bw/2},${y(m.ebitda)}`).join(' ')}"/>`;
   months.forEach((m,i)=>s+=`<circle cx="${pl+i*bw+bw/2}" cy="${y(m.ebitda)}" r="3.5" fill="${m.ebitda<0?'#A33E2A':'#5A2430'}"><title>Mois ${i+1} : EBITDA ${eur0(m.ebitda)}</title></circle>`);
-  return s+`</svg><div class="legend"><span><i style="background:rgba(14,14,13,.16)"></i>Chiffre d'affaires HT</span><span><i style="background:#5A2430"></i>EBITDA</span><span>mois 1 à 12</span></div>`;
+  return s+`</svg><div class="legend"><span><i style="background:#B5B9A0"></i>Chiffre d'affaires HT</span><span><i style="background:#5A2430"></i>EBITDA</span><span>mois 1 à 12</span></div>`;
 }
 function hbars(rows,fmt){const mx=Math.max(...rows.map(r=>r.v),1e-9);return rows.map(r=>`<div style="display:grid;grid-template-columns:minmax(90px,38%) 1fr auto;gap:10px;align-items:center;margin:9px 0;font-size:14px"><div style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(r.l)}</div><div style="background:var(--soft);height:2px"><div style="width:${Math.max(0,r.v/mx*100)}%;height:100%;border-radius:4px;background:${r.c||'#5A2430'}"></div></div><div style="font-variant-numeric:tabular-nums;color:var(--ink2);white-space:nowrap">${fmt(r.v)}</div></div>`).join('')}
 
@@ -561,7 +600,7 @@ function render(){
   document.getElementById('hs').textContent=isResto()?'Restauration · scénario '+D.previsionnel.scenario_actif:UI.tab==='pole'&&CX()&&pole(UI.pole)?pole(UI.pole).nom+' · LMF Padel, Le Muy':'Complexe LMF Padel, Le Muy';
   const tk=document.getElementById('ticker');if(isResto()){tk.style.display='';ticker(K)}else{tk.style.display='none';LAST=null}
   document.querySelector('.hd .t').textContent=isResto()?'Pilotage de la table':'Pilotage LMF';
-  const V={cx:vCx,poles:vPoleGrid,plan:vPlan,fin:vFin,pole:vPole,home:vHome,carte:()=>UI.plat?vPlat():vCarte(),achats:()=>UI.view==='merc'&&UI.merc?vMerc():vAchats(),prev:vPrev,plus:()=>({charges:vCharges,scen:vScen,all:vAll,src:vSrc,io:vIO,hist:vHist,equipe:vEquipe,compte:vCompte}[UI.view]||vPlus)()}[UI.tab];
+  const V={resa:()=>vResa(),rstats:()=>vRStats(),cx:vCx,poles:vPoleGrid,plan:vPlan,fin:vFin,pole:vPole,home:vHome,carte:()=>UI.plat?vPlat():vCarte(),achats:()=>UI.view==='merc'&&UI.merc?vMerc():vAchats(),prev:vPrev,plus:()=>({charges:vCharges,scen:vScen,all:vAll,src:vSrc,io:vIO,hist:vHist,equipe:vEquipe,compte:vCompte}[UI.view]||vPlus)()}[UI.tab];
   document.getElementById('view').innerHTML=(isResto()&&CX()&&!UI.plat&&!(UI.tab==='achats'&&UI.view==='merc')?poleHead('restauration'):'')+V(K)+(NET?`<div class="foot">Connecté : ${esc(NET.nom)} · données partagées en direct · <a href="#" data-go="compte">Mon compte</a></div>`:`<div class="foot">Outil local et privé · ${D.historique.length} modification(s) gardée(s) sur cet appareil · <a href="#" data-tab="plus">Sauvegarder</a></div>`);
 }
 function ticker(K){
@@ -830,11 +869,31 @@ function route(){const h=decodeURIComponent(location.hash.slice(1));if(!h)return
 // ================= COMPLEXE LMF : tous les pôles (registre, navigation, padel, séminaires, gabarit, plan, finances)
 // Données : D.complexe (base.json « complexe »). Chaque modification passe par commit(chemin, valeur, libellé) :
 // historique, partage en ligne et journal fonctionnent comme pour la restauration.
-const RTABS=[['home','Pilotage'],['carte','Carte'],['achats','Achats'],['prev','Prévisionnel']];
+const RTABS=[['home','Pilotage'],['resa','Réservations'],['rstats','Statistiques'],['carte','Carte'],['achats','Achats'],['prev','Prévisionnel']];
 const isResto=()=>RTABS.some(x=>x[0]===UI.tab);
 const CX=()=>D&&D.complexe;
-const PCOL={restauration:'#5A2430',padel:'#2F5D50',seminaires:'#8A6A4F',hyrox:'#0E0E0D',bienetre:'#6B7F8E',kine:'#46443F',osteo:'#6F6C67',yoga:'#7A8C5C',pilates:'#A0896B',effort:'#A33E2A',bar:'#86591B',commun:'#B9B4AA'};
+const PCOL={restauration:'#6E7342',padel:'#3E5A73',seminaires:'#5A2430',hyrox:'#B5633F',bienetre:'#9DB4BF',kine:'#8FA394',osteo:'#8FA394',yoga:'#B5633F',pilates:'#B5633F',effort:'#B07A3B',bar:'#A88A4F',enfants:'#D8C3A0',commun:'#B9B4AA'};
 const PIC={carte:IC.carte,padel:'<circle cx="10" cy="9" r="6"/><path d="M14 13l6 7"/><circle cx="18" cy="5" r="1.5"/>',sem:'<rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20h8M12 16v4"/>',hyrox:'<path d="M3 9v6M6 7v10M18 7v10M21 9v6M6 12h12"/>',spa:'<path d="M12 3c3 4 6 7 6 11a6 6 0 01-12 0c0-4 3-7 6-11z"/>',kine:'<path d="M12 20s-7-4.5-7-10a4 4 0 017-2.5A4 4 0 0119 10c0 5.5-7 10-7 10z"/>',bar:'<path d="M6 3h12l-6 8z"/><path d="M12 11v8M8 21h8"/>',yoga:'<circle cx="12" cy="5" r="2"/><path d="M4 12l8-3 8 3M12 9v6l-4 5M12 15l4 5"/>'};
+// icônes dessinées, une par pôle (grille 24, trait 1,6)
+const PICID={restauration:'<path d="M3 17.5h18M5 17.5a7 7 0 0114 0"/><path d="M12 10.5V8.5M10 8.5h4M4.5 20.5h15"/>',
+ padel:'<rect x="6" y="2.5" width="11" height="13" rx="5.5"/><path d="M11.5 15.5v5.5M9.5 21h4"/><path d="M9.5 6.5h.01M13.5 6.5h.01M11.5 9h.01M9.5 11.5h.01M13.5 11.5h.01" stroke-width="2.2"/><circle cx="19" cy="18.5" r="2"/>',
+ bar:'<path d="M4 4h16l-8 9z"/><path d="M12 13v7.5M8 20.5h8"/><path d="M7.5 7.5h9"/><circle cx="18" cy="4" r="2"/>',
+ seminaires:'<path d="M3 4h18M4.5 4v10h15V4M12 14v3M8.5 21l3.5-4 3.5 4"/><path d="M8 11l2.5-3 2 2 3.5-4"/>',
+ hyrox:'<path d="M9 7.5a3 3 0 016 0"/><path d="M8.5 9.5h7l1.6 3.4a6 6 0 11-10.2 0z"/><path d="M10 15.5h4"/>',
+ bienetre:'<path d="M8 2.5c-1 1.6 1 2.4 0 4M12 2.5c-1 1.6 1 2.4 0 4M16 2.5c-1 1.6 1 2.4 0 4"/><path d="M3 12.5c1.5 0 1.5 1 3 1s1.5-1 3-1 1.5 1 3 1 1.5-1 3-1 1.5 1 3 1 1.5-1 3-1"/><path d="M3 17.5c1.5 0 1.5 1 3 1s1.5-1 3-1 1.5 1 3 1 1.5-1 3-1 1.5 1 3 1 1.5-1 3-1"/>',
+ kine:'<path d="M8.6 3.6a2 2 0 013 2.4l-.9 1 6.3 6.3 1-.9a2 2 0 112.4 3 2 2 0 01-2.4 3 2 2 0 01-3-2.4l.9-1-6.3-6.3-1 .9a2 2 0 01-2.4-3 2 2 0 013-2.4z"/>',
+ osteo:'<rect x="9" y="2.5" width="6" height="3.6" rx="1.3"/><rect x="8.5" y="7.6" width="7" height="3.6" rx="1.3"/><rect x="8.5" y="12.7" width="7" height="3.6" rx="1.3"/><rect x="9" y="17.8" width="6" height="3.6" rx="1.3"/><path d="M5.5 9.4h3M15.5 9.4h3M5.5 14.5h3M15.5 14.5h3"/>',
+ yoga:'<path d="M12 4.5c2 2.5 2 6.5 0 9.5-2-3-2-7 0-9.5z"/><path d="M12 14c-2.6 0-5.2-1.6-6.6-4.7 2.6-.4 5.2.8 6.6 4.7zM12 14c2.6 0 5.2-1.6 6.6-4.7-2.6-.4-5.2.8-6.6 4.7z"/><path d="M4 18c3.5 1.8 12.5 1.8 16 0"/>',
+ pilates:'<path d="M2.5 17.5h19M4.5 17.5v3M19.5 17.5v3"/><rect x="7" y="13.5" width="7" height="4" rx="1"/><path d="M18 17.5V9.5l2.5-1M3 15.5h4"/><circle cx="11" cy="7" r="2"/><path d="M11 9v4.5"/>',
+ effort:'<path d="M12 20s-7-4.5-7-10a4 4 0 017-2.5A4 4 0 0119 10c0 5.5-7 10-7 10z"/><path d="M4 12h4l1.5-2.5 2 5 1.6-2.5H20"/>',
+ enfants:'<circle cx="12" cy="6" r="2.5"/><path d="M7 21l2-7h6l2 7M9 14l-3-3M15 14l3-3"/>'};
+function picOf(p){return PICID[p.id]||PIC[p.ic]||IC.poles}
+const LVL=[['R+2','2e étage'],['R+1','1er étage'],['RDC','Rez-de-chaussée']];
+function lvlOf(p){const n=String(p.niveau||'').split('·')[0].trim();return LVL.some(x=>x[0]===n)?n:'RDC'}
+// coupe du bâtiment : les pôles rangés par étage, chacun dans sa couleur
+function cxSection(K){const P=visPoles();return `<div class="bsec" role="list" aria-label="Les pôles par étage">${LVL.map(([lv,lab])=>{const L=P.filter(p=>lvlOf(p)===lv);if(!L.length)return '';
+  return `<div class="bfl"><div class="lv">${lv}<small>${lab}</small></div><div class="btl">${L.map(p=>{const k=poleKey(p,K),c=PCOL[p.id]||'#8E887D',ink=inkOn(c);
+   return `<button class="pt pc" role="listitem" data-act="pole" data-p="${p.id}" style="--c:${c};--ci:${ink}" aria-label="${esc(p.nom)} : ${esc(k.v)} ${esc(k.l)}"><svg viewBox="0 0 24 24" aria-hidden="true">${picOf(p)}</svg><span class="pn">${esc(p.nom)}</span><span class="ps">${esc(p.court)}${String(p.niveau).includes('·')?' · '+esc(p.niveau):''}</span><span class="pk">${esc(k.v)}<small>${esc(k.l)}</small></span></button>`}).join('')}</div></div>`}).join('')}</div>`}
 Object.assign(IC,{cx:IC.home,poles:'<rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/>',plan:'<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',fin:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>'});
 const fict=t=>`<div class="fict">${t||'Données fictives : exemples pour montrer l\'outil, à remplacer par les vraies'}</div>`;
 const nul=v=>v==null||v==='';
@@ -854,8 +913,8 @@ function cxLabel(path){const k=path.split('.');const L={prix_ht:'prix',volume_mo
 // ---------- navigation
 function poleHead(id){const p=pole(id),subs=id==='restauration'?RTABS:id==='padel'?PSUB:id==='seminaires'?SSUB:GSUB;
   const cur=id==='restauration'?UI.tab:(UI.sub||subs[0][0]);
-  return `<button class="back" data-tab="poles">‹ Pôles</button><div class="phd"><span class="pi" style="background:${PCOL[id]}"><svg viewBox="0 0 24 24">${PIC[p.ic]||IC.poles}</svg></span><div><h1 style="margin:0">${esc(p.nom)}</h1><div class="small muted">${esc(p.court)} · ${esc(p.niveau)}</div></div></div>
-  <div class="tabsub">${subs.map(([k,l])=>`<button ${id==='restauration'?`data-tab="${k}"`:`data-set="sub=${k}"`} class="${cur===k?'on':''}">${l}</button>`).join('')}</div>`}
+  return `${phdHtml(p,PCOL[id])}
+  <div class="tabsub ptabs" style="--pc:${PCOL[id]};--pci:${inkOn(PCOL[id])}">${subs.map(([k,l])=>`<button ${id==='restauration'?`data-tab="${k}"`:`data-set="sub=${k}"`} class="${cur===k?'on':''}">${l}</button>`).join('')}</div>`}
 Object.assign(ACT,{
   pole(t){const id=t.dataset.p;UI.view=null;UI.plat=null;if(id==='restauration'){UI.tab='home'}else{UI.tab='pole';UI.pole=id;UI.sub=null;UI.cell=null;UI.ev=null}render();scrollTo(0,0)},
   cxAdd(t){const p=t.dataset.p,a=clone(getP(D,p)||[]);a.push(JSON.parse(t.dataset.v));commit(p,a,t.dataset.l||cxLabel(p)+' · ajout')},
@@ -865,7 +924,7 @@ function delBtn(p,i,l){return `<button class="rst noprint" data-act="cxDel" data
 function addBtn(p,v,txt,l){return `<button class="btn sm noprint" data-act="cxAdd" data-p="${p}" data-v="${esc(JSON.stringify(v))}" ${l?`data-l="${esc(l)}"`:''}>+ ${txt}</button>`}
 function vPole(K){if(!CX())return noCx();const id=UI.pole,p=pole(id);if(!p){UI.tab='poles';return vPoleGrid()}
   if(myPoles()&&!myPoles().includes(id))return `<h1>Accès réservé</h1><p class="say">Ce pôle n'est pas ouvert à ton compte.</p>`;
-  if(id==='padel')return poleHead(id)+vPadel();if(id==='seminaires')return poleHead(id)+vSem();return poleHead(id)+vGen(p)}
+  if(POLECFG[id])return polePage(id);if(id==='padel')return poleHead(id)+vPadel();if(id==='seminaires')return poleHead(id)+vSem();return poleHead(id)+vGen(p)}
 // ---------- dates
 const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const pd=s=>new Date(s+'T12:00:00');
@@ -887,14 +946,8 @@ function slots(){const P=PAD(),r=[],du=Math.max(30,+P.duree_min||90);for(let m=P
 function plein(s,m){const w=pd(s).getDay(),P=PAD();return (P.weekend_plein&&(w===0||w===6))||m>=P.hp_debut*60||(P.hp_midi!=null&&m>=P.hp_midi*60&&m<(P.hp_midi+2)*60)}
 function prixC(s,m){return plein(s,m)?PAD().tarif_plein:PAD().tarif_creux}
 function hsh(str){let h=1779033703^str.length;for(let i=0;i<str.length;i++){h=Math.imul(h^str.charCodeAt(i),3432918353);h=h<<13|h>>>19}h=Math.imul(h^h>>>16,2246822507);h=Math.imul(h^h>>>13,3266489909);return ((h^=h>>>16)>>>0)/4294967296}
-function fictive(s,t,m){if(!PAD().fictif)return null;const T=TODAY();if(s<addD(T,-84)||s>addD(T,13))return null;
-  const w=pd(s).getDay(),we=w===0||w===6,h=m/60;
-  if(w===1&&m===PAD().ouverture*60&&t===(isoW(s)%PAD().terrains)+1)return {type:'blo',nom:'Maintenance (exemple)'};
-  if(w===6&&h>=14&&h<18.5&&t<=4&&isoW(s)%2===0)return {type:'tou',nom:'Tournoi (exemple)'};
-  let p=we?(h<12?.75:h<19?.7:.6):(h<10?.22:h<12?.35:h<14?.52:h<17?.3:h<19?.86:h<21?.95:.68);if(t<=4)p+=.04;
-  const r=hsh(s+'|'+t+'|'+m);if(r>=p)return null;const r2=hsh(m+'#'+t+'#'+s);
-  const type=!we&&h<12?(r2<.35?'cou':r2<.6?'abo':'loc'):(r2<.2?'abo':r2<.26?'cou':'loc');return {type,nom:'Exemple'}}
-function resaAt(s,t,m){const r=PAD().resas.find(x=>x.d===s&&+x.t===t&&+x.h===m);if(r)return Object.assign({reel:true},r);const f=fictive(s,t,m);return f?Object.assign({fictif:true},f):null}
+function fictive(s,t,m){if(!PAD().fictif||!SEED.padel)return null;const T=TODAY();if(s<addD(T,-84)||s>addD(T,13))return null;return SEED.padel(s,t,m)}
+function resaAt(s,t,m){const du=+PAD().duree_min||90,r=PAD().resas.find(x=>x.d===s&&+x.t===t&&m>=+x.h&&m<+x.h+(+x.dur||du));if(r)return Object.assign({reel:true},r);const f=fictive(s,t,m);return f?Object.assign({fictif:true},f):null}
 function vPadel(){const s=UI.sub||'cal';return ({cal:vPadCal,stats:vPadStats,prev:vPadPrev,equipe:()=>vGEquipe(pole('padel')),shop:vPadShop,src:vPadSrc}[s]||vPadCal)()}
 function cellTd(s,t,m){const r=resaAt(s,t,m),sel=UI.cell===s+'|'+t+'|'+m,hp=plein(s,m);
   return `<td class="${r?'x '+r.type:'free'} ${r&&r.fictif?'fic':''} ${hp?'hp':''} ${sel?'sel':''}" data-act="padCell" data-c="${s}|${t}|${m}" title="${r?esc(PT[r.type]+(r.nom?' · '+r.nom:'')):'Libre'+(hp?' (heure pleine)':'')}">${r?`<span class="cn">${esc(r.reel&&r.nom?r.nom.split(' ')[0].slice(0,7):PTS[r.type])}</span>`:'<span class="pl">+</span>'}</td>`}
@@ -1008,16 +1061,16 @@ function vPadShop(){const sh=PAD().shop,b='complexe.padel.shop';const mg=sh.redu
   <div style="margin-top:8px">${addBtn(b,{nom:'Nouvel article',pa:null,pv:null,stock:null},'Ajouter un article')}</div>${sh.length?`<div class="rowf"><div class="lab"><b>Marge sur le stock</b></div><b>${eur0(mg)}</b></div>`:''}</div>
   <h2>Bar du rez-de-chaussée</h2><div class="card"><div class="rowf"><div class="lab">Périmètre d'exploitation</div>${field('complexe.padel.bar.perimetre',{type:'text'})}</div><div class="small muted" style="margin-top:6px">${esc(PAD().bar.note)}</div></div>`}
 function vPadSrc(){const p=pole('padel'),s=PAD().tarif_src;return `<h2>Sources</h2><div class="card small"><p><b>Tarifs</b> <span class="tag t-R">PRÉVI GLOBAL</span> : ${esc(s.note)}. Relevé le ${dateFR(s.date)}. Repères du Var : 44 € les 1 h 30 à <a href="https://cotedazurfrance.fr/offres/tennis-padel-ramatuelle-ramatuelle-fr-3008571/" target="_blank" rel="noopener">Ramatuelle</a>, à partir de 40 € aux <a href="https://cotedazurfrance.fr/offres/padel-les-issambres-roquebrune-sur-argens-fr-2909123/" target="_blank" rel="noopener">Issambres</a>.</p><p><b>Terrains</b> : 8, confirmé par Sacha le 29/11/2026. Plan : ${esc(CX().src_plans.nom)}.</p><p><b>Réservations</b> : fictives tant qu'aucun logiciel de réservation n'est branché. Saisie manuelle possible dans le calendrier.</p>
-  <div class="rowf"><div class="lab">Afficher les réservations fictives</div>${sel('complexe.padel.fictif',[[true,'Oui'],[false,'Non']])}</div></div>${vChecks(p)}`}
+  <div class="rowf"><div class="lab">Afficher les réservations simulées</div>${sel('complexe.padel.fictif',[[true,'Oui'],[false,'Non']])}</div></div>${vChecks(p)}`}
 function vChecks(p){return `<h2>À vérifier</h2><div class="card">${(p.a_verifier||[]).map(x=>`<div class="rowf"><div class="lab">${esc(x)}</div><span class="tag t-V">À vérifier</span></div>`).join('')||'<div class="small muted">Rien pour l\'instant.</div>'}
   ${CX().espaces.filter(e=>e.pole===p.id&&e.note).map(e=>`<div class="rowf"><div class="lab"><b style="font-weight:600">${esc(e.nom)}</b><span class="xs muted">${esc(e.note)} (${esc(e.src)})</span></div></div>`).join('')}</div>
   <h2>Accès</h2><div class="card small">Aujourd'hui, chaque membre de l'équipe voit tous les pôles. Les accès par pôle (un responsable ne voit que son pôle) sont prêts côté serveur et seront activés avec l'administrateur.</div>`}
 // ================= SÉMINAIRES
-const SSUB=[['plan','Planning'],['pers','Personnel'],['devis','Devis'],['pipe','Pipeline'],['prev','Prévisionnel'],['tarifs','Salles & tarifs']];
+const SSUB=[['plan','Planning'],['pers','Personnel'],['equipe','Équipe'],['devis','Devis'],['pipe','Pipeline'],['prev','Prévisionnel'],['tarifs','Salles & tarifs']];
 const ST={demande:'Demande',devis:'Devis envoyé',option:'Option',confirme:'Confirmé',realise:'Réalisé',perdu:'Perdu'};
 const STC={demande:'#B9A58C',devis:'#8A6A4F',option:'#86591B',confirme:'#3F6146',realise:'#2F5D50',perdu:'#A33E2A'};
 function SEM(){return CX().seminaires}
-function vSem(){return ({plan:vSemPlan,pers:vSemPers,devis:vSemDevis,pipe:vSemPipe,prev:vSemPrev,tarifs:vSemTarifs}[UI.sub||'plan']||vSemPlan)()}
+function vSem(){return ({plan:vSemPlan,pers:vSemPers,equipe:()=>vGEquipe(pole('seminaires')),devis:vSemDevis,pipe:vSemPipe,prev:vSemPrev,tarifs:vSemTarifs}[UI.sub||'plan']||vSemPlan)()}
 function evIdx(id){return SEM().evenements.findIndex(e=>e.id===id)}
 function salleNom(id){const s=SEM().salles.find(x=>x.id===id);return s?s.nom:'Salle à choisir'}
 function fcResto(){const m=keyFigures().m;const f=m.tB&&m.tB.ht?m.tB.cm/m.tB.ht:D.parametres.food_cost_cible.valeur;const bar=(D.previsionnel.autres_activites.find(a=>a.id==='bar')||{}).cout_matiere;return {food:f,bois:bar!=null?bar:0.22}}
@@ -1143,7 +1196,7 @@ function vGDay(p){const d=+(UI.gday??((new Date().getDay()+6)%7)),en=id=>(CX().e
   const busy=p.ressources.reduce((a,r)=>a+HRS.filter(h=>(P[r]||{})[DJ[d]+'-'+h]).length,0);
   return `<p class="lead">Toutes les salles du jour côte à côte, comme un agenda de spa ou de studio : une colonne par salle ou cabine.</p>
   <div class="tabsub">${DJ.map((x,i)=>`<button data-set="gday=${i}" class="${i===d?'on':''}">${x}.</button>`).join('')}</div>
-  ${ro?'':`<div class="rowf"><div class="lab">Libellé à placer</div><input type="text" class="wide" id="g-lab" value="${esc(UI.glab||'Cours collectif')}" data-ui="glab"></div>`}
+  ${ro?'':`<div class="rowf st"><div class="lab">Libellé à placer</div><input type="text" class="wide" id="g-lab" value="${esc(UI.glab||'Cours collectif')}" data-ui="glab"></div>`}
   <div class="calw"><table class="cal"><tr><th></th>${p.ressources.map(r=>`<th>${esc(en(r))}${capRes(p,r)?`<br><span style="font-weight:400">${capRes(p,r)}</span>`:''}</th>`).join('')}</tr>${HRS.map(h=>`<tr><td class="h">${h} h</td>${p.ressources.map(r=>{const k=DJ[d]+'-'+h,v=(P[r]||{})[k];return `<td class="${v?'x gocc':''}" ${ro?'':`data-act="gCell" data-r="${r}" data-k="${k}"`} title="${esc(v||'Libre')}">${v?esc(v.slice(0,10)):''}</td>`}).join('')}</tr>`).join('')}</table></div>
   <div class="small muted" style="margin-top:6px">${busy} heure(s) occupée(s) sur ${HRS.length*p.ressources.length} ce jour-là, soit ${pct0(busy/(HRS.length*p.ressources.length))}. Aucune donnée personnelle ni de santé : seulement des créneaux.</div>`}
 function vGPlan(p){if((UI.gmode||'jour')==='jour'&&p.ressources.length>1)return `<div class="seg sm">${[['jour','Jour, toutes les salles'],['sem','Semaine, une salle']].map(([k,l])=>`<button data-set="gmode=${k}" class="${(UI.gmode||'jour')===k?'on':''}">${l}</button>`).join('')}</div>`+vGDay(p);
@@ -1151,7 +1204,7 @@ function vGPlan(p){if((UI.gmode||'jour')==='jour'&&p.ressources.length>1)return 
 function vGWeek(p){const r=UI.gres&&p.ressources.includes(UI.gres)?UI.gres:p.ressources[0],P=(p.planning||{})[r]||{},en=id=>(CX().espaces.find(e=>e.id===id)||{nom:id}).nom,ro=NET&&NET.ro;
   return `<p class="lead">Semaine type de chaque salle : touche une case pour la marquer occupée (avec le libellé ci-dessous), touche-la encore pour la libérer.</p>
   <div class="tabsub">${p.ressources.map(x=>`<button data-set="gres=${x}" class="${x===r?'on':''}">${esc(en(x))}</button>`).join('')}</div>
-  ${ro?'':`<div class="rowf"><div class="lab">Libellé à placer</div><input type="text" class="wide" id="g-lab" value="${esc(UI.glab||'Cours collectif')}" data-ui="glab"></div>`}
+  ${ro?'':`<div class="rowf st"><div class="lab">Libellé à placer</div><input type="text" class="wide" id="g-lab" value="${esc(UI.glab||'Cours collectif')}" data-ui="glab"></div>`}
   <div class="calw"><table class="cal"><tr><th></th>${DJ.map(x=>`<th>${x}.</th>`).join('')}</tr>${HRS.map(h=>`<tr><td class="h">${h} h</td>${DJ.map(d=>{const k=d+'-'+h,v=P[k];return `<td class="${v?'x gocc':''}" ${ro?'':`data-act="gCell" data-k="${k}"`} title="${esc(v||'Libre')}">${v?esc(v.slice(0,6)):''}</td>`}).join('')}</tr>`).join('')}</table></div>
   <div class="small muted" style="margin-top:6px">${Object.keys(P).length} heure(s) occupée(s) sur ${HRS.length*7} · aucune donnée personnelle ni de santé.</div>`}
 function vGOffres(p){const b=`complexe.poles.${pIdx(p.id)}.offres`;return `<h2>Offres et tarifs</h2><div class="card">${p.offres.length?'':'<div class="small muted">Aucune offre pour l\'instant.</div>'}
@@ -1166,23 +1219,65 @@ function vGPrev(p){if(XPOLE[p.id])return `<p class="lead">Chiffres du PRÉVI GLO
   <h2>Investissements</h2><div class="card">${linesEdit(b+'.investissements',p.prev.investissements,'Ajouter un investissement')}<div class="rowf"><div class="lab"><b>Total</b></div><b>${kEn(o.inv)}</b></div></div>
   <h2>Sur trois ans</h2><div class="card">${prevTable(o)}<div class="rowf"><div class="lab">Point mort</div><b>${o.pm==null?ren():kE(o.pm)+' de CA par mois'}</b></div></div>
   <h2>Trois scénarios</h2><div class="card">${scen3(()=>gPrev(p))}</div>`}
-function vGEquipe(p){const b=`complexe.poles.${pIdx(p.id)}.personnel`,cp=D.charges.personnel.charges_patronales,ro=NET&&NET.ro,X=p.personnel;
-  const th=x=>(+x.brut||0)*(1+cp)/151.67,hs=x=>[0,1,2,3,4,5,6].map(d=>+((x.h||[])[d])||0),tot=X.reduce((a,x)=>a+(+x.etp||0)*(+x.brut||0)*(1+cp),0);
-  const wk=X.reduce((a,x)=>a+hs(x).reduce((u,v)=>u+v,0)*th(x),0),o=gPrev(p),caM=o&&o.years[0].ca!=null?o.years[0].ca/12:null;
-  const pm=PV()&&PV()[p.id]&&PV()[p.id].f&&PV()[p.id].f.masse,al=[];
-  X.forEach(x=>{const h=hs(x),t=h.reduce((a,v)=>a+v,0),c=(+x.etp||0)*35;h.forEach((v,d)=>{if(v>10)al.push(`${x.poste} : ${v} h le ${DJ[d]}. au-delà de 10 h par jour`)});if(t>48)al.push(`${x.poste} : ${t} h dans la semaine, au-delà de 48 h`);else if(c&&t>c)al.push(`${x.poste} : ${nf1.format(t-c)} h au-delà du contrat (${nf1.format(c)} h), heures supplémentaires`)});
-  return `<p class="lead">Les postes du pôle et leur semaine type, comme dans un outil de planning : heures prévues contre contrat, coût de la semaine et part de la masse salariale dans le CA. Des postes, pas de noms.</p>
-  <div class="big"><div class="kp"><div class="l">Masse salariale</div><div class="v">${eur0(tot)}</div><div class="s">chargée par mois (postes ci-dessous)</div></div>
-   <div class="kp"><div class="l">Coût du planning</div><div class="v">${eur0(wk)}</div><div class="s">pour la semaine type saisie</div></div>
-   <div class="kp"><div class="l">Masse salariale / CA</div><div class="v">${caM&&(tot||pm)?pct0((tot||pm)/caM):'—'}</div><div class="s">${tot?'postes saisis':pm?'masse salariale du PRÉVI':'à renseigner'}${caM?' · CA '+kE(caM)+'/mois':''}</div></div>
-   ${pm?`<div class="kp"><div class="l">Prévu au PRÉVI</div><div class="v">${eur0(pm)}</div><div class="s">de masse salariale chargée par mois</div></div>`:''}</div>
-  ${al.length?`<div class="stack" style="margin-top:12px">${al.map(x=>`<div class="alert w"><span class="ic">!</span><div>${esc(x)}</div></div>`).join('')}</div>`:''}
-  <h2>Postes</h2><div class="card">${X.length?'':'<div class="small muted">Aucun poste pour l\'instant.</div>'}
-  ${X.map((x,i)=>`<div class="rowf"><div class="lab">${field(`${b}.${i}.poste`,{type:'text',noreset:1})}<span class="xs muted">${eur0((+x.etp||0)*(+x.brut||0)*(1+cp))} chargé par mois · ${eur(th(x))} de l'heure</span></div><span class="fld">${field(`${b}.${i}.etp`,{cls:'s',noreset:1,ph:'ETP'})}${field(`${b}.${i}.brut`,{cls:'s',noreset:1,ph:'brut'})}</span>${delBtn(b,i)}</div>`).join('')}
-  <div style="margin-top:8px">${addBtn(b,{poste:'Nouveau poste',etp:1,brut:null,h:[null,null,null,null,null,null,null]},'Ajouter un poste')}</div></div>
-  ${X.length?`<h2>Semaine type <span class="xs muted">heures par jour</span></h2><div class="card calw"><table class="tbl xh wk7"><tr><th>Poste</th>${DJ.map(d=>`<th class="n">${d}.</th>`).join('')}</tr>
-   ${X.map((x,i)=>{const t=hs(x).reduce((a,v)=>a+v,0),c=(+x.etp||0)*35;return `<tr><td>${esc(x.poste)}<div class="xs"><b class="${c&&t>c?'neg':''}">${nf1.format(t)} h</b> <span class="muted">/ ${nf1.format(c)} h</span></div></td>${DJ.map((_,d)=>`<td class="n">${ro?hs(x)[d]||'':field(`${b}.${i}.h.${d}`,{noreset:1,ph:'0'})}</td>`).join('')}</tr>`}).join('')}</table></div>`:''}
-  <div class="xs muted" style="margin-top:8px">Charges patronales ${pct0(cp)}, reprises de la restauration. Alertes : 10 h par jour et 48 h par semaine au maximum (Code du travail, articles L3121-18 et L3121-20), contrat = ETP × 35 h. À vérifier avec la convention collective applicable.</div>`}
+function shiftH(v){if(v==null||v==='')return 0;if(typeof v==='number')return v;let t=0;String(v).replace(/(\d{1,2})(?:[h:](\d{2})?)?\s*[-–à]\s*(\d{1,2})(?:[h:](\d{2})?)?/g,(_,a,b,c,d)=>{let x=+a+(+b||0)/60,y=+c+(+d||0)/60;if(y<=x)y+=24;t+=y-x});return t}
+function shiftLbl(v){return String(v).replace(/(\d{1,2})(?:[h:](\d{2}))?\s*[-–à]\s*(\d{1,2})(?:[h:](\d{2}))?/g,(_,a,b,c,d)=>`${a}h${b||''}–${c}h${d||''}`)}
+// Équipe d'un pôle : planning de la semaine (une ligne par salarié, lundi → dimanche) + une fiche par salarié.
+// Données : complexe.poles[i].personnel [{prenom,nomf,poste,mail,tel,adresse,cp,ville,naissance,entree,contrat,etp,brut,urgence,notes,sh:[7 horaires]}]
+const EQF=[['prenom','Prénom','text'],['nomf','Nom','text'],['poste','Poste','text'],['contrat','Contrat','sel',['','CDI','CDD','Extra','Saisonnier','Apprentissage','Stage','Indépendant']],
+  ['tel','Téléphone','tel'],['mail','E-mail','email'],['adresse','Adresse postale','text'],['cp','Code postal','text'],['ville','Ville','text'],
+  ['naissance','Date de naissance','date'],['entree','Date d\'entrée','date'],['etp','Temps de travail (ETP, 1 = 35 h)','number'],['brut','Salaire brut mensuel (€)','number'],
+  ['urgence','Contact en cas d\'urgence (nom et téléphone)','text'],['notes','Notes','area']];
+const eqName=x=>[x.prenom,x.nomf].filter(Boolean).join(' ')||x.nom||'';
+function eqBlank(){return {prenom:'',nomf:'',poste:'',etp:1,brut:null,sh:['','','','','','','']}}
+function vGEquipe(p){const b=`complexe.poles.${pIdx(p.id)}.personnel`,cp=D.charges.personnel.charges_patronales,ro=NET&&NET.ro,X=p.personnel||[],col=PCOL[p.id]||'#3E5A73',ex=SEED.equipe&&SEED.equipe[p.id];
+  const th=x=>(+x.brut||0)*(1+cp)/151.67,hs=x=>[0,1,2,3,4,5,6].map(d=>x.sh?shiftH(x.sh[d]):+((x.h||[])[d])||0),tot=X.reduce((a,x)=>a+(+x.etp||0)*(+x.brut||0)*(1+cp),0);
+  const wk=X.reduce((a,x)=>a+hs(x).reduce((u,v)=>u+v,0)*th(x),0),o=gPrev(p),caM=o&&o.years[0].ca!=null?o.years[0].ca/12:null,pm=PV()&&PV()[p.id]&&PV()[p.id].f&&PV()[p.id].f.masse,al=[];
+  X.forEach(x=>{const h=hs(x),t=h.reduce((a,v)=>a+v,0),c=(+x.etp||0)*35,n=eqName(x)||x.poste||'Sans nom';h.forEach((v,d)=>{if(v>10)al.push(`${n} : ${nf1.format(v)} h le ${DJ[d]}. au-delà de 10 h par jour`)});if(t>48)al.push(`${n} : ${nf1.format(t)} h dans la semaine, au-delà de 48 h`);else if(c&&t>c+.01)al.push(`${n} : ${nf1.format(t-c)} h au-delà du contrat (${nf1.format(c)} h)`);
+    if(t&&!h.filter(v=>!v).length)al.push(`${n} : aucun jour de repos dans la semaine`)});
+  const tint=mixC(col,'#FFFFFF',.78),ink2=inkOn(tint),rows=ro?X:X.concat([...Array(Math.max(1,3-X.length))].map(eqBlank));
+  const inp=(i,k,v,ph,lab,cls)=>`<input class="${cls}" data-eq="${p.id}|${i}|${k}" value="${esc(v??'')}" placeholder="${ph}" aria-label="${esc(lab)}" autocomplete="off">`;
+  const grid=`<div class="bkw"><table class="skg"><tr><th>Salarié</th>${DJ.map(d=>`<th>${d}.</th>`).join('')}<th>Total</th></tr>
+   ${rows.map((x,i)=>{const h=hs(x),t=h.reduce((a,v)=>a+v,0),c=(+x.etp||0)*35,real=i<X.length,nm=eqName(x)||'ligne '+(i+1);
+     const head=ro?`<b>${esc(eqName(x)||'Sans nom')}</b><small>${esc(x.poste||'')}</small>`:`${inp(i,'prenom',x.prenom??(x.prenom==null?x.nom:''),'Prénom','Prénom, ligne '+(i+1),'skn')}${inp(i,'nomf',x.nomf,'Nom','Nom, ligne '+(i+1),'skn')}${real?`<button class="skf" data-act="eqOpen" data-i="${i}">Fiche ›</button>`:''}`;
+     return `<tr class="${real?'':'skblank'}"><th scope="row">${head}</th>${DJ.map((_,d)=>{const v=x.sh?x.sh[d]:'';const has=v!=null&&v!=='';
+       return `<td>${ro?(has?`<span class="skb" style="background:${tint};color:${ink2}">${esc(shiftLbl(v))}<small>${nf1.format(h[d])} h</small></span>`:'<span class="sko">repos</span>'):`<input class="skin ${has?'on':''}" style="${has?`background:${tint};color:${ink2}`:''}" data-eq="${p.id}|${i}|sh|${d}" value="${esc(v||'')}" placeholder="—" aria-label="${esc(nm)}, ${DJ[d]}"><small>${h[d]?nf1.format(h[d])+' h':''}</small>`}</td>`}).join('')}
+       <td class="skt"><b class="${c&&t>c+.01?'neg':''}">${nf1.format(t)} h</b><small>${real?'/ '+nf1.format(c)+' h':''}</small></td></tr>`}).join('')}</table></div>
+   ${ro?'':`<div class="shb" style="margin-top:8px"><button class="btn sm" data-act="eqAdd" data-p="${p.id}">+ Ajouter un salarié</button>${!X.length&&ex?`<button class="btn sm" data-act="eqSeed" data-p="${p.id}">Remplir avec l'exemple du prévisionnel</button>`:''}</div>`}`;
+  const fiches=`<h2>Fiches salariés</h2>${X.length?`<div class="list">${X.map((x,i)=>`<button class="it bkli" data-act="eqOpen" data-i="${i}"><div class="m"><div class="n">${esc(eqName(x)||'Sans nom')}</div><div class="sub">${esc([x.poste,x.contrat,x.tel,x.mail].filter(Boolean).join(' · ')||'Fiche à compléter')}</div></div><div class="r">›</div></button>`).join('')}</div>`:'<div class="card small muted">Aucune fiche pour l\'instant. Écris un prénom dans le planning ou ajoute un salarié : sa fiche se crée toute seule.</div>'}`;
+  return `<h2 style="margin-top:4px">Planning de l'équipe</h2><p class="lead">Une ligne par salarié. Écris le prénom et le nom, puis l'horaire dans chaque jour travaillé (par exemple 9-17, ou 8-12 14-18). Laisse vide les jours de repos. Les heures, le coût et les alertes se calculent tout seuls.</p>
+  ${grid}
+  ${al.length?`<div class="stack" style="margin:12px 0">${al.map(x=>`<div class="alert w"><span class="ic">!</span><div>${esc(x)}</div></div>`).join('')}</div>`:''}
+  <div class="kps" style="margin-top:14px"><div class="kp"><div class="l">Masse salariale</div><div class="v">${eur0(tot)}</div><div class="s">chargée par mois</div></div>
+   <div class="kp"><div class="l">Coût de la semaine</div><div class="v">${eur0(wk)}</div><div class="s">heures planifiées × taux chargé</div></div>
+   <div class="kp"><div class="l">Heures planifiées</div><div class="v">${nf0.format(X.reduce((a,x)=>a+hs(x).reduce((u,v)=>u+v,0),0))} h</div><div class="s">contrats ${nf0.format(X.reduce((a,x)=>a+(+x.etp||0)*35,0))} h</div></div>
+   <div class="kp"><div class="l">Masse salariale / CA</div><div class="v">${caM&&(tot||pm)?pct0((tot||pm)/caM):'—'}</div><div class="s">${caM?'CA prévu '+kE(caM)+' par mois':'CA à renseigner'}</div></div>
+   ${pm?`<div class="kp"><div class="l">Prévu au PRÉVI</div><div class="v">${eur0(pm)}</div><div class="s">masse salariale par mois</div></div>`:''}</div>
+  ${fiches}
+  <div class="xs muted" style="margin-top:8px">Charges patronales ${pct0(cp)}, reprises de la restauration. Alertes : 10 h par jour et 48 h par semaine au maximum (Code du travail, articles L3121-18 et L3121-20), un jour de repos par semaine, contrat = ETP × 35 h. À vérifier avec la convention collective applicable. Les fiches sont visibles par tous les comptes connectés à l'outil : n'y mets pas de numéro de sécurité sociale ni de donnée de santé.</div>
+  ${UI.eqf!=null&&X[UI.eqf]?eqSheet(p,UI.eqf):''}`}
+function eqSheet(p,i){const x=p.personnel[i],ro=NET&&NET.ro,cp=D.charges.personnel.charges_patronales;
+  const f=([k,l,t,opts])=>{const v=x[k]??(k==='prenom'&&x.prenom==null?x.nom:'')??'';if(ro)return v!==''&&v!=null?`<div class="rowf"><div class="lab">${l}</div><span>${esc(String(v))}</span></div>`:'';
+    const id=`eq-${k}`;return `<label class="shf"><span>${l}</span>${t==='sel'?`<select id="${id}">${opts.map(o=>`<option ${o===v?'selected':''} value="${esc(o)}">${o||'À choisir'}</option>`).join('')}</select>`:t==='area'?`<textarea id="${id}" rows="2">${esc(v)}</textarea>`:`<input id="${id}" type="${t==='number'?'text':t}" ${t==='number'?'inputmode="decimal"':''} ${t==='tel'?'inputmode="tel"':''} value="${esc(v)}" autocomplete="off">`}</label>`};
+  const pair=(a,b)=>`<div class="sh2">${f(EQF.find(z=>z[0]===a))}${f(EQF.find(z=>z[0]===b))}</div>`;
+  const body=ro?`<div class="shd">${EQF.map(f).join('')}</div>`:`<form class="shform" onsubmit="return false">${pair('prenom','nomf')}${pair('poste','contrat')}${pair('tel','mail')}${f(EQF.find(z=>z[0]==='adresse'))}${pair('cp','ville')}${pair('naissance','entree')}${pair('etp','brut')}
+    <div class="xs muted">Coût chargé : ${eur0((+x.etp||0)*(+x.brut||0)*(1+cp))} par mois.</div>${f(EQF.find(z=>z[0]==='urgence'))}${f(EQF.find(z=>z[0]==='notes'))}
+    <div class="shb"><button class="btn pri" data-act="eqSave" data-p="${p.id}" data-i="${i}">Enregistrer la fiche</button><button class="btn" data-act="eqDel" data-p="${p.id}" data-i="${i}">Supprimer ce salarié</button></div></form>`;
+  return `<div class="shbg" data-set="eqf=" aria-hidden="true"></div><aside class="sheet" role="dialog" aria-modal="true" aria-label="Fiche salarié"><div class="shh"><div><div class="shk">${esc(p.nom)} · fiche salarié</div><h2>${esc(eqName(x)||'Nouveau salarié')}</h2></div><button class="shx" data-set="eqf=" aria-label="Fermer">×</button></div>${body}</aside>`}
+Object.assign(ACT,{eqSeed(t){const p=pole(t.dataset.p);commit(`complexe.poles.${pIdx(p.id)}.personnel`,clone(SEED.equipe[p.id]),`${p.nom} · équipe d'exemple`)},
+  eqAdd(t){const p=pole(t.dataset.p),a=clone(p.personnel||[]);a.push(eqBlank());UI.eqf=a.length-1;commit(`complexe.poles.${pIdx(p.id)}.personnel`,a,`${p.nom} · nouveau salarié`);setTimeout(()=>{const e=document.getElementById('eq-prenom');if(e)e.focus()},30)},
+  eqOpen(t){UI.eqf=+t.dataset.i;render();setTimeout(()=>{const e=document.querySelector('.sheet input');if(e)e.focus()},30)},
+  eqSave(t){const p=pole(t.dataset.p),i=+t.dataset.i,a=clone(p.personnel),x=a[i];
+    for(const [k,,ty] of EQF){const e=document.getElementById('eq-'+k);if(!e)continue;let v=e.value.trim();if(ty==='number')v=v===''?null:+v.replace(',','.');x[k]=v}
+    if(x.mail&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(x.mail)){toast('E-mail invalide');return}
+    delete x.nom;UI.eqf=null;commit(`complexe.poles.${pIdx(p.id)}.personnel`,a,`${p.nom} · fiche ${eqName(x)||'salarié'}`);toast('Fiche enregistrée')},
+  eqDel(t){const p=pole(t.dataset.p),i=+t.dataset.i;if(UI._eqd!==i){UI._eqd=i;t.textContent='Toucher encore pour supprimer';setTimeout(()=>{UI._eqd=null},4000);return}UI._eqd=null;
+    const a=clone(p.personnel),x=a.splice(i,1)[0];UI.eqf=null;commit(`complexe.poles.${pIdx(p.id)}.personnel`,a,`${p.nom} · salarié retiré (${eqName(x)||'sans nom'})`);toast('Salarié retiré')}});
+// saisie directe dans le planning : une ligne vide se transforme en salarié dès qu'on y écrit
+document.addEventListener('change',e=>{const t=e.target;if(!t.dataset||!t.dataset.eq)return;const [pid,i0,k,d]=t.dataset.eq.split('|'),i=+i0,p=pole(pid),a=clone(p.personnel||[]),v=t.value.trim();
+  while(a.length<=i)a.push(eqBlank());const x=a[i];if(k==='sh'){x.sh=x.sh||['','','','','','',''];x.sh[+d]=v}else{if(k==='prenom'&&x.prenom==null)delete x.nom;x[k]=v}
+  while(a.length&&!eqName(a[a.length-1])&&!(a[a.length-1].sh||[]).some(Boolean)&&!a[a.length-1].poste&&a.length>(p.personnel||[]).length)a.pop();
+  commit(`complexe.poles.${pIdx(pid)}.personnel`,a,`${p.nom} · planning ${eqName(x)||'ligne '+(i+1)}${k==='sh'?' '+DJ[+d]+'.':''}`)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&UI.eqf!=null){UI.eqf=null;render()}});
 // ================= VUES DU COMPLEXE
 function nivNom(id){const n=CX().niveaux.find(x=>x.id===id);return n?n.nom:id}
 function poleKey(p,K){if(p.id==='restauration')return {v:kE(K.ca1),l:'CA an 1'};
@@ -1192,12 +1287,12 @@ function poleKey(p,K){if(p.id==='restauration')return {v:kE(K.ca1),l:'CA an 1'};
   const L=lotsOf(p.id);if(L.length)return {v:eur0(L.reduce((a,l)=>a+lotLoyer(l),0))+'/mois',l:'loyer à la SCI'};
   const o=gPrev(p);return o.years[0].ca!=null?{v:kE(o.years[0].ca),l:'CA an 1'}:{v:'À renseigner',l:'prévisionnel'}}
 function pcard(p,K){const k=poleKey(p,K);return `<div class="pc" data-act="pole" data-p="${p.id}"><span class="pi" style="background:${PCOL[p.id]}"><svg viewBox="0 0 24 24">${PIC[p.ic]||IC.poles}</svg></span><div class="pn">${esc(p.nom)}</div><div class="ps">${esc(p.court)} · ${esc(p.niveau)}</div><div class="pk">${esc(k.v)}<small>${esc(k.l)}</small></div></div>`}
-function vPoleGrid(K){if(!CX())return noCx();return `<h1>Les pôles</h1><p class="lead">Touche un pôle pour entrer dedans.</p><div class="pgrid">${visPoles().map(p=>pcard(p,K)).join('')}</div>`}
+function vPoleGrid(K){if(!CX())return noCx();return `<h1>Les pôles</h1><p class="lead">Touche un pôle pour entrer dedans.</p>${cxSection(K)}`}
 function vCx(K){if(!CX())return noCx();const T=TODAY(),S=slots(),N=+PAD().terrains||8,vis=visPoles().map(p=>p.id);
   const free=[];for(const m of S)if(plein(T,m)&&m>=new Date().getHours()*60){const f=[...Array(N)].map((_,t)=>t+1).filter(t=>!resaAt(T,t,m));if(f.length)free.push({m,f})}
   const nav=CX().espaces.filter(e=>e.conf!=='Relevé').length+CX().poles.reduce((a,p)=>a+(p.a_verifier||[]).length,0);
   return `${vIcon()}${vAsk()}<h1>Le complexe</h1><p class="say">LMF Padel au Muy : <b>${CX().poles.length} pôles</b> sur trois niveaux. ${PV()?(()=>{const Y=lmfFin().Y[0];return `L'exploitation prévoit <b>${kE(Y.CA)}</b> de CA en année 1 pour <b>${kE(Y.NET)}</b> de bénéfice net ; la SCI encaisse <b>${kE(Y.LO+Y.ext)}</b> de loyers. <a href="#" data-tab="fin">Voir les finances</a>`})():`La restauration prévoit <b>${kE(K.ca1)}</b> de CA en année 1.`}</p>
-  <div class="pgrid">${visPoles().map(p=>pcard(p,K)).join('')}</div>
+  ${cxSection(K)}
   ${vis.includes('padel')?`<h2>Créneaux libres ce soir et en heures pleines</h2><div class="card">${PAD().fictif?'<div class="xs muted" style="margin-bottom:6px">Calculé avec les réservations fictives.</div>':''}${free.length?free.slice(0,5).map(x=>`<div class="rowf"><div class="lab"><b>${hm(x.m)}</b></div><span>libre : T${x.f.join(', T')}</span></div>`).join(''):'<div class="small muted">Plus de créneau libre en heures pleines aujourd\'hui.</div>'}<button class="btn sm" style="margin-top:8px" data-act="pole" data-p="padel">Ouvrir le calendrier</button></div>`:''}
   ${vis.includes('seminaires')?`<h2>Prochains séminaires</h2><div class="list">${upcoming().slice(0,3).map(evRow).join('')||'<div class="it"><div class="m"><div class="sub">Aucun.</div></div></div>'}</div>`:''}
   <h2>À vérifier</h2><div class="alert i"><span class="ic">i</span><div><b>${nav} points</b> restent à confirmer (surfaces non cotées, 9e terrain, salles du R+2, modèles des praticiens). <a href="#" data-tab="plan">Voir le plan</a></div></div>
@@ -1388,6 +1483,552 @@ function planViz(nid){const img=PLANIMG[nid],P=PINS[nid]||{};if(!img)return '';c
    <div class="pvb"><button class="btn sm" data-set="pz=${z?'':nid}">${z?'Réduire le plan':'Agrandir le plan'}</button><span class="xs muted">${z?'Fais glisser pour te déplacer.':'Touche un numéro pour voir l\'espace.'}</span></div>
    ${sel?`<div class="pvc"><span class="sq" style="background:${PCOL[sel.pole]||'#888'}"></span><div><b>${es.indexOf(sel)+1}. ${esc(sel.nom)}</b><div class="small">${sel.m2!=null?`<b>${m2f(sel.m2)} m²</b> sur le plan`:'Surface non cotée sur le plan'}${lotFor(sel)?` · ${lotFor(sel)}`:''}</div><div class="xs muted">${sel.pole==='commun'?'Partie commune':esc((pole(sel.pole)||{}).nom||sel.pole)} · ${esc(sel.src)}${sel.note?' · '+esc(sel.note):''}</div></div>${sel.pole!=='commun'&&pole(sel.pole)?`<button class="btn sm" data-act="pole" data-p="${sel.pole}">Ouvrir</button>`:''}</div>`:''}
    <div class="pvl">${es.map((e,i)=>`<button data-set="pin=${e.id}" class="${UI.pin===e.id?'on':''}"><i style="background:${PCOL[e.pole]||'#888'}">${i+1}</i>${esc(e.nom)}<span>${e.m2!=null?m2f(e.m2)+' m²':'—'}</span></button>`).join('')}</div></div>`}
+
+function phdHtml(p,c){const t=mixC(c,'#FFFFFF',.84),ink=inkOn(c);return `<button class="back" data-tab="poles">‹ Pôles</button><div class="phd" style="--pc:${c};--pct:${t}"><span class="pi" style="color:${ink}"><svg viewBox="0 0 24 24" aria-hidden="true">${picOf(p)}</svg></span><div class="phm"><h1>${esc(p.nom)}</h1><div class="phs">${esc(p.court)}</div></div><div class="phl">${esc(p.niveau)}</div></div>`}
+
+// ================= MOTEUR COMMUN À TOUS LES PÔLES
+// PoleLayout (polePage) : mêmes onglets, même ordre, mêmes cartes KPI pour chaque pôle.
+// BookingCalendar (bkCal) : un seul planning, paramétré par la config du pôle (config/poles/<id>.js).
+// Fiche de réservation (bkSheet) : panneau latéral sur ordinateur, feuille du bas sur mobile.
+// Données simulées : seed/<id>.js, à supprimer pour n'afficher que les vraies réservations.
+const POLECFG={},SEED={};
+const PTABS=[['planning','Planning'],['stats','Statistiques'],['prev','Prévisionnel'],['equipe','Équipe'],['sources','Sources'],['pilot','Pilotage'],['offre','Offre']];
+const BKSRC={appli:'Appli',site:'Site',tel:'Téléphone',place:'Sur place',part:'Partenaires'};
+// ---------- couleurs : une couleur par pôle, nuances par type, contraste du texte calculé
+function rgbOf(h){h=h.replace('#','');return [0,2,4].map(i=>parseInt(h.substr(i,2),16))}
+function lumOf(h){const c=rgbOf(h).map(v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)});return .2126*c[0]+.7152*c[1]+.0722*c[2]}
+function mixC(h,w,t){const a=rgbOf(h),b=rgbOf(w);return '#'+a.map((v,i)=>Math.round(v+(b[i]-v)*t).toString(16).padStart(2,'0')).join('')}
+function inkOn(bg){const L=lumOf(bg);return (L+.05)/.05>(1.05)/(L+.05)?'#0E0E0D':'#FFFFFF'}
+function shadeBg(c,sh){return sh==='dark'?mixC(c,'#000000',.35):sh==='tint'?mixC(c,'#FFFFFF',.74):sh==='mid'?mixC(c,'#FFFFFF',.42):c}
+function bkStyle(cfg,type){const T=cfg.types[type]||{};if(T.shade==='blo')return '';const bg=shadeBg(cfg.color,T.shade);return `background:${bg};color:${inkOn(bg)}`}
+// ---------- gabarit commun
+function polePage(id){const cfg=POLECFG[id],tab=PTABS.some(x=>x[0]===UI.sub)?UI.sub:'planning';
+  const head=poleHeadCommon(id,tab);const body=(cfg.tab[tab]||(()=>'<p class="lead">Bientôt.</p>'))(cfg);
+  return head+body+(tab==='planning'?bkSheet(cfg):'')}
+function poleHeadCommon(id,tab){const p=pole(id),c=POLECFG[id].color;
+  return `${phdHtml(p,c)}
+  <div class="tabsub ptabs" style="--pc:${c};--pci:${inkOn(c)}" role="tablist">${PTABS.map(([k,l])=>`<button role="tab" aria-selected="${tab===k}" data-set="sub=${k}" class="${tab===k?'on':''}">${l}</button>`).join('')}</div>`}
+// ---------- cartes KPI : toujours CA, occupation, panier moyen, réservations, écart réel/prévisionnel
+function kpiStrip(k){const e=k.ecart;return `<div class="kps">
+  <div class="kp"><div class="l">Chiffre d'affaires</div><div class="v">${k.ca==null?'—':kE(k.ca)}</div><div class="s">${esc(k.caS||'')}</div></div>
+  <div class="kp"><div class="l">Taux d'occupation</div><div class="v">${k.occ==null?'—':pct0(k.occ)}</div><div class="s">${esc(k.occS||'')}</div></div>
+  <div class="kp"><div class="l">Panier moyen</div><div class="v">${k.pm==null?'—':eur0(k.pm)}</div><div class="s">${esc(k.pmS||'')}</div></div>
+  <div class="kp"><div class="l">Réservations</div><div class="v">${k.n==null?'—':nf0.format(k.n)}</div><div class="s">${esc(k.nS||'')}</div></div>
+  <div class="kp ${e==null?'':e>=0?'kok':'kko'}"><div class="l">Écart réel / prévu</div><div class="v">${e==null?'—':(e>=0?'+':'')+pct0(e)}</div><div class="s">${esc(k.eS||'')}</div></div></div>
+  ${k.sim?'<div class="xs muted" style="margin:-4px 0 12px">Calculé avec les données simulées d\'après le prévisionnel.</div>':''}`}
+// ---------- BookingCalendar
+const BKV={jour:'Jour',semaine:'Semaine',ressource:'Ressource',mois:'Mois'};
+function bkDate(){return UI.bkd||TODAY()}
+function bkCal(cfg){const v=cfg.views.includes(UI.bkv)?UI.bkv:cfg.views[0],d=bkDate(),R=cfg.res(),label=v==='mois'?MOIS[pd(d).getMonth()]+' '+pd(d).getFullYear():v==='jour'?dLong(d):'Semaine du '+dShort(monday(d));
+  const nav=`<div class="bkn"><div class="bkn1"><button class="btn sm" data-act="bkNav" data-n="-1" aria-label="Précédent">‹</button><label class="bkdt"><input type="date" value="${d}" data-ui="bkd" aria-label="Choisir la date"><b>${label}</b></label><button class="btn sm" data-act="bkNav" data-n="1" aria-label="Suivant">›</button></div>
+   <div class="bkn2">${d!==TODAY()?'<button class="btn sm" data-set="bkd=">Aujourd\'hui</button>':'<span></span>'}<div class="seg sm">${cfg.views.map(k=>`<button data-set="bkv=${k}" class="${v===k?'on':''}">${BKV[k]}</button>`).join('')}</div></div></div>`;
+  const banner=cfg.simOn()?`<div class="bksim">${esc(cfg.simLabel||'Données simulées d\'après le prévisionnel')}</div>`:'';
+  let body;
+  if(v==='jour')body=bkGrid(cfg,R.map(r=>({key:r.id,nom:r.nom,sub:r.sub,d})),d);
+  else if(v==='semaine'){const r=R.find(x=>x.id===UI.bkr)||R[0],days=[...Array(7)].map((_,i)=>addD(monday(d),i));
+    body=`<div class="tabsub">${R.map(x=>`<button data-set="bkr=${x.id}" class="${x.id===r.id?'on':''}">${esc(x.nom)}</button>`).join('')}</div>`+bkGrid(cfg,days.map(x=>({key:r.id,nom:JC[pd(x).getDay()]+' '+pd(x).getDate(),d:x,today:x===TODAY()})),null)}
+  else if(v==='ressource'){const days=[...Array(7)].map((_,i)=>addD(monday(d),i));
+    body=`<div class="bkw"><table class="bkres"><tr><th></th>${days.map(x=>`<th class="${x===TODAY()?'tdy':''}">${JC[pd(x).getDay()]}<br>${pd(x).getDate()}</th>`).join('')}</tr>${R.map(r=>`<tr><th scope="row">${esc(r.nom)}</th>${days.map(x=>{const o=bkOcc(cfg,x,[r]);const bg=o.rate?mixC(cfg.color,'#FFFFFF',1-(.15+.85*o.rate)):'#FFFFFF';return `<td><button data-act="bkDay" data-d="${x}" style="background:${bg};color:${inkOn(bg)}" aria-label="${esc(r.nom)} ${dLong(x)} : ${pct0(o.rate)}">${pct0(o.rate)}</button></td>`}).join('')}</tr>`).join('')}</table></div><div class="xs muted" style="margin-top:6px">Occupation de chaque ressource, jour par jour. Touche une case pour ouvrir la journée.</div>`}
+  else body=bkMonth(cfg,d);
+  const o=bkOcc(cfg,d,R);
+  return `${banner}${nav}${v!=='mois'?`<div class="bkfill"><div><b>${pct0(o.rate)}</b> de remplissage ${v==='jour'?'aujourd\'hui':'ce jour-là'}${cfg.target!=null?` · prévu ${pct0(cfg.target())}`:''}</div><div class="bkbar"><i style="width:${o.rate*100}%;background:${cfg.color}"></i>${cfg.target!=null?`<em style="left:${cfg.target()*100}%"></em>`:''}</div><div class="xs muted">${o.taken} pris · ${o.free} libres${o.freeHp!=null?` dont <b>${o.freeHp}</b> en heure pleine`:''}</div></div>`:''}
+  ${body}${bkLegend(cfg)}`}
+function bkOcc(cfg,d,R){let taken=0,free=0,freeHp=cfg.hp?0:null;for(const r of R)for(const m of cfg.slots(d)){const b=cfg.at(d,r.id,m);if(b&&b.group){const x=Math.min(1,b.pers/b.cap);taken+=x;free+=1-x;if(x<1&&cfg.hp&&cfg.hp(d,m))freeHp+=1-x}else if(b&&b.type!=='blo')taken++;else if(!b){free++;if(cfg.hp&&cfg.hp(d,m))freeHp++}}const n=taken+free;return {taken:Math.round(taken),free:Math.round(free),freeHp:freeHp==null?null:Math.round(freeHp),rate:n?taken/n:0}}
+function bkGrid(cfg,cols,dayForRows){const rowsDay=dayForRows||cols[0].d,S=cfg.slots(rowsDay),RH=52,GAP=4,HH=42,du=cfg.dur;
+  const nowM=(()=>{const n=new Date();return n.getHours()*60+n.getMinutes()})();const showNow=cols.some(c=>c.d===TODAY());
+  let line='';if(showNow&&S.length){const i=S.findIndex(m=>nowM>=m&&nowM<m+du);if(i>=0){const top=HH+GAP+i*(RH+GAP)+(nowM-S[i])/du*RH;line=`<div class="bknow" style="top:${top}px"><span>${hm(nowM)}</span></div>`}}
+  return `<div class="bkw" tabindex="-1"><div class="bk" style="grid-template-columns:50px repeat(${cols.length},minmax(${cfg.colMin||82}px,1fr));grid-template-rows:${HH}px;grid-auto-rows:${RH}px;row-gap:${GAP}px">
+   <div class="bkh0"></div>${cols.map(c=>{const o=bkOcc(cfg,c.d,[{id:c.key}]);return `<div class="bkh ${c.today?'tdy':''}"><b>${esc(c.nom)}</b><small>${c.sub?esc(c.sub)+' · ':''}${pct0(o.rate)}</small></div>`}).join('')}
+   ${S.map((m,ri)=>`<div class="bkt ${cfg.hp&&cfg.hp(rowsDay,m)?'hp':''}">${hm(m)}</div>${cols.map((c,ci)=>bkCell(cfg,c.d,c.key,m,ri,ci)).join('')}`).join('')}${line}</div></div>`}
+function bkCell(cfg,d,rid,m,ri,ci){const b=cfg.at(d,rid,m),k=d+'|'+rid+'|'+m,sel=UI.bk===k,hp=cfg.hp&&cfg.hp(d,m),nav=`data-ri="${ri}" data-ci="${ci}"`;
+  if(!b)return `<button class="bkf ${hp?'hp':''} ${sel?'sel':''}" data-act="bkOpen" data-k="${k}" ${nav} aria-label="Libre ${hm(m)}${hp?', heure pleine':''}"><span>+</span></button>`;
+  if(b.group){if(b.list.every(x=>+x.h<m))return `<button class="bkb bkgp cont" style="background:${mixC(cfg.color,'#FFFFFF',.8)};color:#0E0E0D" data-act="bkOpen" data-k="${k}" ${nav} aria-label="Suite ${hm(m)}"><b>↳ suite</b><span>${b.pers}/${b.cap}</span></button>`;const full=b.pers>=b.cap,bg=full?shadeBg(cfg.color,'dark'):mixC(cfg.color,'#FFFFFF',.74-.6*Math.min(1,b.pers/b.cap)),lab=`${b.pers}/${b.cap} place${b.cap>1?'s':''}`;
+    return `<button class="bkb bkgp ${sel?'sel':''}" style="background:${bg};color:${inkOn(bg)}" data-act="bkOpen" data-k="${k}" ${nav} aria-label="${esc(b.resNom||'')} ${hm(m)} : ${lab}${full?', complet':''}"><b>${full?'Complet':lab}</b><span>${full?lab:esc(b.nom||'')}</span></button>`}
+  const T=cfg.types[b.type]||{l:b.type},cont=b.h!=null&&+b.h<m,dur=+b.dur||cfg.dur;
+  if(b.type==='blo')return `<button class="bkb blo ${sel?'sel':''}" data-act="bkOpen" data-k="${k}" ${nav} aria-label="Bloqué ${hm(m)}"><b>${esc(b.nom||'Bloqué')}</b></button>`;
+  const cap=b.cap?`<span class="bkcap">${b.pers||0}/${b.cap}</span>`:'';
+  const pend=b.statut==='attente';
+  return `<button class="bkb ${cont?'cont':''} ${pend?'pend':''} ${b.fictif?'sim':''} ${sel?'sel':''}" style="${pend?`border:2px dashed ${cfg.color};background:${mixC(cfg.color,'#FFFFFF',.88)};color:#0E0E0D`:bkStyle(cfg,b.type)}" data-act="bkOpen" data-k="${k}" ${nav} aria-label="${esc(T.l)} ${esc(b.nom||'')} ${hm(m)}">${cont?'<b>↳ suite</b>':`<b>${esc(b.nom||T.l)}</b><span>${pend?'À valider · ':''}${esc(T.short||T.l)} · ${dur>=60?Math.floor(dur/60)+' h'+(dur%60?String(dur%60).padStart(2,'0'):''):dur+' min'}</span>${cap}`}</button>`}
+function bkLegend(cfg){return `<div class="bklg">${Object.keys(cfg.types).map(k=>{const T=cfg.types[k];return `<span><i class="${T.shade==='blo'?'blo':''}" style="${bkStyle(cfg,k)}"></i>${esc(T.l)}</span>`}).join('')}<span><i class="lib"></i>Libre</span>${cfg.hp?'<span><i class="lhp"></i>Libre en heure pleine</span>':''}</div>`}
+function bkMonth(cfg,d){const f=pd(d);f.setDate(1);const first=ymd(f),nd=new Date(f.getFullYear(),f.getMonth()+1,0).getDate(),off=(f.getDay()+6)%7;let c='';for(let i=0;i<off;i++)c+='<td class="e"></td>';
+  for(let i=0;i<nd;i++){const x=addD(first,i),m=cfg.monthCell?cfg.monthCell(x):'';c+=`<td><button data-act="${cfg.monthAct||'bkDay'}" data-d="${x}" class="${x===TODAY()?'tdy':''}"><b>${i+1}</b>${m}</button></td>`;if((off+i)%7===6)c+='</tr><tr>'}
+  return `<div class="bkw"><table class="bkmo"><tr>${['lun.','mar.','mer.','jeu.','ven.','sam.','dim.'].map(x=>`<th>${x}</th>`).join('')}</tr><tr>${c}</tr></table></div>`}
+// ---------- fiche de réservation (création, détail, modification, déplacement, annulation)
+function bkSheet(cfg){if(!UI.bk)return '';const [d,rid,m0]=UI.bk.split('|'),m=+m0,b=UI.bkid&&cfg.byId?cfg.byId(UI.bkid):cfg.at(d,rid,m),ro=NET&&NET.ro,r=cfg.res().find(x=>x.id===rid)||{nom:rid};
+  const head=`<div class="shh"><div><div class="shk">${esc(cfg.nom)} · ${esc(r.nom)}</div><h2>${dLong(d)} · ${hm(m)}</h2><div class="xs muted">${cfg.hp?(cfg.hp(d,m)?'Heure pleine':'Heure creuse')+' · ':''}${cfg.price&&cfg.price(d,m)!=null?eur(cfg.price(d,m))+' TTC':''}</div></div><button class="shx" data-set="bk=" aria-label="Fermer">×</button></div>`;
+  let inner;
+  if(b&&b.group&&!UI.bkedit){const full=b.pers>=b.cap;
+    inner=`<div class="shd"><h3>${b.pers} sur ${b.cap} place${b.cap>1?'s':''}${full?' · complet':''}</h3><div class="list">${b.list.map(x=>{const T=cfg.types[x.type]||{l:x.type};return `<${x.reel?`button type="button" data-act="bkPick" data-id="${x.id}"`:'div'} class="it bkli"><div class="m"><div class="n">${esc(x.nom||T.l)}</div><div class="sub">${esc(T.l)} · ${hm(+x.h)} à ${hm(+x.h+(+x.dur||cfg.dur))} · ${x.pers||1} pers.${x.fictif?' · simulée':''}</div></div>${x.reel?'<div class="r">›</div>':''}</${x.reel?'button':'div'}>`}).join('')}</div></div>
+     ${ro||full?'':'<div class="shb"><button class="btn pri" data-act="bkEdit" data-new="1">Ajouter une réservation</button></div>'}`}
+  else if(b&&b.reel&&!UI.bkedit){const T=cfg.types[b.type]||{l:b.type};
+    inner=`<div class="shd"><span class="stt" style="${bkStyle(cfg,b.type)}">${esc(T.l)}</span>${b.statut==='attente'?' <span class="tag t-V">À valider par le responsable</span>':b.statut==='ok'?' <span class="tag t-R">Validée</span>':''}<h3>${esc(b.nom||'')}</h3>
+     ${[['Téléphone',b.tel],['E-mail',b.mail],['Personnes',b.pers],['Durée',(b.dur||cfg.dur)+' min'],['Source',BKSRC[b.src]],['Notes',b.notes]].concat((cfg.fields||[]).map(f=>[f.l,f.show?f.show(b[f.k]):b[f.k]])).filter(x=>x[1]!=null&&x[1]!=='').map(([l,v])=>`<div class="rowf"><div class="lab">${l}</div><span>${esc(String(v))}</span></div>`).join('')}</div>
+     ${!ro&&b.statut==='attente'?`<div class="shb"><button class="btn pri" data-act="bkVal" data-id="${b.id}" data-v="ok">Valider</button><button class="btn" data-act="bkVal" data-id="${b.id}" data-v="non">Refuser</button></div>`:''}
+     ${ro?'':`<div class="shb"><button class="btn ${b.statut==='attente'?'':'pri'}" data-act="bkEdit">Modifier</button><button class="btn" data-act="bkEdit" data-mv="1">Déplacer</button><button class="btn" data-act="bkDel" data-id="${b.id}">Annuler la réservation</button></div>`}`}
+  else if(b&&b.fictif&&!UI.bkedit)inner=`<div class="shd"><span class="stt" style="${bkStyle(cfg,b.type)}">${esc((cfg.types[b.type]||{}).l||'')}</span><h3>${esc(b.nom||'')}</h3><div class="alert i"><span class="ic">i</span><div>Réservation simulée d'après le prévisionnel, pour montrer l'outil.</div></div></div>${ro?'':'<div class="shb"><button class="btn pri" data-act="bkEdit" data-new="1">Mettre une vraie réservation ici</button></div>'}`;
+  else if(b&&b.type==='blo'&&!b.reel)inner=`<div class="shd"><h3>${esc(b.nom||'Bloqué')}</h3></div>`;
+  else inner=ro?'<p class="small muted">Créneau libre.</p>':bkForm(cfg,b&&b.reel&&!UI.bknew?b:null,b&&b.reel&&!UI.bknew?b.d:d,b&&b.reel&&!UI.bknew&&b.r!=null?String(b.r):rid,b&&b.reel&&!UI.bknew?+b.h:m);
+  return `<div class="shbg" data-set="bk=" aria-hidden="true"></div><aside class="sheet" role="dialog" aria-modal="true" aria-label="Réservation">${head}${inner}</aside>`}
+function bkForm(cfg,b,d,rid,m){const v=(k,def)=>b&&b[k]!=null?b[k]:def,F=(k,l,inp)=>`<label class="shf"><span>${l}</span>${inp}</label>`,mv=UI.bkmv||!b;
+  const sel=(k,opts,cur)=>`<select id="bk-${k}">${opts.map(([a,l])=>`<option value="${esc(a)}" ${String(a)===String(cur)?'selected':''}>${esc(l)}</option>`).join('')}</select>`;
+  const extra=(cfg.fields||[]).map(f=>{const cur=v(f.k,f.def);
+    if(f.type==='seg')return F(f.k,f.l,`<span class="seg sm shseg" data-k="${f.k}">${f.opts.map(o=>`<button type="button" data-act="bkSeg" data-k="${f.k}" data-v="${esc(o)}" class="${String(o)===String(cur)?'on':''}">${esc(String(o))}</button>`).join('')}</span><input type="hidden" id="bk-${f.k}" value="${esc(cur)}">`);
+    if(f.type==='check')return `<label class="shc"><input type="checkbox" id="bk-${f.k}" ${cur?'checked':''}> ${f.l}</label>`;
+    if(f.type==='select')return F(f.k,f.l,sel(f.k,f.opts.map(o=>Array.isArray(o)?o:[o,o]),cur));
+    return F(f.k,f.l,`<input type="number" id="bk-${f.k}" min="0" value="${esc(cur??'')}">`)}).join('');
+  const types=Object.keys(cfg.types).filter(k=>!cfg.types[k].noform).map(k=>[k,cfg.types[k].l]);
+  return `<form class="shform" data-act="noop" onsubmit="return false">
+   <div class="sh2">${F('prenom','Prénom',`<input id="bk-prenom" autocomplete="off" value="${esc(v('prenom',''))}">`)}${F('nomf','Nom',`<input id="bk-nomf" autocomplete="off" value="${esc(v('nomf',''))}">`)}</div>
+   <div class="sh2">${F('tel','Téléphone',`<input id="bk-tel" type="tel" inputmode="tel" value="${esc(v('tel',''))}">`)}${F('mail','E-mail',`<input id="bk-mail" type="email" value="${esc(v('mail',''))}">`)}</div>
+   <div class="sh2">${F('type',cfg.typeLabel||'Type de réservation',sel('type',types,v('type',cfg.defType?cfg.defType(rid):types[0][0])))}${F('dur','Durée',sel('dur',cfg.durs.map(x=>[x,x>=60?Math.floor(x/60)+' h'+(x%60?String(x%60).padStart(2,'0'):''):x+' min']),v('dur',cfg.defType&&cfg.types[cfg.defType(rid)].dur||cfg.dur)))}</div>
+   <div class="sh2">${F('pers','Personnes',`<input id="bk-pers" type="number" min="1" max="${cfg.persMax||99}" value="${esc(v('pers',cfg.persDef||1))}">`)}${F('src','Source',sel('src',Object.entries(BKSRC),v('src','tel')))}</div>
+   ${extra}
+   ${cfg.formNote?`<div class="xs muted">${esc(cfg.formNote)}</div>`:''}
+   ${F('notes','Notes',`<textarea id="bk-notes" rows="2">${esc(v('notes',''))}</textarea>`)}
+   ${mv?`<div class="sh3">${F('d','Date',`<input type="date" id="bk-d" value="${d}">`)}${F('r','Ressource',sel('r',cfg.res().map(x=>[x.id,x.nom]),rid))}${F('h','Début',sel('h',cfg.slots(d).map(x=>[x,hm(x)]),m))}</div>`:''}
+   <div class="shb"><button class="btn pri" data-act="bkSave" ${b?`data-id="${b.id}"`:''}>${b?'Enregistrer':'Réserver'}</button><button class="btn" data-set="bk=">Fermer</button></div></form>`}
+Object.assign(ACT,{
+  bkOpen(t){UI.bk=t.dataset.k;UI.bkid=null;UI.bkedit=null;UI.bknew=null;UI.bkmv=null;render();setTimeout(()=>{const f=document.querySelector('.sheet input,.sheet button');if(f)f.focus()},30)},
+  bkNav(t){const n=+t.dataset.n,d=bkDate(),v=UI.bkv||'jour';if(v==='mois'){const x=pd(d);x.setDate(1);x.setMonth(x.getMonth()+n);UI.bkd=ymd(x)}else UI.bkd=addD(d,n*(v==='jour'?1:7));UI.bk=null;render()},
+  bkVal(t){const cfg=POLECFG[UI.pole];cfg.setStatut(t.dataset.id,t.dataset.v);UI.bk=null;UI.bkid=null;render();toast(t.dataset.v==='ok'?'Réservation validée':'Demande refusée et retirée du planning')},
+  bkGo(t){UI.sub='planning';UI.bkv='jour';UI.bk=t.dataset.k;UI.bkd=t.dataset.k.split('|')[0];UI.bkid=t.dataset.id;render()},
+  bkPick(t){UI.bkid=t.dataset.id;UI.bkedit=null;render()},
+  bkDay(t){UI.bkd=t.dataset.d;UI.bkv='jour';render()},
+  bkEdit(t){UI.bkedit=1;UI.bknew=t.dataset.new?1:null;UI.bkmv=t.dataset.mv?1:null;render()},
+  bkSeg(t){const k=t.dataset.k;document.getElementById('bk-'+k).value=t.dataset.v;t.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===t))},
+  bkSave(t){const cfg=POLECFG[UI.pole],[d0,r0,m0]=UI.bk.split('|'),g=id=>{const e=document.getElementById('bk-'+id);return e?(e.type==='checkbox'?e.checked:e.value):undefined};
+    const rec={prenom:g('prenom').trim(),nomf:g('nomf').trim(),tel:g('tel').trim(),mail:g('mail').trim(),type:g('type'),dur:+g('dur'),pers:+g('pers')||1,src:g('src'),notes:g('notes').trim(),d:g('d')||d0,r:g('r')||r0,h:+(g('h')||m0)};
+    (cfg.fields||[]).forEach(f=>{let x=g(f.k);if(f.type==='num'||(f.type==='seg'&&f.opts.every(o=>typeof o==='number')))x=+x;rec[f.k]=x});
+    if(!rec.prenom&&!rec.nomf&&rec.type!=='blo'){toast('Indique au moins un prénom ou un nom');return}
+    if(rec.mail&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(rec.mail)){toast('E-mail invalide');return}
+    const err=cfg.save(rec,t.dataset.id||null);if(err){toast(err);return}
+    UI.bk=null;UI.bkid=null;UI.bkd=rec.d;UI.bkedit=null;UI.bknew=null;UI.bkmv=null;render();toast(t.dataset.id?'Réservation modifiée':'Réservation enregistrée')},
+  bkDel(t){const cfg=POLECFG[UI.pole];if(UI._del!==t.dataset.id){UI._del=t.dataset.id;t.textContent='Toucher encore pour confirmer';setTimeout(()=>{UI._del=null},4000);return}UI._del=null;cfg.del(t.dataset.id);UI.bk=null;UI.bkid=null;render();toast('Réservation annulée')}
+});
+// clavier : flèches dans la grille, Échap pour fermer la fiche
+document.addEventListener('change',e=>{const t=e.target;if(t.id!=='bk-type')return;const cfg=POLECFG[UI.pole],T=cfg&&cfg.types[t.value],du=document.getElementById('bk-dur');if(T&&T.dur&&du)du.value=T.dur});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&UI.bk){UI.bk=null;UI.bkid=null;render();return}
+  const a=document.activeElement;if(!a||a.dataset.ri==null)return;const d={ArrowUp:[-1,0],ArrowDown:[1,0],ArrowLeft:[0,-1],ArrowRight:[0,1]}[e.key];if(!d)return;
+  const n=document.querySelector(`.bk [data-ri="${+a.dataset.ri+d[0]}"][data-ci="${+a.dataset.ci+d[1]}"]`);if(n){e.preventDefault();n.focus();n.scrollIntoView({block:'nearest',inline:'nearest'})}});
+// ---------- onglets communs réutilisables
+function vSourcesCommon(cfg,stats,extra){const tot=Object.values(stats).reduce((a,b)=>a+b,0)||1,M=Math.max(...Object.values(stats),1);
+  return `<h2>D'où viennent les réservations</h2><div class="card"><div class="bars">${Object.keys(BKSRC).map(k=>`<div class="br"><div class="bl"><span class="bn">${BKSRC[k]}</span><span class="bv">${nf0.format(stats[k]||0)} · ${pct0((stats[k]||0)/tot)}</span></div><div class="bt"><i class="bm" style="width:${(stats[k]||0)/M*100}%;background:${cfg.color}"></i></div></div>`).join('')}</div>
+  <div class="xs muted" style="margin-top:6px">Sur les 4 dernières semaines${cfg.simOn()?', données simulées comprises':''}. La source se choisit dans la fiche de chaque réservation.</div></div>${extra||''}`}
+function vOffreCommon(cfg){const O=cfg.offre();return `<h2>Prestations et tarifs</h2><div class="ofg">${O.map(o=>`<div class="ofc" style="--pc:${cfg.color}"><div class="ofn">${esc(o.nom)}</div><div class="ofp">${o.prix==null?'—':eur0(o.prix)}<small>${esc(o.unite||'')}</small></div>${o.det?`<div class="xs muted">${esc(o.det)}</div>`:''}<div class="ofs">${o.conf==='hyp'?'<span class="tag t-V">Hypothèse à valider</span>':o.conf==='est'?'<span class="tag t-E">Estimation</span>':'<span class="tag t-R">PRÉVI GLOBAL</span>'}</div></div>`).join('')}</div>`}
+// ---------- statistiques communes (4 dernières semaines) : occupation par ressource, par jour, répartition par type
+function bkStats(cfg){const T=TODAY(),R=cfg.res(),days=[...Array(28)].map((_,i)=>addD(T,i-28)),byR={},byD=[0,0,0,0,0,0,0].map(()=>[0,0]),byT={};
+  for(const d of days){const w=(pd(d).getDay()+6)%7;for(const r of R){const o=bkOcc(cfg,d,[r]);byR[r.id]=(byR[r.id]||0)+o.rate/28;byD[w][0]+=o.rate;byD[w][1]++}
+    for(const b of (cfg.dayList?cfg.dayList(d):[]))if(b.type!=='blo')byT[b.type]=(byT[b.type]||0)+(+b.pers||1)}
+  const bar=(l,v,txt)=>`<div class="br"><div class="bl"><span class="bn">${esc(l)}</span><span class="bv">${txt}</span></div><div class="bt"><i class="bm" style="width:${Math.min(1,v)*100}%;background:${cfg.color}"></i></div></div>`,tt=Object.values(byT).reduce((a,b)=>a+b,0)||1;
+  return `<h2>Occupation par ${esc(cfg.resLabel||'ressource')}</h2><div class="card"><div class="bars">${R.map(r=>bar(r.nom,byR[r.id]||0,pct0(byR[r.id]||0))).join('')}</div></div>
+  <h2>Par jour de la semaine</h2><div class="card"><div class="bars">${['lun.','mar.','mer.','jeu.','ven.','sam.','dim.'].map((l,i)=>{const v=byD[i][1]?byD[i][0]/byD[i][1]:0;return bar(l,v,pct0(v))}).join('')}</div></div>
+  ${Object.keys(byT).length?`<h2>Par prestation</h2><div class="card"><div class="bars">${Object.keys(cfg.types).filter(k=>byT[k]).map(k=>bar(cfg.types[k].l,byT[k]/tt,nf0.format(byT[k])+' pers. · '+pct0(byT[k]/tt))).join('')}</div></div>`:''}
+  <div class="xs muted">Sur les 4 dernières semaines${cfg.simOn()?', données simulées comprises':''}.</div>`}
+// ---------- pôles à places (espaces partagés, cours collectifs, cabines) : une seule mécanique
+// o : {id, nom, color, open, close (heures), step (min), res:[{id,nom,cap,kind}], types:{k:{l,short,kind,dur,shade}}, durs,
+//      hp(d,m), price(type,dur,d,m) TTC par personne, tva, simLabel, prevCA4w() HT, target(), offre(), resLabel}
+// Réservations réelles : complexe.poles[i].resas [{id,d,r,h,dur,type,prenom,nomf,nom,tel,mail,pers,src,notes,...champs}]
+function groupPole(o){const P=()=>pole(o.id),RS=()=>P().resas||[],path=()=>`complexe.poles.${pIdx(o.id)}.resas`,cache={};
+  const fict=d=>{if(!SEED[o.id]||P().fictif===false)return [];const T=TODAY();if(d<addD(T,-84)||d>addD(T,13))return [];return cache[d]||(cache[d]=SEED[o.id](d,c).map((x,i)=>Object.assign({fictif:true,id:'f'+i,d},x)))};
+  const day=d=>RS().filter(x=>x.d===d).map(x=>Object.assign({reel:true},x,{r:String(x.r),nom:x.nom||[x.prenom,x.nomf].filter(Boolean).join(' ')})).concat(fict(d));
+  const over=(x,m)=>m>=+x.h&&m<+x.h+(+x.dur||c.dur);
+  const c={id:o.id,nom:o.nom,color:o.color,views:o.views||['jour','semaine','ressource'],colMin:o.colMin||86,dur:o.dur,durs:o.durs,persDef:1,get persMax(){return Math.max(...o.res.map(r=>r.cap))},formNote:o.formNote,
+    types:o.types,fields:o.fields||[],typeLabel:o.typeLabel||'Prestation',resLabel:o.resLabel,simLabel:o.simLabel,
+    res(){return o.res.map(r=>Object.assign({sub:r.cap>1?r.cap+' places':''},r))},
+    slots(){const a=[];for(let m=o.open*60;m+o.step<=o.close*60;m+=o.step)a.push(m);return a},
+    hp:o.hp,price(d,m){return o.price(o.defPriceType||Object.keys(o.types)[0],o.dur,d,m)},
+    simOn(){return !!SEED[o.id]&&P().fictif!==false},
+    defType(rid){const r=o.res.find(x=>x.id===rid);const k=Object.keys(o.types).find(k=>r&&o.types[k].kind===r.kind);return k||Object.keys(o.types)[0]},
+    dayList:day,list(d,rid,m){return day(d).filter(x=>x.r===rid&&over(x,m))},
+    byId(id){const x=RS().find(r=>r.id===id);return x?Object.assign({reel:true},x,{r:String(x.r),nom:x.nom||[x.prenom,x.nomf].filter(Boolean).join(' ')}):null},
+    at(d,rid,m){const L=this.list(d,rid,m);if(!L.length)return null;const bl=L.find(x=>x.type==='blo');if(bl)return Object.assign({nom:bl.nom||'Bloqué'},bl);
+      const r=o.res.find(x=>x.id===rid)||{cap:1};if(r.cap<=1)return L[0];
+      const pers=L.reduce((a,x)=>a+(+x.pers||1),0),ty=[...new Set(L.map(x=>(o.types[x.type]||{}).short||(o.types[x.type]||{}).l))];
+      return {group:true,cap:r.cap,pers,list:L,type:L[0].type,nom:ty.join(', '),resNom:r.nom}},
+    save(rec,id){const a=clone(RS()),T=o.types[rec.type]||{},end=rec.h+rec.dur;let r=o.res.find(x=>x.id===rec.r);
+      if(end>o.close*60)return 'La réservation dépasse l\'heure de fermeture ('+o.close+' h)';
+      if(rec.type!=='blo'&&T.kind&&(!r||r.kind!==T.kind)){const ok=o.res.filter(x=>x.kind===T.kind);r=ok.find(x=>fits(x,rec,id))||ok[0];if(!r)return 'Aucun espace pour cette prestation';rec.r=r.id}
+      if(!r)return 'Ressource inconnue';const why=fitWhy(r,rec,id);if(why)return why;
+      const prev=id?RS().find(z=>z.id===id):null;const x={statut:rec.type==='blo'||!o.validation?undefined:prev&&prev.statut?prev.statut:'attente',d:rec.d,r:r.id,h:rec.h,dur:rec.dur,type:rec.type,prenom:rec.prenom,nomf:rec.nomf,nom:[rec.prenom,rec.nomf].filter(Boolean).join(' ')||(rec.type==='blo'?'Bloqué':''),tel:rec.tel,mail:rec.mail,pers:rec.type==='blo'?0:rec.pers,src:rec.src,notes:rec.notes};
+      (o.fields||[]).forEach(f=>x[f.k]=rec[f.k]);
+      if(id){const i=a.findIndex(z=>z.id===id);a[i]=Object.assign({id},x)}else a.push(Object.assign({id:'r'+Date.now().toString(36)},x));
+      commit(path(),a,`${o.nom} · ${(o.types[x.type]||{}).l||x.type} ${r.nom} ${dShort(x.d)} ${hm(x.h)}${x.nom?' ('+x.nom+')':''}`);return null},
+    del(id){const a=clone(RS()),i=a.findIndex(x=>x.id===id);if(i<0)return;const z=a.splice(i,1)[0];commit(path(),a,`${o.nom} · annulation ${dShort(z.d)} ${hm(z.h)}`)},
+    setStatut(id,v){const a=clone(RS()),i=a.findIndex(x=>x.id===id);if(i<0)return;const z=a[i];if(v==='ok'){a[i]=Object.assign({},z,{statut:'ok'});commit(path(),a,`${o.nom} · validée ${dShort(z.d)} ${hm(z.h)}${z.nom?' ('+z.nom+')':''}`)}else{a.splice(i,1);commit(path(),a,`${o.nom} · refusée ${dShort(z.d)} ${hm(z.h)}${z.nom?' ('+z.nom+')':''}`)}},
+    target:o.target,offre:o.offre,
+    kpi(){const T=TODAY();let ca=0,n=0,nb=0,occ=0;for(let i=1;i<=28;i++){const d=addD(T,-i);for(const x of day(d)){if(x.type==='blo')continue;const p=+x.pers||1;n+=p;nb++;const pr=o.price(x.type,+x.dur||o.dur,d,+x.h);if(pr==null)ca=null;else if(ca!=null)ca+=pr*p/(1+(o.tva||.2))}occ+=bkOcc(this,d,this.res()).rate/28}
+      const pv=o.prevCA4w?o.prevCA4w():null,tg=o.target?o.target():null;
+      return {ca,caS:ca==null?(o.caNote||'tarifs non renseignés'):`4 dernières semaines, HT${pv?' · prévu '+kE(pv):''}`,occ,occS:tg!=null?'prévu '+pct0(tg):'',pm:nb&&ca!=null?ca/nb:null,pmS:'HT par réservation',n,nS:o.nLabel||'personnes accueillies',ecart:pv?ca/pv-1:null,eS:pv?'CA contre le PRÉVI GLOBAL':'pas de chiffre au PRÉVI GLOBAL',sim:this.simOn()}},
+    tab:{planning:x=>bkCal(x),stats:x=>kpiStrip(x.kpi())+bkStats(x),prev:x=>kpiStrip(x.kpi())+vGPrev(P()),equipe:()=>vGEquipe(P()),
+      sources:x=>{const st={},T=TODAY();for(let i=1;i<=28;i++)for(const b of day(addD(T,-i)))if(b.type!=='blo')st[b.src||'place']=(st[b.src||'place']||0)+1;return vSourcesCommon(x,st)},
+      pilot:x=>{const T=TODAY(),W=RS().filter(z=>z.statut==='attente'&&z.d>=T).sort((a,b)=>(a.d+hm(a.h)).localeCompare(b.d+hm(b.h)));
+        return kpiStrip(x.kpi())+(o.validation?`<h2>Demandes à valider</h2><div class="stack">${W.length?W.map(z=>`<div class="alert w"><span class="ic">!</span><div><b>${esc(z.nom||'')}</b> · ${esc((o.types[z.type]||{}).l||'')} · ${dLong(z.d)} à ${hm(z.h)}. <a href="#" data-act="bkGo" data-k="${z.d}|${z.r}|${z.h}" data-id="${z.id}">Ouvrir</a></div></div>`).join(''):'<div class="alert i"><span class="ic">✓</span><div>Aucune demande en attente.</div></div>'}</div>`:'')+vGPilot(P())},offre:x=>vOffreCommon(x)+(o.offreExtra?o.offreExtra():'')}};
+  function fitWhy(r,rec,id){for(let m=rec.h;m<rec.h+rec.dur;m+=o.step){const L=day(rec.d).filter(x=>x.r===r.id&&x.id!==id&&over(x,m));
+      if(L.some(x=>x.type==='blo'))return r.nom+' est bloqué à '+hm(m);if(rec.type==='blo'&&L.some(x=>x.reel))return 'Il y a déjà des réservations à '+hm(m)+' : déplace-les avant de bloquer';
+      const u=L.reduce((a,x)=>a+(+x.pers||1),0);if(rec.type!=='blo'&&u+rec.pers>r.cap)return r.cap<=1?r.nom+' est déjà pris à '+hm(m):`${r.nom} : plus que ${Math.max(0,r.cap-u)} place(s) à ${hm(m)}`}return null}
+  function fits(r,rec,id){return !fitWhy(r,rec,id)}
+  return c}
+
+// ================= CONFIG DU PÔLE BIEN-ÊTRE (sauna, hammam, bain froid, massages)
+// PRÉVI GLOBAL, onglet Bien-être : capacité 10 pers. pour tout l'espace (B21), entrée 15 € en heure creuse et 20 € en heure pleine (B19, B20),
+// 20 entrées par jour en semaine et 40 le week-end (B15, B16), la moitié en heure pleine en semaine (B17), tout le week-end en heure pleine.
+// HYPOTHÈSES À VALIDER : partage des 10 places (sauna 4, hammam 4, bain froid 2), 2 cabines de massage, horaires 9 h à 21 h,
+// heure pleine en semaine à partir de 17 h, massage 65 € (1 h) et 90 € (1 h 30).
+const BEP=()=>PV()&&PV().bienetre.h,BEg=k=>BEP()?+BEP()[k][0]:null;
+POLECFG.bienetre=groupPole({id:'bienetre',nom:'Bien-être',color:'#9DB4BF',open:9,close:21,step:30,dur:60,durs:[30,60,90],resLabel:'espace',
+  res:[{id:'sauna',nom:'Sauna',cap:4,kind:'sauna'},{id:'hammam',nom:'Hammam',cap:4,kind:'hammam'},{id:'froid',nom:'Bain froid',cap:2,kind:'froid'},
+       {id:'cab1',nom:'Cabine massage 1',cap:1,kind:'cab'},{id:'cab2',nom:'Cabine massage 2',cap:1,kind:'cab'}],
+  types:{sauna:{l:'Sauna',kind:'sauna',dur:60},hammam:{l:'Hammam',kind:'hammam',dur:60,shade:'mid'},froid:{l:'Bain froid',short:'Froid',kind:'froid',dur:30,shade:'tint'},
+         massage:{l:'Massage',kind:'cab',dur:60,shade:'dark'},blo:{l:'Bloqué',shade:'blo'}},
+  hp(d,m){const w=pd(d).getDay();return w===0||w===6||m>=17*60},
+  price(type,dur,d,m){if(type==='massage')return dur>=90?90:65;return this.hp(d,m)?(BEg('prix_plein')??20):(BEg('prix_creux')??15)},
+  get tva(){return BEg('tva')??.2},nLabel:'entrées et massages',
+  prevCA4w(){return PV()?xlY('bienetre',0).CA/(BEg('semaines')||51)*4:null},
+  target(){if(!BEP())return null;return (BEg('e_sem')*5+BEg('e_we')*2)/(BEg('capacite')*12*7)},
+  offre(){return [
+    {nom:'Entrée en heure creuse',prix:BEg('prix_creux'),unite:' TTC',det:'Accès sauna, hammam et bain froid. En semaine avant 17 h.'},
+    {nom:'Entrée en heure pleine',prix:BEg('prix_plein'),unite:' TTC',det:'En semaine à partir de 17 h et tout le week-end.'},
+    {nom:'Massage 1 h',prix:65,unite:' TTC',det:'Absent du prévisionnel.',conf:'hyp'},
+    {nom:'Massage 1 h 30',prix:90,unite:' TTC',det:'Absent du prévisionnel.',conf:'hyp'}]}});
+
+// ================= CONFIG DES PÔLES SANTÉ : KINÉ, OSTÉO, TEST À L'EFFORT ET CARDIO
+// Locataires extérieurs de la SCI : leur chiffre d'affaires ne compte pas dans LMF Padel, aucun tarif saisi.
+// Chaque réservation part « À valider » : le responsable du pôle la valide ou la refuse.
+// Aucune donnée de santé : pas de motif de consultation, seulement le type de séance (consigne du projet).
+// HYPOTHÈSES À VALIDER : nombre de cabines, horaires 8 h à 20 h, durées.
+const SANTE_NOTE='Pas de motif médical ici : seulement le type de séance.';
+function santePole(o){return groupPole(Object.assign({views:['jour','semaine','ressource'],validation:true,formNote:SANTE_NOTE,typeLabel:'Type de séance',
+  simLabel:'Données simulées (hypothèses : pôle loué, pas de chiffre au PRÉVI GLOBAL)',price(){return null},caNote:'CA du locataire, hors LMF Padel',nLabel:'patients accueillis',
+  hp(d,m){return m>=17*60||(m>=12*60&&m<14*60)},offre(){return Object.keys(this.types).filter(k=>k!=='blo').map(k=>({nom:this.types[k].l,prix:null,unite:'',det:`${this.types[k].dur} min. Tarif fixé par le praticien.`,conf:'hyp'}))}},o))}
+POLECFG.kine=santePole({id:'kine',nom:'Kinésithérapie',color:'#8FA394',open:8,close:20,step:30,dur:30,durs:[30,45,60],resLabel:'cabine',
+  res:[{id:'k1',nom:'Cabine kiné 1',cap:1,kind:'k'},{id:'k2',nom:'Cabine kiné 2',cap:1,kind:'k'}],
+  types:{seance:{l:'Séance',kind:'k',dur:30},bilan:{l:'Bilan',kind:'k',dur:45,shade:'dark'},blo:{l:'Bloqué',shade:'blo'}}});
+POLECFG.osteo=santePole({id:'osteo',nom:'Ostéopathie',color:'#8FA394',open:8,close:20,step:45,dur:45,durs:[45,90],resLabel:'cabine',
+  res:[{id:'o1',nom:'Cabine ostéo',cap:1,kind:'o'}],
+  types:{consult:{l:'Consultation',kind:'o',dur:45},blo:{l:'Bloqué',shade:'blo'}}});
+POLECFG.effort=santePole({id:'effort',nom:'Test à l\'effort & cardio',color:'#B07A3B',open:8,close:20,step:30,dur:60,durs:[30,60,90],resLabel:'salle',
+  res:[{id:'e1',nom:'Salle de test',cap:1,kind:'e'}],
+  types:{effort:{l:'Test à l\'effort',short:'Effort',kind:'e',dur:60},cardio:{l:'Test cardio',short:'Cardio',kind:'e',dur:30,shade:'dark'},blo:{l:'Bloqué',shade:'blo'}}});
+
+// ================= CONFIG DU PÔLE PADEL
+// Créneaux fixes de 1 h 30, une colonne par terrain, heures pleines du PRÉVI GLOBAL (midi + 3 créneaux du soir en semaine, tout le week-end).
+// Réservations réelles : complexe.padel.resas [{id,d,t,h,dur,type,prenom,nomf,nom,tel,mail,pers,src,notes,joueurs,raquettes,balles,match}]
+POLECFG.padel={id:'padel',nom:'Padel',color:'#3E5A73',views:['jour','semaine','ressource'],colMin:84,
+  get dur(){return +PAD().duree_min||90},durs:[90,180],persDef:4,
+  types:{loc:{l:'Location',short:'Loc.'},abo:{l:'Abonné',short:'Abo.',shade:'dark'},cou:{l:'Cours',shade:'mid'},tou:{l:'Tournoi',shade:'tint'},blo:{l:'Bloqué',shade:'blo'}},
+  fields:[{k:'joueurs',l:'Joueurs',type:'seg',opts:[2,4],def:4},{k:'match',l:'Match',type:'seg',opts:['Privé','Ouvert'],def:'Privé'},{k:'raquettes',l:'Raquettes louées',type:'num',def:0},{k:'balles',l:'Tube de balles',type:'check',def:false,show:v=>v?'Oui':null}],
+  res(){return [...Array(+PAD().terrains||8)].map((_,i)=>({id:String(i+1),nom:'Terrain '+(i+1)}))},
+  slots(){return slots()},hp(d,m){return plein(d,m)},price(d,m){return prixC(d,m)},
+  simOn(){return !!PAD().fictif&&!!SEED.padel},
+  at(d,rid,m){const t=+rid,du=this.dur,r=PAD().resas.find(x=>x.d===d&&+x.t===t&&m>=+x.h&&m<+x.h+(+x.dur||du));
+    if(r)return Object.assign({reel:true,nom:r.nom||[r.prenom,r.nomf].filter(Boolean).join(' ')},r);const f=fictive(d,t,m);return f?Object.assign({fictif:true,h:m,dur:du},f):null},
+  save(rec,id){const a=clone(PAD().resas),du=this.dur,t=+rec.r,end=rec.h+rec.dur;
+    if(end>PAD().fermeture*60)return 'La réservation dépasse l\'heure de fermeture';
+    if(a.some(x=>x.id!==id&&x.d===rec.d&&+x.t===t&&+x.h<end&&+x.h+(+x.dur||du)>rec.h))return 'Ce terrain est déjà réservé sur ce créneau';
+    const o={d:rec.d,t,h:rec.h,dur:rec.dur,type:rec.type,prenom:rec.prenom,nomf:rec.nomf,nom:[rec.prenom,rec.nomf].filter(Boolean).join(' '),tel:rec.tel,mail:rec.mail,pers:rec.pers,src:rec.src,notes:rec.notes,joueurs:rec.joueurs,match:rec.match,raquettes:rec.raquettes,balles:rec.balles};
+    if(id){const i=a.findIndex(x=>x.id===id);a[i]=Object.assign({id},o)}else a.push(Object.assign({id:'r'+Date.now().toString(36)},o));
+    commit('complexe.padel.resas',a,`Padel · ${(this.types[o.type]||{}).l} T${t} ${dShort(o.d)} ${hm(o.h)}${o.nom?' ('+o.nom+')':''}`);return null},
+  del(id){const a=clone(PAD().resas),i=a.findIndex(x=>x.id===id);if(i<0)return;const r=a.splice(i,1)[0];commit('complexe.padel.resas',a,`Padel · annulation T${r.t} ${dShort(r.d)} ${hm(r.h)}`)},
+  // occupation prévue au PRÉVI an 1 : créneaux pleins vendus + creux + cours des coachs + académie, sur la capacité de l'année
+  target(){if(!PV())return null;const h=PV().padel.h,g=k=>+h[k][0],T=g('terrains'),W=g('semaines'),cap=T*slots().length*7*W;
+    const sold=T*(g('pleins_sem')*5+g('pleins_we')*2)*W+T*g('creux_sem')*5*W+g('coachs')*g('coach_hj')*g('jours_mois')*12/1.5+g('coach_h')*g('sem_payees')/1.5;return cap?Math.min(1,sold/cap):null},
+  kpi(){const st=padStats(4),wk=4,y=PV()?xlY('padel',0):null,W=PV()?+PV().padel.h.semaines[0]:51,tv=PV()?1+(+PV().padel.h.tva[0]):1.2;
+    const n=st.all.o,ca=st.all.ca/tv,occ=st.all.n?st.all.o/st.all.n:0,locPrev=y?y.ca.slice(0,3).reduce((a,x)=>a+x[1],0)/W*wk:null,tgt=this.target();
+    const soldPrev=y?(PV().padel.h.terrains[0]*(PV().padel.h.pleins_sem[0]*5+PV().padel.h.pleins_we[0]*2)+PV().padel.h.terrains[0]*PV().padel.h.creux_sem[0]*5)*wk:null;
+    return {ca,caS:`4 dernières semaines, HT${locPrev?' · prévu '+kE(locPrev):''}`,occ,occS:tgt!=null?`prévu ${pct0(tgt)}`:'',pm:n?ca/n:null,pmS:y&&soldPrev?`prévu ${eur0(locPrev/soldPrev)} HT le créneau`:'HT par créneau',n,nS:soldPrev?`prévu ${nf0.format(soldPrev)} créneaux loués`:'',ecart:locPrev?ca/locPrev-1:null,eS:'CA des terrains contre le PRÉVI',sim:this.simOn()}},
+  offre(){const h=PV()&&PV().padel.h,g=k=>h?+h[k][0]:null;return [
+    {nom:'Créneau en heure pleine',prix:PAD().tarif_plein,unite:' TTC · 1 h 30',det:h?`${g('prix_plein')} € par joueur, 4 joueurs. Le midi et le soir en semaine, tout le week-end.`:''},
+    {nom:'Créneau en heure creuse',prix:PAD().tarif_creux,unite:' TTC · 1 h 30',det:h?`${g('prix_creux')} € par joueur, 4 joueurs.`:''},
+    {nom:'Académie enfants',prix:g('cotisation'),unite:' TTC par an',det:h?`${g('enfants')} enfants prévus en année 1, cours le mercredi.`:''},
+    {nom:'Inscription à un tournoi',prix:h?g('inscr')/24:null,unite:' TTC par équipe',det:h?`${g('tournois_sem')} tournoi par semaine, 24 équipes.`:''},
+    {nom:'Redevance d\'un coach',prix:g('redev_h'),unite:' par heure',det:'Versée au club par les coachs indépendants, en heures creuses.'},
+    {nom:'Location de raquette',prix:3,unite:' par raquette',det:'Absent du prévisionnel.',conf:'hyp'},
+    {nom:'Tube de balles',prix:6,unite:' le tube',det:'Absent du prévisionnel.',conf:'hyp'}]},
+  tab:{
+    planning:c=>bkCal(c),
+    stats:c=>kpiStrip(c.kpi())+vPadStats(),
+    prev:c=>kpiStrip(c.kpi())+vPadPrev(),
+    equipe:()=>vGEquipe(pole('padel')),
+    sources:c=>{const st={},T=TODAY(),S=slots(),N=+PAD().terrains||8;for(let s=addD(T,-28);s<T;s=addD(s,1))for(const m of S)for(let t=1;t<=N;t++){const r=c.at(s,String(t),m);if(r&&r.type!=='blo'&&(r.h==null||+r.h===m))st[r.src||'place']=(st[r.src||'place']||0)+1}
+      return vSourcesCommon(c,st,vPadSrc())},
+    pilot:c=>kpiStrip(c.kpi())+vPadPilot(c),
+    offre:c=>vOffreCommon(c)+vPadShop()}};
+function vPadPilot(c){const T=TODAY(),S=slots(),N=+PAD().terrains||8,free=[];for(const m of S)if(plein(T,m)&&m+(+PAD().duree_min)>new Date().getHours()*60+new Date().getMinutes()){const f=[...Array(N)].map((_,i)=>i+1).filter(t=>!c.at(T,String(t),m));if(f.length)free.push({m,f})}
+  const k=c.kpi(),p=pole('padel');
+  return `<h2>À regarder</h2><div class="stack">
+   ${free.length?`<div class="alert w"><span class="ic">!</span><div><b>${free.reduce((a,x)=>a+x.f.length,0)} créneaux libres en heure pleine</b> aujourd'hui : ${free.slice(0,3).map(x=>`${hm(x.m)} (${x.f.length})`).join(', ')}. <a href="#" data-set="sub=planning">Ouvrir le planning</a></div></div>`:'<div class="alert i"><span class="ic">✓</span><div>Toutes les heures pleines du jour sont prises.</div></div>'}
+   ${k.ecart!=null&&k.ecart<-.05?`<div class="alert w"><span class="ic">!</span><div>CA des terrains <b>${pct0(-k.ecart)} sous le prévisionnel</b> sur 4 semaines.</div></div>`:''}
+   ${(p.a_verifier||[]).map(x=>`<div class="alert i"><span class="ic">i</span><div>${esc(x)}</div></div>`).join('')}</div>${lotCard('padel')}`}
+
+// ================= CONFIG DU PÔLE PILATES (cours collectifs sur Reformer)
+// PRÉVI GLOBAL, onglet Pilates : 10 machines = 10 places (B10), 1 cours par jour en année 1 (B13), 357 jours (B14), remplissage 80 % (B15), 25 € la séance (B16).
+// HYPOTHÈSES À VALIDER : horaires 7 h à 21 h, durée 50 min, intitulés des cours, cours privé 60 €.
+const PIg=k=>PV()?+PV().pilates.h[k][0]:null;
+POLECFG.pilates=groupPole({id:'pilates',nom:'Pilates',color:'#B5633F',open:7,close:21,step:30,dur:50,durs:[45,50,60],views:['semaine','jour','ressource'],typeLabel:'Cours',resLabel:'studio',
+  res:[{id:'studio',nom:'Studio Reformer',get cap(){return PIg('machines')||10},kind:'pil'}],
+  types:{reformer:{l:'Reformer tous niveaux',short:'Reformer',kind:'pil',dur:50},debut:{l:'Reformer débutant',short:'Débutant',kind:'pil',dur:50,shade:'mid'},
+         prive:{l:'Cours privé',short:'Privé',kind:'pil',dur:50,shade:'dark'},blo:{l:'Bloqué',shade:'blo'}},
+  hp(d,m){const w=pd(d).getDay();return w===0||w===6||m>=17*60||(m>=12*60&&m<14*60)},
+  price(type){return type==='prive'?60:(PIg('prix')??25)},get tva(){return PIg('tva')??.2},nLabel:'places réservées',
+  prevCA4w(){return PV()?xlY('pilates',0).CA/(PIg('jours')||357)*28:null},
+  target(){if(!PV())return null;return PIg('cours_jour')*PIg('remplissage')*50/(14*60)},
+  offre(){return [
+    {nom:'Séance Reformer',prix:PIg('prix'),unite:' TTC',det:`${PIg('machines')} places, ${PIg('cours_jour')} cours par jour prévu en année 1, remplissage ${Math.round(PIg('remplissage')*100)} %.`},
+    {nom:'Cours privé',prix:60,unite:' TTC',det:'Absent du prévisionnel.',conf:'hyp'}]}});
+
+// ================= RESTAURANT : RÉSERVATIONS SUR PLAN DE SALLE (façon ZenChef)
+// Plan : « PLAN R+1 Intégration V2.pdf » (dossier LMF LEMUY), Food Hall ≈ 470 m² : 26 tables de 4 (104 places), bar central 36 places
+// (11 au nord, 11 au sud, 7 à l'ouest, 7 à l'est). Coordonnées relevées sur le plan, en unités du plan (1 m ≈ 26,5 unités).
+// HYPOTHÈSES À VALIDER : terrasse ≈ 50 m² sans tables dessinées sur le plan (6 tables de 4 posées ici), durée d'un repas 1 h 30 le midi
+// et 2 h le soir, 55 % des couverts le midi (le Prévisionnel V3 ne donne que des couverts par jour : 75 en semaine, 120 le week-end).
+// Données : complexe.resto_resas [{id,d,h,dur,tables:[id],pers,prenom,nomf,nom,tel,mail,tags:[],notes,src,statut:'resa'|'assis'|'blo'}]
+//           complexe.resto_clients {clé tél. ou e-mail : {prenom,nomf,tel,mail,tags:[]}}
+const RC={color:'#6E7342',dur:{midi:90,soir:120},serv:{midi:[12*60,14.5*60],soir:[19*60,22.5*60]},partMidi:.55,
+  tags:['Allergie gluten','Allergie fruits à coque','Allergie crustacés','Végétarien','Sans lactose','Table près de la baie','Terrasse','Calme','Chaise bébé','Anniversaire','Rendez-vous pro','Vin rouge','Vin blanc','Eau pétillante','Habitué'],
+  zones:[{id:'salle',nom:'Food Hall'},{id:'bar',nom:'Bar central'},{id:'terrasse',nom:'Terrasse',hyp:1}],
+  tables:(()=>{const P=[[198,48],[273,48],[198,117],[273,117],[49,187],[123,187],[198,187],[273,187],[49,256],[49,326],[49,395],[49,464],[421,256],[421,326],[421,395],[421,464],[49,534],[123,534],[198,534],[273,534],[347,534],[421,534],[198,603],[273,603],[347,603],[421,603]];
+    const T=P.map(([x,y],i)=>({id:'T'+(i+1),n:String(i+1),cap:4,x,y,zone:'salle'}));
+    [[250,780],[340,780],[430,780],[250,840],[340,840],[430,840]].forEach(([x,y],i)=>T.push({id:'E'+(i+1),n:'E'+(i+1),cap:4,x,y,zone:'terrasse',hyp:1}));
+    T.push({id:'BN',n:'Bar nord',cap:11,zone:'bar',side:'n'},{id:'BS',n:'Bar sud',cap:11,zone:'bar',side:'s'},{id:'BO',n:'Bar ouest',cap:7,zone:'bar',side:'o'},{id:'BE',n:'Bar est',cap:7,zone:'bar',side:'e'});return T})()};
+RC.places=RC.tables.reduce((a,t)=>a+t.cap,0);
+const dLab=x=>Math.floor(x/60)+' h'+(x%60?' '+String(x%60).padStart(2,'0'):'');
+const RT=id=>RC.tables.find(t=>t.id===id);
+const rsCol=()=>CX().resto_resas||[];
+const rsClients=()=>CX().resto_clients||{};
+const rsKey=r=>{const t=String(r.tel||'').replace(/\D/g,'');return t.length>=6?'t'+t:r.mail?'m'+String(r.mail).trim().toLowerCase():null};
+const rsServ=m=>m<17*60?'midi':'soir';
+const rsDur=r=>+r.dur||RC.dur[rsServ(+r.h)];
+function rsSlots(s){const [a,b]=RC.serv[s],o=[];for(let m=a;m<=b;m+=15)o.push(m);return o}
+const rsSim=()=>!!SEED.resto&&CX().resto_fictif!==false;
+const rsCache={};
+function rsDay(d){const real=rsCol().filter(r=>r.d===d).map(r=>Object.assign({reel:true},r,{nom:r.nom||[r.prenom,r.nomf].filter(Boolean).join(' ')}));
+  let f=[];if(rsSim()){const T=TODAY();if(d>=addD(T,-84)&&d<=addD(T,13))f=rsCache[d]||(rsCache[d]=SEED.resto(d).map((x,i)=>Object.assign({fictif:true,id:'f'+i,d},x)))}
+  // une vraie réservation sur une table libère la table simulée qui la chevauche
+  f=f.filter(x=>!real.some(r=>r.tables.some(t=>x.tables.includes(t))&&+r.h<+x.h+rsDur(x)&&+x.h<+r.h+rsDur(r)));return real.concat(f)}
+function rsAt(d,tid,m){return rsDay(d).find(r=>r.tables.includes(tid)&&m>=+r.h&&m<+r.h+rsDur(r))}
+function rsNext(d,tid,m,s){const [a,b]=RC.serv[s];return rsDay(d).filter(r=>r.tables.includes(tid)&&+r.h>m&&+r.h<=b+30&&r.statut!=='blo').sort((x,y)=>x.h-y.h)[0]}
+function rsCouv(d){const o={midi:0,soir:0};for(const r of rsDay(d))if(r.statut!=='blo')o[rsServ(+r.h)]+=+r.pers||0;o.jour=o.midi+o.soir;return o}
+function rsPrev(d){const P=D.previsionnel,w=pd(d).getDay(),j=(w===0||w===6?P.couverts_weekend:P.couverts_semaine)*scoef();return {jour:j,midi:j*RC.partMidi,soir:j*(1-RC.partMidi)}}
+function rsState(d){const s=UI.rss||(new Date().getHours()<16?'midi':'soir'),S=rsSlots(s);let m=UI.rsh!=null&&S.includes(+UI.rsh)?+UI.rsh:null;
+  if(m==null){const n=new Date().getHours()*60+new Date().getMinutes();m=d===TODAY()&&n>=S[0]&&n<=S[S.length-1]?S.filter(x=>x<=n).pop():S[0]}return {s,m,S}}
+// ---------- vue « Réservations »
+function vResa(){const d=UI.rsd||TODAY(),{s,m,S}=rsState(d),ro=NET&&NET.ro,day=rsDay(d),c=rsCouv(d),pv=rsPrev(d);
+  const here=RC.tables.reduce((a,t)=>{const r=rsAt(d,t.id,m);return a+(r&&r.statut!=='blo'?Math.min(t.cap,+r.pers||0):0)},0);
+  const list=day.filter(r=>rsServ(+r.h)===s&&r.statut!=='blo').sort((a,b)=>a.h-b.h);
+  const kp=(l,v,p)=>`<div class="kp"><div class="l">${l}</div><div class="v">${nf0.format(v)}</div><div class="s">prévu ${nf0.format(Math.round(p))} · ${p?((v>=p?'+':'')+pct0(v/p-1)):''}</div></div>`;
+  const nav=`<div class="bkn"><div class="bkn1"><button class="btn sm" data-act="rsNav" data-n="-1" aria-label="Jour précédent">‹</button><label class="bkdt"><input type="date" value="${d}" data-ui="rsd" aria-label="Choisir la date"><b>${dLong(d)}</b></label><button class="btn sm" data-act="rsNav" data-n="1" aria-label="Jour suivant">›</button></div>
+   <div class="bkn2">${d!==TODAY()?'<button class="btn sm" data-set="rsd=">Aujourd\'hui</button>':''}<div class="seg sm">${['midi','soir'].map(k=>`<button data-act="rsServ" data-s="${k}" class="${s===k?'on':''}">${k==='midi'?'Midi':'Soir'}</button>`).join('')}</div>
+   <label class="rsh"><span class="sr">Créneau</span><select data-ui="rsh" aria-label="Créneau horaire">${S.map(x=>`<option value="${x}" ${x===m?'selected':''}>${hm(x)}</option>`).join('')}</select></label></div></div>`;
+  return `${rsSim()?'<div class="bksim">Données simulées d\'après le prévisionnel</div>':''}
+  <div class="kps">${kp('Couverts midi',c.midi,pv.midi)}${kp('Couverts soir',c.soir,pv.soir)}${kp('Couverts du jour',c.jour,pv.jour)}
+   <div class="kp"><div class="l">Salle à ${hm(m)}</div><div class="v">${pct0(here/RC.places)}</div><div class="s">${here} personnes à table sur ${RC.places} places</div></div></div>
+  ${nav}
+  <div class="rsw"><div class="rsp"><div class="rszb"><button class="btn sm" data-act="rsZoom" data-n="-1" aria-label="Dézoomer">−</button><button class="btn sm" data-act="rsZoom" data-n="1" aria-label="Zoomer">+</button><span class="xs muted">Plan R+1 V2 · touche une table</span></div>
+   <div class="rsplan" tabindex="0" aria-label="Plan de salle">${rsSvg(d,m,s)}</div>${rsLegend()}</div>
+   <div class="rsl"><div class="rslh"><b>${s==='midi'?'Midi':'Soir'} · ${list.reduce((a,r)=>a+(+r.pers||0),0)} couverts, ${list.length} réservations</b><input type="search" id="rs-q" placeholder="Rechercher un nom, une table" aria-label="Rechercher une réservation"></div>
+    <div class="rsli">${list.map(r=>`<button class="rsi ${+r.h<=m&&m<+r.h+rsDur(r)?'now':''}" data-act="rsOpen" data-t="${r.tables[0]}" data-h="${r.h}" data-id="${r.id}" data-q="${esc((r.nom+' '+r.tables.map(t=>RT(t).n).join(' ')).toLowerCase())}"><span class="rstm">${hm(+r.h)}</span><span class="rsn">${esc(r.nom||'Sans nom')}${(r.tags||[]).length?`<small>${esc(r.tags.slice(0,2).join(' · '))}</small>`:''}</span><span class="rsc">${r.pers} pers.</span><span class="rstb">${r.tables.map(t=>RT(t).n).join('+')}</span>${r.statut==='assis'?'<span class="tag t-R">À table</span>':''}${r.fictif?'<span class="rsf">simulée</span>':''}</button>`).join('')||'<div class="small muted" style="padding:10px">Aucune réservation sur ce service.</div>'}</div></div></div>
+  <div class="xs muted" style="margin-top:8px">Tables et bar d'après le plan R+1 Intégration V2 (26 tables de 4, bar de 36 places). Terrasse : 6 tables de 4 posées par hypothèse, le plan n'en dessine pas. Un repas occupe la table ${dLab(RC.dur.midi)} le midi et ${dLab(RC.dur.soir)} le soir (hypothèse).</div>
+  ${UI.rst?rsSheet(d,s):''}`}
+function rsLegend(){const C=RC.color;return `<div class="bklg"><span><i class="lib"></i>Libre</span><span><i style="background:${C}"></i>Réservée</span><span><i style="background:${mixC(C,'#000000',.45)}"></i>À table</span><span><i class="blo"></i>Bloquée</span><span><i style="border:1px dashed var(--ink3)"></i>Terrasse : hypothèse</span></div>`}
+function rsSvg(d,m,s){const C=RC.color,dark=mixC(C,'#000000',.45),z=UI.rsz||1;
+  const st=t=>{const r=rsAt(d,t.id,m);return r?{k:r.statut==='blo'?'blo':r.statut==='assis'?'assis':'resa',r}:{k:'libre',nx:rsNext(d,t.id,m,s)}};
+  const fill=k=>k==='resa'?C:k==='assis'?dark:k==='blo'?'url(#rshatch)':'#FFFFFF',ink=k=>k==='resa'||k==='assis'?'#FFFFFF':'#0E0E0D';
+  const tbl=t=>{const o=st(t),sel=UI.rst===t.id,lab=o.r?`${(o.r.nom||'').split(' ').pop().slice(0,9)} · ${o.r.pers}`:o.nx?'dès '+hm(+o.nx.h):'';
+    const chairs=[[0,-19],[0,19],[-19,0],[19,0]].map(([dx,dy])=>`<rect x="${t.x+dx-5}" y="${t.y+dy-5}" width="10" height="10" rx="2" fill="#E3DFD7"/>`).join('');
+    return `<g class="rstab" role="button" tabindex="0" data-act="rsOpen" data-t="${t.id}" aria-label="Table ${t.n}, ${t.cap} places, ${o.k==='libre'?'libre':o.k==='blo'?'bloquée':o.k==='assis'?'à table':'réservée'}${o.r&&o.r.nom?' : '+esc(o.r.nom):''}">${chairs}
+      <rect x="${t.x-14}" y="${t.y-14}" width="28" height="28" rx="4" fill="${fill(o.k)}" stroke="${sel?'#0E0E0D':o.k==='libre'?'#8A857C':'none'}" stroke-width="${sel?2.5:1}" ${t.hyp?'stroke-dasharray="3 2"':''}/>
+      <text x="${t.x}" y="${t.y+1}" text-anchor="middle" font-size="11" font-weight="700" fill="${ink(o.k)}">${t.n}</text><text x="${t.x}" y="${t.y+10}" text-anchor="middle" font-size="6.5" fill="${ink(o.k)}">${t.cap} pl.</text>
+      ${lab?`<text x="${t.x}" y="${t.y+33}" text-anchor="middle" font-size="8" font-weight="${o.r?600:400}" fill="${o.r?'#0E0E0D':'#6B665E'}">${esc(lab)}</text>`:''}</g>`};
+  // bar central : 4 côtés réservables, tabourets colorés selon l'état du côté
+  const bar=()=>{const B={n:{st:[...Array(11)].map((_,i)=>[150+i*18.4,263]),h:[146,252,192,22],lx:242,ly:247},s:{st:[...Array(11)].map((_,i)=>[150+i*18.4,410]),h:[146,400,192,22],lx:242,ly:432},o:{st:[...Array(7)].map((_,i)=>[136,290+i*16]),h:[126,280,20,112],lx:118,ly:340},e:{st:[...Array(7)].map((_,i)=>[348,290+i*16]),h:[338,280,20,112],lx:368,ly:340}};
+    return `<rect x="146" y="273" width="192" height="127" rx="14" fill="#D4BF9C" stroke="#8B6A3E"/><rect x="166" y="290" width="152" height="93" rx="3" fill="#F3EEE5"/><text x="242" y="341" text-anchor="middle" font-size="10" font-weight="700" fill="#5A4A33">BAR CENTRAL · 36 places</text>`+
+     ['n','s','o','e'].map(k=>{const t=RC.tables.find(x=>x.side===k),o=st(t),b=B[k],sel=UI.rst===t.id;return `<g class="rstab" role="button" tabindex="0" data-act="rsOpen" data-t="${t.id}" aria-label="${t.n}, ${t.cap} places, ${o.k==='libre'?'libre':o.k==='blo'?'bloqué':'réservé'}${o.r&&o.r.nom?' : '+esc(o.r.nom):''}"><rect x="${b.h[0]}" y="${b.h[1]}" width="${b.h[2]}" height="${b.h[3]}" fill="transparent" stroke="${sel?'#0E0E0D':'none'}" stroke-width="2" rx="4"/>${b.st.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="6.5" fill="${o.k==='libre'?'#8B6A3E':fill(o.k)}" stroke="#fff" stroke-width="1"/>`).join('')}${o.r?`<text x="${b.lx}" y="${b.ly}" text-anchor="middle" font-size="8" font-weight="600">${esc((o.r.nom||'').split(' ').pop().slice(0,9))} · ${o.r.pers}</text>`:''}</g>`}).join('')};
+  return `<svg viewBox="-12 -14 508 900" style="width:${Math.round(100*z)}%;max-width:${Math.round(540*z)}px" role="group" aria-label="Plan du Food Hall, R+1" font-family="Barlow, sans-serif">
+   <defs><pattern id="rshatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#E3DFD7"/><rect width="3" height="6" fill="#C9C4BA"/></pattern></defs>
+   <rect x="0" y="0" width="484" height="873" fill="#F7F5F0" stroke="#0E0E0D" stroke-width="2.5"/>
+   <rect x="0" y="0" width="106" height="95" fill="#ECE9E2" stroke="#B9B4AA"/><text x="53" y="52" text-anchor="middle" font-size="9" fill="#6B665E">Sanitaires</text>
+   <rect x="0" y="708" width="33" height="82" fill="#E9DCC8" stroke="#B9B4AA"/><text x="17" y="752" text-anchor="middle" font-size="7" fill="#6B665E" transform="rotate(-90 17 752)">Pass cuisine</text>
+   <rect x="71" y="730" width="129" height="143" fill="#ECE9E2" stroke="#B9B4AA"/><text x="135" y="800" text-anchor="middle" font-size="8.5" fill="#6B665E">Escalier public</text><text x="135" y="812" text-anchor="middle" font-size="8.5" fill="#6B665E">et ascenseur</text>
+   <rect x="205" y="730" width="271" height="143" fill="#EEF1E6" stroke="#8FA394" stroke-dasharray="5 3"/><text x="340" y="746" text-anchor="middle" font-size="9" font-weight="600" fill="#4E5A3F">TERRASSE ≈ 50 m² · tables à valider</text>
+   <text x="340" y="700" text-anchor="middle" font-size="12" font-weight="700" fill="#B9B4AA" letter-spacing="2">FOOD HALL ≈ 470 m²</text>
+   <path d="M-10 668h26" stroke="#0E0E0D" stroke-width="2" marker-end=""/><text x="4" y="660" font-size="7.5" fill="#6B665E">accès couloir</text>
+   ${bar()}${RC.tables.filter(t=>t.zone!=='bar').map(tbl).join('')}</svg>`}
+// ---------- fiche (nouvelle réservation, détail, modification)
+function rsSheet(d,s){const t=RT(UI.rst);if(!t)return '';const {m}=rsState(d),ro=NET&&NET.ro;let r=UI.rsid?rsDay(d).find(x=>x.id===UI.rsid):rsAt(d,t.id,m);
+  const head=`<div class="shh"><div><div class="shk">Restaurant · ${t.zone==='bar'?esc(t.n):'Table '+esc(t.n)} · ${t.cap} places${t.hyp?' · terrasse (hypothèse)':''}</div><h2>${dLong(d)} · ${s==='midi'?'midi':'soir'}</h2></div><button class="shx" data-act="rsClose" aria-label="Fermer">×</button></div>`;
+  let inner;
+  if(r&&!UI.rsedit){if(r.statut==='blo')inner=`<div class="shd"><h3>Table bloquée</h3><p class="small muted">${hm(+r.h)} à ${hm(+r.h+rsDur(r))}${r.notes?' · '+esc(r.notes):''}</p></div>${ro||r.fictif?'':`<div class="shb"><button class="btn pri" data-act="rsDel" data-id="${r.id}">Débloquer</button></div>`}`;
+    else{const k=rsKey(r),hist=k?rsCol().filter(x=>rsKey(x)===k&&x.id!==r.id&&x.statut!=='blo').sort((a,b)=>b.d.localeCompare(a.d)):[];
+     inner=`<div class="shd"><span class="stt" style="background:${r.statut==='assis'?mixC(RC.color,'#000000',.45):RC.color};color:#fff">${r.statut==='assis'?'À table':'Réservée'}</span>${r.fictif?' <span class="tag t-V">simulée</span>':''}<h3>${esc(r.nom||'Sans nom')}</h3>
+      ${[['Arrivée',hm(+r.h)+' (table jusqu\'à '+hm(+r.h+rsDur(r))+')'],['Couverts',r.pers],['Tables',r.tables.map(x=>RT(x).n).join(' + ')],['Téléphone',r.tel],['E-mail',r.mail],['Source',BKSRC[r.src]],['Note',r.notes]].filter(x=>x[1]!=null&&x[1]!=='').map(([l,v])=>`<div class="rowf"><div class="lab">${l}</div><span>${esc(String(v))}</span></div>`).join('')}
+      ${(r.tags||[]).length?`<div class="rstags">${r.tags.map(x=>`<span class="rstag on">${esc(x)}</span>`).join('')}</div>`:''}
+      ${hist.length?`<div class="rshist"><b>${hist.length} autre${hist.length>1?'s':''} visite${hist.length>1?'s':''}</b>${hist.slice(0,5).map(x=>`<div>${dShort(x.d)} ${hm(+x.h)} · ${x.pers} pers. · table ${x.tables.map(z=>RT(z).n).join('+')}</div>`).join('')}</div>`:''}</div>
+      ${r.fictif?(ro?'':'<div class="alert i"><span class="ic">i</span><div>Réservation simulée d\'après le prévisionnel. Une vraie réservation sur cette table la remplace.</div></div><div class="shb"><button class="btn pri" data-act="rsNew">Mettre une vraie réservation ici</button></div>'):ro?'':`<div class="shb">${r.statut!=='assis'?`<button class="btn pri" data-act="rsSeat" data-id="${r.id}">Installer à table</button>`:''}<button class="btn" data-act="rsEdit">Modifier</button><button class="btn" data-act="rsDel" data-id="${r.id}">Annuler la réservation</button></div>`}`}}
+  else inner=ro?'<p class="small muted">Table libre.</p>':rsForm(d,s,t,r&&r.reel&&!UI.rsnew?r:null,m);
+  return `<div class="shbg" data-act="rsClose" aria-hidden="true"></div><aside class="sheet" role="dialog" aria-modal="true" aria-label="Réservation de table">${head}${inner}</aside>`}
+function rsForm(d,s,t,r,m){const v=(k,def)=>r&&r[k]!=null?r[k]:def,F=(l,inp)=>`<label class="shf"><span>${l}</span>${inp}</label>`,tabs=r?r.tables:[t.id],h0=r?+r.h:m;
+  const used=new Set(Object.values(rsClients()).flatMap(c=>c.tags||[]));const lib=[...new Set(RC.tags.concat([...used]))],cur=new Set(v('tags',[]));
+  // tables voisines libres pour regrouper (les plus proches d'abord)
+  const near=RC.tables.filter(x=>x.zone===t.zone&&x.id!==t.id&&x.x!=null).filter(x=>tabs.includes(x.id)||!rsDay(d).some(z=>z.id!==(r&&r.id)&&z.tables.includes(x.id)&&+z.h<h0+RC.dur[s]&&h0<+z.h+rsDur(z))).sort((a,b)=>Math.hypot(a.x-t.x,a.y-t.y)-Math.hypot(b.x-t.x,b.y-t.y)).slice(0,5);
+  return `<form class="shform" onsubmit="return false" id="rs-form" data-t="${t.id}">
+   <div class="sh2">${F('Prénom',`<input id="rs-prenom" autocomplete="off" value="${esc(v('prenom',''))}">`)}${F('Nom',`<input id="rs-nomf" autocomplete="off" value="${esc(v('nomf',''))}">`)}</div>
+   <div class="sh2">${F('Téléphone',`<input id="rs-tel" type="tel" inputmode="tel" value="${esc(v('tel',''))}">`)}${F('E-mail',`<input id="rs-mail" type="email" value="${esc(v('mail',''))}">`)}</div>
+   <div id="rs-client"></div>
+   <div class="sh2">${F('Nombre de personnes',`<input id="rs-pers" type="number" min="1" max="40" value="${esc(v('pers',Math.min(2,t.cap)))}">`)}${F('Heure d\'arrivée',`<select id="rs-h">${rsSlots(s).map(x=>`<option value="${x}" ${x===h0?'selected':''}>${hm(x)}</option>`).join('')}</select>`)}</div>
+   <div class="shf"><span>Tables</span><div class="rstags" id="rs-tabs"><span class="rstag on fixed">${t.zone==='bar'?esc(t.n):'Table '+esc(t.n)} · ${t.cap} pl.</span>${near.map(x=>`<button type="button" class="rstag ${tabs.includes(x.id)?'on':''}" data-act="rsTog" data-tb="${x.id}" data-cap="${x.cap}">+ ${esc(x.n)} · ${x.cap} pl.</button>`).join('')}</div><div class="xs" id="rs-cap"></div></div>
+   <div class="shf"><span>Habitudes du client</span><div class="rstags" id="rs-tags">${lib.map(x=>`<button type="button" class="rstag ${cur.has(x)?'on':''}" data-act="rsTag" data-v="${esc(x)}">${esc(x)}</button>`).join('')}</div>
+    <div class="rsnt"><input id="rs-newtag" placeholder="Nouvelle habitude (ex. aime la table 12)" aria-label="Nouvelle habitude"><button type="button" class="btn sm" data-act="rsTagAdd">Ajouter</button></div></div>
+   <div class="sh2">${F('Source',`<select id="rs-src">${Object.entries(BKSRC).map(([a,l])=>`<option value="${a}" ${a===v('src','tel')?'selected':''}>${l}</option>`).join('')}</select>`)}<span></span></div>
+   ${F('Note libre',`<textarea id="rs-notes" rows="2">${esc(v('notes',''))}</textarea>`)}
+   <div class="shb"><button class="btn pri" data-act="rsSave" ${r?`data-id="${r.id}"`:''}>${r?'Enregistrer':'Réserver la table'}</button>${r?'':`<button class="btn" data-act="rsBlock">Bloquer la table ce service</button>`}</div></form>`}
+// capacité affichée en direct, client reconnu au téléphone ou à l'e-mail
+function rsCapHint(){const f=document.getElementById('rs-form');if(!f)return;const tb=[f.dataset.t,...[...f.querySelectorAll('#rs-tabs button.on')].map(b=>b.dataset.tb)],cap=tb.reduce((a,x)=>a+RT(x).cap,0),p=+document.getElementById('rs-pers').value||0,e=document.getElementById('rs-cap');
+  e.innerHTML=p>cap?`<span style="color:var(--bad)"><b>${p} personnes pour ${cap} places.</b> Ajoute une table voisine ci-dessus pour regrouper.</span>`:`<span class="muted">${cap} places pour ${p} personne${p>1?'s':''}.</span>`}
+function rsLookup(){const tel=document.getElementById('rs-tel'),mail=document.getElementById('rs-mail');if(!tel)return;const k=rsKey({tel:tel.value,mail:mail.value}),box=document.getElementById('rs-client');if(!k){box.innerHTML='';return}
+  const c=rsClients()[k],hist=rsCol().filter(x=>rsKey(x)===k&&x.statut!=='blo'&&x.id!==UI.rsid).sort((a,b)=>b.d.localeCompare(a.d));if(!c&&!hist.length){box.innerHTML='';return}
+  const P=document.getElementById('rs-prenom'),N=document.getElementById('rs-nomf'),src=c||hist[0];if(!P.value)P.value=src.prenom||'';if(!N.value)N.value=src.nomf||'';
+  if(c)(c.tags||[]).forEach(x=>{let b=[...document.querySelectorAll('#rs-tags button')].find(z=>z.dataset.v===x);if(!b){b=document.createElement('button');b.type='button';b.className='rstag';b.dataset.act='rsTag';b.dataset.v=x;b.textContent=x;document.getElementById('rs-tags').appendChild(b)}b.classList.add('on')});
+  box.innerHTML=`<div class="rshist"><b>Client connu : ${esc([src.prenom,src.nomf].filter(Boolean).join(' '))}</b>${hist.length?`${hist.length} visite${hist.length>1?'s':''}${hist.slice(0,4).map(x=>`<div>${dShort(x.d)} ${hm(+x.h)} · ${x.pers} pers. · table ${x.tables.map(z=>RT(z).n).join('+')}</div>`).join('')}`:''}${c&&(c.tags||[]).length?`<div>Habitudes : ${esc(c.tags.join(', '))}</div>`:''}</div>`}
+document.addEventListener('input',e=>{if(e.target.id==='rs-pers')rsCapHint();if(e.target.id==='rs-q'){const q=e.target.value.trim().toLowerCase();document.querySelectorAll('.rsi').forEach(b=>b.style.display=!q||b.dataset.q.includes(q)?'':'none')}});
+document.addEventListener('change',e=>{if(e.target.id==='rs-tel'||e.target.id==='rs-mail')rsLookup()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&UI.rst){UI.rst=null;UI.rsid=null;UI.rsedit=null;render();return}
+  if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('rstab')){e.preventDefault();ACT.rsOpen(e.target)}});
+Object.assign(ACT,{
+  rsNav(t){UI.rsd=addD(UI.rsd||TODAY(),+t.dataset.n);UI.rst=null;render()},
+  rsServ(t){UI.rss=t.dataset.s;UI.rsh=null;UI.rst=null;render()},
+  rsZoom(t){UI.rsz=Math.max(.8,Math.min(2.6,(UI.rsz||1)+(+t.dataset.n)*.4));render()},
+  rsOpen(t){UI.rst=t.dataset.t;UI.rsid=t.dataset.id||null;UI.rsedit=null;UI.rsnew=null;if(t.dataset.h){UI.rsh=+t.dataset.h}render();setTimeout(()=>{const f=document.querySelector('.sheet input,.sheet button');if(f)f.focus();rsCapHint()},30)},
+  rsClose(){UI.rst=null;UI.rsid=null;UI.rsedit=null;UI.rsnew=null;render()},
+  rsEdit(){UI.rsedit=1;render();setTimeout(rsCapHint,30)},
+  rsNew(){UI.rsedit=1;UI.rsnew=1;UI.rsid=null;render();setTimeout(rsCapHint,30)},
+  rsTog(t){t.classList.toggle('on');rsCapHint()},
+  rsTag(t){t.classList.toggle('on')},
+  rsTagAdd(){const i=document.getElementById('rs-newtag'),v=i.value.trim().slice(0,40);if(!v)return;let b=[...document.querySelectorAll('#rs-tags button')].find(z=>z.dataset.v===v);if(!b){b=document.createElement('button');b.type='button';b.className='rstag';b.dataset.act='rsTag';b.dataset.v=v;b.textContent=v;document.getElementById('rs-tags').appendChild(b)}b.classList.add('on');i.value=''},
+  rsSave(t){const d=UI.rsd||TODAY(),{s}=rsState(d),f=document.getElementById('rs-form'),g=k=>document.getElementById('rs-'+k).value.trim(),id=t.dataset.id||null;
+    const tables=[f.dataset.t,...[...f.querySelectorAll('#rs-tabs button.on')].map(b=>b.dataset.tb)],cap=tables.reduce((a,x)=>a+RT(x).cap,0);
+    const rec={d,h:+g('h'),tables,pers:+g('pers')||0,prenom:g('prenom'),nomf:g('nomf'),tel:g('tel'),mail:g('mail'),src:g('src'),notes:g('notes'),tags:[...document.querySelectorAll('#rs-tags button.on')].map(b=>b.dataset.v),statut:'resa'};
+    rec.nom=[rec.prenom,rec.nomf].filter(Boolean).join(' ');rec.dur=RC.dur[rsServ(rec.h)];
+    if(!rec.nom){toast('Indique au moins un prénom ou un nom');return}if(rec.pers<1){toast('Indique le nombre de personnes');return}
+    if(rec.mail&&!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(rec.mail)){toast('E-mail invalide');return}
+    if(rec.pers>cap){toast(`${rec.pers} personnes pour ${cap} places : regroupe avec une table voisine`);return}
+    const clash=rsCol().find(z=>z.id!==id&&z.d===d&&z.tables.some(x=>tables.includes(x))&&+z.h<rec.h+rec.dur&&rec.h<+z.h+rsDur(z));
+    if(clash){toast(`Table ${clash.tables.map(x=>RT(x).n).join('+')} déjà prise de ${hm(+clash.h)} à ${hm(+clash.h+rsDur(clash))}`);return}
+    const a=clone(rsCol());if(id){const i=a.findIndex(z=>z.id===id);rec.statut=a[i].statut==='assis'?'assis':'resa';a[i]=Object.assign({id},rec)}else a.push(Object.assign({id:'r'+Date.now().toString(36)},rec));
+    const k=rsKey(rec);if(k){const C=clone(rsClients());C[k]={prenom:rec.prenom,nomf:rec.nomf,tel:rec.tel,mail:rec.mail,tags:rec.tags};quiet('complexe.resto_clients',C,`Restaurant · fiche client ${rec.nom}`)}
+    UI.rst=null;UI.rsid=null;UI.rsedit=null;UI.rsnew=null;UI.rsh=rec.h;UI.rss=rsServ(rec.h);
+    commit('complexe.resto_resas',a,`Restaurant · ${id?'modification':'réservation'} ${rec.nom} ${rec.pers} pers. table ${tables.map(x=>RT(x).n).join('+')} ${dShort(d)} ${hm(rec.h)}`);toast(id?'Réservation modifiée':'Table réservée')},
+  rsBlock(){const d=UI.rsd||TODAY(),{s}=rsState(d),tb=UI.rst,[a0,b0]=RC.serv[s],h=a0,dur=b0-a0+RC.dur[s];
+    if(rsCol().some(z=>z.d===d&&z.tables.includes(tb)&&rsServ(+z.h)===s)){toast('Il y a déjà une réservation sur cette table ce service');return}
+    const a=clone(rsCol());a.push({id:'r'+Date.now().toString(36),d,h,dur,tables:[tb],pers:0,statut:'blo',nom:'Bloquée'});UI.rst=null;commit('complexe.resto_resas',a,`Restaurant · table ${RT(tb).n} bloquée ${dShort(d)} ${s}`);toast('Table bloquée pour le service')},
+  rsSeat(t){const a=clone(rsCol()),i=a.findIndex(z=>z.id===t.dataset.id);if(i<0)return;a[i].statut='assis';UI.rst=null;UI.rsid=null;commit('complexe.resto_resas',a,`Restaurant · ${a[i].nom} à table`);toast('Client installé')},
+  rsDel(t){const id=t.dataset.id;if(UI._rsd!==id){UI._rsd=id;t.textContent='Toucher encore pour confirmer';setTimeout(()=>{UI._rsd=null},4000);return}UI._rsd=null;
+    const a=clone(rsCol()),i=a.findIndex(z=>z.id===id);if(i<0)return;const z=a.splice(i,1)[0];UI.rst=null;UI.rsid=null;commit('complexe.resto_resas',a,`Restaurant · ${z.statut==='blo'?'table débloquée':'annulation '+(z.nom||'')} ${dShort(z.d)} ${hm(+z.h)}`);toast(z.statut==='blo'?'Table débloquée':'Réservation annulée')}});
+// ---------- statistiques et pilotage : couverts réservés par jour, service et semaine
+function rsStatsBlock(n){const T=TODAY(),days=[...Array(n)].map((_,i)=>addD(T,i-n+1)),C=days.map(d=>({d,c:rsCouv(d),p:rsPrev(d)})),M=Math.max(...C.map(x=>Math.max(x.c.jour,x.p.jour)),1);
+  const wk={};C.forEach(x=>{const k=monday(x.d);wk[k]=wk[k]||{c:0,p:0,m:0,s:0};wk[k].c+=x.c.jour;wk[k].p+=x.p.jour;wk[k].m+=x.c.midi;wk[k].s+=x.c.soir});
+  return `<div class="card"><div class="rsbars">${C.map(x=>`<div class="rsb" title="${dLong(x.d)} : ${x.c.midi} midi, ${x.c.soir} soir, prévu ${Math.round(x.p.jour)}"><i class="s" style="height:${x.c.soir/M*100}%"></i><i class="m" style="height:${x.c.midi/M*100}%"></i><em style="bottom:${x.p.jour/M*100}%"></em><span>${pd(x.d).getDate()}</span></div>`).join('')}</div>
+   <div class="bklg"><span><i style="background:${RC.color}"></i>Midi</span><span><i style="background:${mixC(RC.color,'#FFFFFF',.55)}"></i>Soir</span><span><i style="background:var(--ink);height:2px"></i>Prévu</span></div>
+   <table class="tbl"><tr><th>Semaine du</th><th class="n">Midi</th><th class="n">Soir</th><th class="n">Couverts</th><th class="n">Prévu</th><th class="n">Écart</th></tr>${Object.entries(wk).map(([k,w])=>`<tr><td>${dShort(k)}</td><td class="n">${nf0.format(w.m)}</td><td class="n">${nf0.format(w.s)}</td><td class="n"><b>${nf0.format(w.c)}</b></td><td class="n">${nf0.format(Math.round(w.p))}</td><td class="n ${w.c>=w.p?'pos':'neg'}">${w.p?(w.c>=w.p?'+':'')+pct0(w.c/w.p-1):'—'}</td></tr>`).join('')}</table>
+   <div class="xs muted" style="margin-top:6px">Couverts réservés${rsSim()?', données simulées comprises':''}. Prévu : Prévisionnel V3 (75 couverts par jour en semaine, 120 le week-end, scénario ${esc(D.previsionnel.scenario_actif)}), 55 % le midi (hypothèse).</div></div>`}
+function vRStats(){const T=TODAY(),days=[...Array(28)].map((_,i)=>addD(T,-i-1)),byW=[0,1,2,3,4,5,6].map(()=>({m:0,s:0,n:0}));days.forEach(d=>{const w=(pd(d).getDay()+6)%7,c=rsCouv(d);byW[w].m+=c.midi;byW[w].s+=c.soir;byW[w].n++});
+  const tot=days.reduce((a,d)=>{const c=rsCouv(d),p=rsPrev(d);a.c+=c.jour;a.p+=p.jour;a.m+=c.midi;return a},{c:0,p:0,m:0});
+  return `${rsSim()?'<div class="bksim">Données simulées d\'après le prévisionnel</div>':''}<div class="kps"><div class="kp"><div class="l">Couverts sur 4 semaines</div><div class="v">${nf0.format(tot.c)}</div><div class="s">prévu ${nf0.format(Math.round(tot.p))}</div></div>
+   <div class="kp ${tot.c>=tot.p?'kok':'kko'}"><div class="l">Écart au prévisionnel</div><div class="v">${tot.p?(tot.c>=tot.p?'+':'')+pct0(tot.c/tot.p-1):'—'}</div><div class="s">couverts réservés</div></div>
+   <div class="kp"><div class="l">Part du midi</div><div class="v">${tot.c?pct0(tot.m/tot.c):'—'}</div><div class="s">hypothèse 55 %</div></div><div class="kp"><div class="l">Moyenne par jour</div><div class="v">${nf0.format(tot.c/28)}</div><div class="s">couverts</div></div></div>
+  <h2>Couverts par jour</h2>${rsStatsBlock(28)}
+  <h2>Par jour de la semaine</h2><div class="card"><div class="bars">${['lun.','mar.','mer.','jeu.','ven.','sam.','dim.'].map((l,i)=>{const x=byW[i],v=x.n?(x.m+x.s)/x.n:0;return `<div class="br"><div class="bl"><span class="bn">${l}</span><span class="bv">${nf0.format(v)} couverts · midi ${nf0.format(x.n?x.m/x.n:0)}, soir ${nf0.format(x.n?x.s/x.n:0)}</span></div><div class="bt"><i class="bm" style="width:${v/1.6}%;background:${RC.color}"></i></div></div>`}).join('')}</div></div>`}
+function rsHomeCard(){const T=TODAY(),c=rsCouv(T),p=rsPrev(T);return `<h2>Réservations</h2><div class="kps"><div class="kp"><div class="l">Midi aujourd'hui</div><div class="v">${c.midi}</div><div class="s">prévu ${Math.round(p.midi)}</div></div><div class="kp"><div class="l">Soir aujourd'hui</div><div class="v">${c.soir}</div><div class="s">prévu ${Math.round(p.soir)}</div></div><div class="kp"><div class="l">Couverts du jour</div><div class="v">${c.jour}</div><div class="s">prévu ${Math.round(p.jour)}</div></div></div>${rsStatsBlock(14)}<p class="small"><a href="#" data-tab="resa">Ouvrir le plan de salle</a> · <a href="#" data-tab="rstats">Toutes les statistiques</a></p>`}
+
+// branchement : onglet Pilotage du restaurant
+vHome=(f=>K=>f(K)+rsHomeCard())(vHome);
+
+// ================= CONFIG DU PÔLE YOGA (salle louée à un exploitant extérieur, pas de chiffre au PRÉVI GLOBAL)
+// HYPOTHÈSES À VALIDER : 15 places, horaires 7 h à 21 h, cours de 1 h ou 1 h 15, intitulés des cours, 20 € le cours, 60 € le cours privé.
+POLECFG.yoga=groupPole({id:'yoga',nom:'Yoga',color:'#B5633F',open:7,close:21,step:30,dur:60,durs:[60,75,90],views:['semaine','jour','ressource'],typeLabel:'Cours',resLabel:'salle',
+  simLabel:'Données simulées (hypothèses : le yoga n\'est pas chiffré au PRÉVI GLOBAL)',
+  res:[{id:'salle',nom:'Salle de yoga',cap:15,kind:'yoga'}],
+  types:{vinyasa:{l:'Vinyasa',kind:'yoga',dur:60},hatha:{l:'Hatha',kind:'yoga',dur:60,shade:'mid'},yin:{l:'Yin',kind:'yoga',dur:75,shade:'tint'},
+         prive:{l:'Cours privé',short:'Privé',kind:'yoga',dur:60,shade:'dark'},blo:{l:'Bloqué',shade:'blo'}},
+  hp(d,m){const w=pd(d).getDay();return w===0||w===6||m>=17*60||(m>=12*60&&m<14*60)||m<9*60},
+  price(type){return type==='prive'?60:20},tva:.2,nLabel:'places réservées',
+  offre(){return [{nom:'Cours collectif',prix:20,unite:' TTC',det:'Absent du prévisionnel (exploitant extérieur).',conf:'hyp'},
+    {nom:'Cours privé',prix:60,unite:' TTC',det:'Absent du prévisionnel.',conf:'hyp'}]}});
+
+// ================= NOMS INVENTÉS POUR LES DONNÉES SIMULÉES (aucune vraie personne). Utilisé par les fichiers seed/*.js
+const SEEDN={p:['Léa','Hugo','Inès','Lucas','Chloé','Nathan','Manon','Théo','Camille','Louis','Sarah','Jules','Emma','Tom','Jade','Noah','Lina','Enzo','Clara','Maël','Zoé','Raphaël','Anaïs','Victor'],
+  n:['Martin','Bernard','Roux','Fournier','Girard','Bonnet','Dupont','Lambert','Fontaine','Rousseau','Vincent','Muller','Lefèvre','Faure','André','Mercier','Blanc','Guérin','Boyer','Garnier','Chevalier','Perrin','Robin','Masson']};
+function seedName(x){return SEEDN.p[Math.floor(hsh(x+'p')*SEEDN.p.length)]+' '+SEEDN.n[Math.floor(hsh(x+'n')*SEEDN.n.length)]}
+function seedSrc(x){const r=hsh(x+'s');return r<.52?'appli':r<.68?'site':r<.84?'tel':r<.95?'place':'part'}
+
+// ================= DONNÉES SIMULÉES DU BIEN-ÊTRE (à supprimer : effacer ce fichier)
+// Calées sur le PRÉVI GLOBAL année 1 : 20 entrées par jour en semaine dont la moitié après 17 h, 40 le week-end.
+// Massages : absents du PRÉVI, 3 par jour en semaine et 5 le week-end (HYPOTHÈSE À VALIDER). Noms inventés.
+SEED.bienetre=function(d,c){const w=pd(d).getDay(),we=w===0||w===6,E=we?(BEg('e_we')||40):(BEg('e_sem')||20),out=[],use={},R=c.res();
+  const room=(r,h,du,p)=>{for(let m=h;m<h+du;m+=30)if((use[r.id+'|'+m]||0)+p>r.cap)return false;return true},take=(r,h,du,p)=>{for(let m=h;m<h+du;m+=30)use[r.id+'|'+m]=(use[r.id+'|'+m]||0)+p};
+  for(let i=0;i<E;i++){const k=d+'|be'+i,x=hsh(k),y=hsh(k+'r'),hp=we||hsh(k+'p')<(BEg('pp_sem')??.5);
+    const kind=y<.45?'sauna':y<.8?'hammam':'froid',du=kind==='froid'?30:60,lo=hp&&!we?17*60:9*60,hi=(hp||we?21*60:17*60)-du,h=lo+Math.floor(x*((hi-lo)/30+1))*30;
+    const r=R.find(z=>z.kind===kind&&room(z,h,du,1));if(!r)continue;take(r,h,du,1);out.push({r:r.id,h,dur:du,type:kind,pers:1,nom:seedName(k),src:seedSrc(k)})}
+  for(let i=0;i<(we?5:3);i++){const k=d+'|ms'+i,du=hsh(k+'d')<.3?90:60,h=10*60+Math.floor(hsh(k)*((20*60-du-10*60)/30+1))*30,r=R.filter(z=>z.kind==='cab').find(z=>room(z,h,du,1));
+    if(!r)continue;take(r,h,du,1);out.push({r:r.id,h,dur:du,type:'massage',pers:1,nom:seedName(k),src:seedSrc(k)})}
+  return out};
+
+// ================= DONNÉES SIMULÉES DU PADEL (à supprimer : effacer ce fichier, ou décocher « Afficher les réservations simulées » dans Sources)
+// Calées sur le PRÉVI GLOBAL année 1 : 4 créneaux pleins vendus par terrain en semaine (midi + soir), 6 le week-end,
+// pas de location creuse en année 1, cours des coachs indépendants en heures creuses, académie le mercredi, 1 tournoi par semaine.
+// Noms inventés, tirés au hasard : aucune vraie personne.
+SEED.padel=function(s,t,m){const w=pd(s).getDay(),we=w===0||w===6,key=s+'|'+t+'|'+m,r=hsh(key),P=PAD();
+  if(w===1&&m===P.ouverture*60&&t===(isoW(s)%P.terrains)+1)return {type:'blo',nom:'Maintenance'};
+  if(w===3&&(m===14*60||m===15.5*60)&&t===P.terrains)return {type:'cou',nom:'Académie',pers:12,src:'place'};
+  if(w===6&&(m===12.5*60||m===14*60)&&t<=2)return {type:'tou',nom:'Tournoi du samedi',pers:4,src:'site'};
+  let p,cours=0;
+  if(we){const H={480:.35,570:.65,660:.8,750:.7,840:.55,930:.55,1020:.7,1110:.75,1200:.55,1290:.35};p=H[m]??.5}
+  else if(plein(s,m))p=.9;else{p=.05;cours=.14}
+  if(r<cours)return {type:'cou',nom:'Cours · '+seedName(key),pers:hsh(key+'c')<.5?1:4,src:'place'};
+  if(r>=cours+p)return null;
+  const type=hsh(key+'t')<(we?.12:.24)?'abo':'loc';return {type,nom:seedName(key),pers:4,joueurs:4,src:seedSrc(key)}};
+// Équipe simulée : ≈ 3,5 ETP comme la masse salariale du PRÉVI (10 000 €/mois chargés), accueil 7j/7 de 8 h à 23 h. Brut indicatif.
+SEED.equipe=SEED.equipe||{};
+SEED.equipe.padel=[
+ {prenom:'Léa',nomf:'',poste:'Accueil',etp:1,brut:1900,sh:['8-15','8-15','8-15','','8-15','8-15','']},
+ {prenom:'Hugo',nomf:'',poste:'Accueil',etp:1,brut:1900,sh:['16-23','16-23','','16-23','16-23','','16-23']},
+ {prenom:'Inès',nomf:'',poste:'Accueil week-end',etp:.5,brut:1900,sh:['','','15-23','','','8-16','8-15']},
+ {prenom:'Tom',nomf:'',poste:'Responsable du club',etp:1,brut:2100,sh:['9-17','9-17','9-17','15-23','','15-23','']}];
+
+// ================= DONNÉES SIMULÉES DU PILATES (à supprimer : effacer ce fichier)
+// PRÉVI GLOBAL année 1 : 1 cours par jour, rempli à 80 % (8 places sur 10). Heure du cours : 18 h 30 en semaine, 10 h le week-end (HYPOTHÈSE). Noms inventés.
+SEED.pilates=function(d){const w=pd(d).getDay(),h=w===0||w===6?600:1110,cap=PIg('machines')||10,n=Math.round(cap*(PIg('remplissage')??.8)+(hsh(d+'pil')-.5)*2),type=w===2?'debut':'reformer';
+  return [...Array(Math.max(0,Math.min(cap,n)))].map((_,i)=>{const k=d+'|pi'+i;return {r:'studio',h,dur:50,type,pers:1,nom:seedName(k),src:seedSrc(k)}})};
+
+// ================= DONNÉES SIMULÉES DU RESTAURANT (à supprimer : effacer ce fichier)
+// Calées sur le Prévisionnel V3 : 75 couverts par jour en semaine, 120 le week-end (scénario actif), 55 % le midi (HYPOTHÈSE).
+// Tables de 2 à 6 personnes (6 = deux tables voisines regroupées), arrivées réparties sur le service. Noms inventés.
+const RS_ARR={midi:[[720,.1],[735,.14],[750,.2],[765,.2],[780,.14],[795,.1],[810,.06],[825,.06]],soir:[[1140,.06],[1155,.08],[1170,.12],[1185,.14],[1200,.18],[1215,.16],[1230,.12],[1245,.08],[1260,.06]]};
+const RS_PAIRS=[['T1','T2'],['T3','T4'],['T5','T6'],['T7','T8'],['T17','T18'],['T19','T20'],['T21','T22'],['T23','T24'],['T25','T26'],['E1','E2'],['E4','E5']];
+const RS_TAGS=['Allergie gluten','Table près de la baie','Anniversaire','Vin rouge','Végétarien','Rendez-vous pro','Habitué'];
+SEED.resto=function(d){const out=[],use={},pv=rsPrev(d),pick=(A,x)=>{let a=0;for(const [v,w] of A){a+=w;if(x<a)return v}return A[A.length-1][0]};
+  const free=(ids,h,du)=>ids.every(id=>!(use[id]||[]).some(([a,b])=>a<h+du&&h<b)),take=(ids,h,du)=>ids.forEach(id=>(use[id]=use[id]||[]).push([h,h+du]));
+  for(const s of ['midi','soir']){const goal=Math.round(pv[s]*(.88+.24*hsh(d+s))),du=RC.dur[s];let c=0,i=0;
+    while(c<goal&&i<200){const k=d+'|'+s+i++,x=hsh(k),p=x<.42?2:x<.55?3:x<.9?4:6,h=pick(RS_ARR[s],hsh(k+'h'));let tb=null;
+      if(p<=4){const T=RC.tables.filter(t=>t.zone!=='bar'&&free([t.id],h,du));if(T.length)tb=[T[Math.floor(hsh(k+'t')*T.length)].id]}
+      else{const P=RS_PAIRS.filter(q=>free(q,h,du));if(P.length)tb=P[Math.floor(hsh(k+'t')*P.length)]}
+      if(!tb)continue;take(tb,h,du);c+=p;out.push({h,dur:du,tables:tb,pers:p,nom:seedName(k),src:seedSrc(k),tags:hsh(k+'g')<.18?[RS_TAGS[Math.floor(hsh(k+'G')*RS_TAGS.length)]]:[],statut:'resa'})}}
+  return out};
+
+// ================= DONNÉES SIMULÉES KINÉ, OSTÉO, TESTS (à supprimer : effacer ce fichier)
+// Pôles loués, pas de chiffre au PRÉVI GLOBAL : environ 55 % des créneaux pris en semaine, le samedi matin, fermé le dimanche. HYPOTHÈSES.
+// Les demandes à venir sont en partie « À valider » pour montrer la validation. Noms inventés, aucune donnée de santé.
+function seedSante(id,rate){return function(d,c){const w=pd(d).getDay();if(w===0)return [];const out=[],S=c.slots(d),T=TODAY();
+  for(const r of c.res()){let busy=0;for(const m of S){if(m<busy)continue;if(w===6&&m>=13*60)break;const k=d+'|'+id+r.id+m;if(hsh(k)>=rate)continue;
+    const ty=Object.keys(c.types).filter(x=>x!=='blo'),type=ty[Math.floor(hsh(k+'t')*ty.length)],dur=c.types[type].dur;if(m+dur>c.slots(d).slice(-1)[0]+c.dur)continue;
+    busy=m+dur;out.push({r:r.id,h:m,dur,type,pers:1,nom:seedName(k),src:seedSrc(k),statut:d>=T&&hsh(k+'v')<.3?'attente':'ok'})}}
+  return out}}
+SEED.kine=seedSante('kine',.55);SEED.osteo=seedSante('osteo',.5);SEED.effort=seedSante('effort',.3);
+
+// ================= DONNÉES SIMULÉES DU YOGA (à supprimer : effacer ce fichier)
+// Le yoga n'est pas chiffré au PRÉVI GLOBAL : 3 cours par jour en semaine (7 h, 12 h 30, 19 h), 1 le week-end (10 h), remplis à 50 % environ. HYPOTHÈSES. Noms inventés.
+SEED.yoga=function(d){const w=pd(d).getDay(),we=w===0||w===6,C=we?[[600,'vinyasa',75]]:[[420,'vinyasa',60],[750,'hatha',60],[1140,w%2?'yin':'vinyasa',w%2?75:60]],out=[];
+  for(const [h,type,dur] of C){const n=Math.round(15*(.3+.4*hsh(d+'|y'+h)));for(let i=0;i<n;i++){const k=d+'|y'+h+'|'+i;out.push({r:'salle',h,dur,type,pers:1,nom:seedName(k),src:seedSrc(k)})}}
+  return out};
 
 // ---------- mode en ligne (Supabase) : comptes personnels, valeurs partagées, journal
 let NET=null;const PEND={edits:new Map()};let EDITS={},NAMES={},MEMBRES=[],INVITES=[],HISTO=[],LATER=false,FLUSHING=false,FT=null;
