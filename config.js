@@ -1,0 +1,1 @@
+window.LMF_CFG={"url": "https://avyzzpwydsjqfbdszwai.supabase.co", "key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImF2eXp6cHd5ZHNqcWZiZHN6d2FpIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU5MDc4NDksImV4cCI6MjExMTQ4Mzg0OX0.Kccs_mY8IW1pzK1H56El4AmwqIQjk_wWkQwUllP36D0"};
