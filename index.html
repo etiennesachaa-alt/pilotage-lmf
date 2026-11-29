@@ -271,6 +271,28 @@ button,.it,nav{-webkit-user-select:none;user-select:none;touch-action:manipulati
 @media(min-width:760px){.only-m{display:none}.only-d{display:block}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media print{header,nav.tabs,.noprint{display:none!important} body{background:#fff;color:#000;padding:0}}
+
+/* pôles du complexe */
+.phd{display:flex;align-items:center;gap:10px;margin:4px 0 2px}.phd .pi,.pc .pi{width:34px;height:34px;flex:0 0 34px;border-radius:50%;display:grid;place-items:center;color:#fff}.phd .pi svg,.pc .pi svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tabsub{display:flex;gap:6px;overflow-x:auto;margin:10px 0 14px;padding-bottom:2px;scrollbar-width:none}.tabsub::-webkit-scrollbar{display:none}
+.tabsub button{flex:0 0 auto;border:1px solid var(--line2);background:var(--card);color:var(--ink2);font:600 13px var(--sans);padding:7px 12px;border-radius:999px;cursor:pointer}.tabsub button.on{background:var(--bx);color:#fff;border-color:var(--bx)}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}@media(min-width:760px){.pgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(min-width:1000px){.pgrid{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px;cursor:pointer;display:flex;flex-direction:column;gap:3px;min-height:128px}.pc:active{transform:scale(.98)}
+.pc .pn{font-weight:700;font-size:15px;margin-top:6px}.pc .ps{font-size:11.5px;color:var(--ink3);line-height:1.3}.pc .pk{margin-top:auto;padding-top:6px;font-weight:700;font-size:16px}.pc .pk small{display:block;font-weight:500;color:var(--ink3);font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fict{background:var(--warnbg);color:var(--warn);font:700 11px var(--sans);letter-spacing:.04em;text-transform:uppercase;padding:7px 10px;border-radius:var(--r);margin:4px 0 10px}
+.caln{display:flex;align-items:center;gap:8px;margin:10px 0}.caln b{flex:1;text-align:center;font-weight:700}
+.calw{overflow-x:auto}.cal{width:100%;border-collapse:separate;border-spacing:2px;table-layout:fixed;font-size:10.5px}.cal th{font:600 10px var(--sans);color:var(--ink3);padding:2px 0;text-align:center;line-height:1.2}
+.cal td{height:32px;border-radius:3px;background:var(--card);border:1px solid var(--line);text-align:center;cursor:pointer;padding:0;overflow:hidden;white-space:nowrap;font-weight:600}
+.cal td.h{background:none;border:0;color:var(--ink3);cursor:default;width:38px;text-align:right;padding-right:3px}.cal td.e{background:none;border:0;cursor:default}.cal td.hp:not(.x){border-bottom:2px solid var(--line2)}
+.cal td.x{color:#fff}.loc{background:#5A2430!important}.abo{background:#46443F!important}.cou{background:#3F6146!important}.tou{background:#86591B!important}.blo{background:repeating-linear-gradient(45deg,#B9B4AA 0 4px,#D6D1C7 4px 8px)!important;color:var(--ink)!important}.gocc{background:#2F5D50!important}
+.cal td.fic{opacity:.7}.cal td.sel{outline:2px solid var(--ink);outline-offset:1px}.mcal td{height:48px;vertical-align:top;text-align:left;padding:3px 4px;font-weight:500}.heat td{height:22px;font-size:9.5px}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin:2px 1px 0}.lgd{display:flex;flex-wrap:wrap;gap:10px;font-size:11px;color:var(--ink3);margin:8px 0}.lgd i,.stl i.loc,.stl i.abo,.stl i.cou,.stl i.tou,.stl i.blo{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+.pdet{border:1.5px solid var(--bx);margin:10px 0}.duo2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.stt{display:inline-block;color:#fff;font:600 10.5px var(--sans);padding:3px 7px;border-radius:999px;white-space:nowrap}
+.tbl{width:100%;border-collapse:collapse;font-size:13px}.tbl td,.tbl th{padding:6px 4px;border-top:1px solid var(--line);text-align:left;vertical-align:middle}.tbl th{font-weight:600;color:var(--ink3);font-size:11.5px;border-top:0}.tbl .n{text-align:right;white-space:nowrap}.tbl.dl{min-width:470px}.tbl.xh,.tbl.xl{font-size:12px}.tbl.xh td,.tbl.xl td,.tbl.xh th,.tbl.xl th{padding:5px 2px}.tbl.xh input{width:54px;padding-left:3px;padding-right:3px;font-size:13px}@media(max-width:420px){.card.calw{padding-left:10px;padding-right:10px}}.tbl.xh td:first-child{font-size:12.5px;line-height:1.3}.tbl.xh .fld{justify-content:flex-end}.tbl.wk7 input{width:36px}.tbl.wk7 td,.tbl.wk7 th{padding:4px 1px}.tbl.xl td:first-child{min-width:96px}.tbl.dl input{width:100%;min-width:0}.tbl.dl td:first-child{min-width:150px}.tbl.dl td:nth-child(2),.tbl.dl td:nth-child(3){width:58px}
+.lvl{display:flex;height:12px;border-radius:3px;overflow:hidden;margin:4px 0 6px}.sq{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px}
+.wkb{display:flex;align-items:flex-end;gap:4px;height:110px}.wkb div{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%}.wkb i{display:block;width:100%;background:#2F5D50;border-radius:2px 2px 0 0;min-height:2px}.wkb span{font-size:9px;color:var(--ink3);margin-top:3px}
+.devp{display:none}@media print{body.pdv #view>*{display:none!important}body.pdv #view>.devp{display:block!important}body.pdv .foot{display:none}}
 </style>
 <link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="LMF"><meta name="robots" content="noindex,nofollow"></head>
 <body>
@@ -289,11 +311,11 @@ button,.it,nav{-webkit-user-select:none;user-select:none;touch-action:manipulati
 const ONLINE_BUILD=true;
 let BASE=null,D=null;
 const KEY='pilotage-restauration-v1';
-let UI={tab:'home',view:null,plat:null,concept:'healthy',q:'',iq:'',ifil:'tous',sim:null,sens:null,sensPct:10,merc:null};
+let UI={tab:'cx',pole:null,sub:null,view:null,plat:null,concept:'healthy',q:'',iq:'',ifil:'tous',sim:null,sens:null,sensPct:10,merc:null};
 let LAST=null;
 
 function clone(o){return JSON.parse(JSON.stringify(o))}
-function load(){try{const s=localStorage.getItem(KEY);if(s){const d=JSON.parse(s);if(d&&d.meta&&d.meta.version===BASE.meta.version)return d;}}catch(e){}return clone(BASE)}
+function load(){try{const s=localStorage.getItem(KEY);if(s){const d=JSON.parse(s);if(d&&d.meta&&d.meta.version===BASE.meta.version){if(!d.complexe&&BASE.complexe)d.complexe=clone(BASE.complexe);else if(typeof cxMigrate==='function')cxMigrate(d);return d}}}catch(e){}return clone(BASE)}
 function save(){if(NET){flushNet();return}try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){}}
 function getP(o,p){return p.split('.').reduce((a,k)=>a==null?undefined:a[k],o)}
 function setP(o,p,v){const k=p.split('.');const l=k.pop();k.reduce((a,x)=>a[x],o)[l]=v}
@@ -368,7 +390,7 @@ function sel(path,opts){const v=getP(D,path),m=isMod(path);return `<span class="
 function log(path,avant,apres,label){const e={quand:new Date().toISOString(),qui:NET?NET.uid:'Navigateur',nom:NET?NET.nom:'',chemin:path,libelle:label||labelFor(path),avant,apres};D.historique.unshift(e);if(NET){const q=PEND.edits.get(path);PEND.edits.set(path,{l:e.libelle,a:q?q.a:clone(avant==null?null:avant)})}if(D.historique.length>800)D.historique.length=800}
 function commit(path,val,label){const a=getP(D,path);if(JSON.stringify(a)===JSON.stringify(val))return;setP(D,path,val);log(path,a,val,label);_ctx=null;save();render()}
 function quiet(path,val,label){const a=getP(D,path);if(JSON.stringify(a)===JSON.stringify(val))return;setP(D,path,val);log(path,clone(a==null?null:a),val,label)}
-function labelFor(path){const k=path.split('.');if(k[0]==='ingredients')return D.ingredients[k[1]].nom+' · prix';if(k[0]==='plats'){const p=D.plats[k[1]];if(k[2]==='recette')return p.nom+' · '+ING()[p.recette[k[3]].ing].nom;return p.nom+' · '+({prix_ttc:'prix',ventes_100:'ventes',temps_prep:'temps'}[k[2]]||k[2])}return ({'previsionnel.couverts_semaine':'Couverts en semaine','previsionnel.couverts_weekend':'Couverts le week-end','previsionnel.part_brasserie':'Part de la brasserie','previsionnel.scenario_actif':'Scénario'})[path]||path}
+function labelFor(path){if(path.startsWith('complexe.'))return cxLabel(path);const k=path.split('.');if(k[0]==='ingredients')return D.ingredients[k[1]].nom+' · prix';if(k[0]==='plats'){const p=D.plats[k[1]];if(k[2]==='recette')return p.nom+' · '+ING()[p.recette[k[3]].ing].nom;return p.nom+' · '+({prix_ttc:'prix',ventes_100:'ventes',temps_prep:'temps'}[k[2]]||k[2])}return ({'previsionnel.couverts_semaine':'Couverts en semaine','previsionnel.couverts_weekend':'Couverts le week-end','previsionnel.part_brasserie':'Part de la brasserie','previsionnel.scenario_actif':'Scénario'})[path]||path}
 document.addEventListener('change',e=>{
   const t=e.target;
   if(t.id==='imp'){const f=t.files[0];if(f)f.text().then(x=>{try{const d=JSON.parse(x);if(!d.plats||!d.ingredients)throw 0;D=d;_ctx=null;save();render();toast('Sauvegarde importée')}catch(_){toast('Fichier non reconnu')}});t.value='';return}
@@ -530,16 +552,17 @@ function chart(months){
 function hbars(rows,fmt){const mx=Math.max(...rows.map(r=>r.v),1e-9);return rows.map(r=>`<div style="display:grid;grid-template-columns:minmax(90px,38%) 1fr auto;gap:10px;align-items:center;margin:9px 0;font-size:14px"><div style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">${esc(r.l)}</div><div style="background:var(--soft);height:2px"><div style="width:${Math.max(0,r.v/mx*100)}%;height:100%;border-radius:4px;background:${r.c||'#5A2430'}"></div></div><div style="font-variant-numeric:tabular-nums;color:var(--ink2);white-space:nowrap">${fmt(r.v)}</div></div>`).join('')}
 
 const IC={home:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/>',carte:'<path d="M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3z"/><path d="M9 9h6M9 13h6"/>',achats:'<path d="M3 5h2l2.5 11h11L21 8H7"/><circle cx="10" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/>',prev:'<path d="M4 19V5M4 19h16"/><path d="M8 15l4-4 3 3 5-6"/>',plus:'<circle cx="5" cy="12" r="1.4"/><circle cx="12" cy="12" r="1.4"/><circle cx="19" cy="12" r="1.4"/>'};
-const TABS=[['home','Accueil'],['carte','Carte'],['achats','Achats'],['prev','Prévisionnel'],['plus','Plus']];
+const TABS=[['cx','Accueil'],['poles','Pôles'],['plan','Plan'],['fin','Finances'],['plus','Plus']];
 
 // ---------- rendu
 function render(){
   _ctx=null;const K=keyFigures();
-  document.getElementById('nav').innerHTML=TABS.map(([k,l])=>`<button data-tab="${k}" class="${UI.tab===k?'on':''}"><svg viewBox="0 0 24 24">${IC[k]}</svg>${l}</button>`).join('');
-  document.getElementById('hs').textContent='Scénario '+D.previsionnel.scenario_actif+' · R+1 du padel, Le Muy';
-  ticker(K);
-  const V={home:vHome,carte:()=>UI.plat?vPlat():vCarte(),achats:()=>UI.view==='merc'&&UI.merc?vMerc():vAchats(),prev:vPrev,plus:()=>({charges:vCharges,scen:vScen,all:vAll,src:vSrc,io:vIO,hist:vHist,equipe:vEquipe,compte:vCompte}[UI.view]||vPlus)()}[UI.tab];
-  document.getElementById('view').innerHTML=V(K)+(NET?`<div class="foot">Connecté : ${esc(NET.nom)} · données partagées en direct · <a href="#" data-go="compte">Mon compte</a></div>`:`<div class="foot">Outil local et privé · ${D.historique.length} modification(s) gardée(s) sur cet appareil · <a href="#" data-tab="plus">Sauvegarder</a></div>`);
+  const inP=isResto()||UI.tab==='pole';document.getElementById('nav').innerHTML=TABS.map(([k,l])=>`<button data-tab="${k}" class="${UI.tab===k||(k==='poles'&&inP)?'on':''}"><svg viewBox="0 0 24 24">${IC[k]}</svg>${l}</button>`).join('');
+  document.getElementById('hs').textContent=isResto()?'Restauration · scénario '+D.previsionnel.scenario_actif:UI.tab==='pole'&&CX()&&pole(UI.pole)?pole(UI.pole).nom+' · LMF Padel, Le Muy':'Complexe LMF Padel, Le Muy';
+  const tk=document.getElementById('ticker');if(isResto()){tk.style.display='';ticker(K)}else{tk.style.display='none';LAST=null}
+  document.querySelector('.hd .t').textContent=isResto()?'Pilotage de la table':'Pilotage LMF';
+  const V={cx:vCx,poles:vPoleGrid,plan:vPlan,fin:vFin,pole:vPole,home:vHome,carte:()=>UI.plat?vPlat():vCarte(),achats:()=>UI.view==='merc'&&UI.merc?vMerc():vAchats(),prev:vPrev,plus:()=>({charges:vCharges,scen:vScen,all:vAll,src:vSrc,io:vIO,hist:vHist,equipe:vEquipe,compte:vCompte}[UI.view]||vPlus)()}[UI.tab];
+  document.getElementById('view').innerHTML=(isResto()&&CX()&&!UI.plat&&!(UI.tab==='achats'&&UI.view==='merc')?poleHead('restauration'):'')+V(K)+(NET?`<div class="foot">Connecté : ${esc(NET.nom)} · données partagées en direct · <a href="#" data-go="compte">Mon compte</a></div>`:`<div class="foot">Outil local et privé · ${D.historique.length} modification(s) gardée(s) sur cet appareil · <a href="#" data-tab="plus">Sauvegarder</a></div>`);
 }
 function ticker(K){
   const cur={ca1:K.ca1,fc:K.fc,eb1:K.eb1};const moved=k=>LAST&&Math.abs(cur[k]-LAST[k])>(k==='fc'?0.0005:50);
@@ -802,11 +825,551 @@ function vHist(){
 document.addEventListener('dragover',e=>{const d=e.target.closest&&e.target.closest('#drop');if(d){e.preventDefault();d.classList.add('over')}});
 document.addEventListener('dragleave',e=>{const d=e.target.closest&&e.target.closest('#drop');if(d)d.classList.remove('over')});
 document.addEventListener('drop',e=>{const d=e.target.closest&&e.target.closest('#drop');if(d){e.preventDefault();const f=e.dataTransfer.files[0];if(f)readMerc(f)}});
-function route(){const h=decodeURIComponent(location.hash.slice(1));if(!h)return;const [t,id]=h.split('/');if(TABS.some(x=>x[0]===t))UI.tab=t;if(t==='carte'&&id)UI.plat=id;if(t==='plus'&&id)UI.view=id}
+function route(){const h=decodeURIComponent(location.hash.slice(1));if(!h)return;const [t,id]=h.split('/');if(TABS.some(x=>x[0]===t)||RTABS.some(x=>x[0]===t))UI.tab=t;if(t==='pole'&&id){UI.tab='pole';UI.pole=id;return}if(t==='carte'&&id)UI.plat=id;if(t==='plus'&&id)UI.view=id}
+
+// ================= COMPLEXE LMF : tous les pôles (registre, navigation, padel, séminaires, gabarit, plan, finances)
+// Données : D.complexe (base.json « complexe »). Chaque modification passe par commit(chemin, valeur, libellé) :
+// historique, partage en ligne et journal fonctionnent comme pour la restauration.
+const RTABS=[['home','Pilotage'],['carte','Carte'],['achats','Achats'],['prev','Prévisionnel']];
+const isResto=()=>RTABS.some(x=>x[0]===UI.tab);
+const CX=()=>D&&D.complexe;
+const PCOL={restauration:'#5A2430',padel:'#2F5D50',seminaires:'#8A6A4F',hyrox:'#0E0E0D',bienetre:'#6B7F8E',kine:'#46443F',osteo:'#6F6C67',yoga:'#7A8C5C',pilates:'#A0896B',effort:'#A33E2A',bar:'#86591B',commun:'#B9B4AA'};
+const PIC={carte:IC.carte,padel:'<circle cx="10" cy="9" r="6"/><path d="M14 13l6 7"/><circle cx="18" cy="5" r="1.5"/>',sem:'<rect x="3" y="4" width="18" height="12" rx="1"/><path d="M8 20h8M12 16v4"/>',hyrox:'<path d="M3 9v6M6 7v10M18 7v10M21 9v6M6 12h12"/>',spa:'<path d="M12 3c3 4 6 7 6 11a6 6 0 01-12 0c0-4 3-7 6-11z"/>',kine:'<path d="M12 20s-7-4.5-7-10a4 4 0 017-2.5A4 4 0 0119 10c0 5.5-7 10-7 10z"/>',bar:'<path d="M6 3h12l-6 8z"/><path d="M12 11v8M8 21h8"/>',yoga:'<circle cx="12" cy="5" r="2"/><path d="M4 12l8-3 8 3M12 9v6l-4 5M12 15l4 5"/>'};
+Object.assign(IC,{cx:IC.home,poles:'<rect x="4" y="4" width="7" height="7" rx="1"/><rect x="13" y="4" width="7" height="7" rx="1"/><rect x="4" y="13" width="7" height="7" rx="1"/><rect x="13" y="13" width="7" height="7" rx="1"/>',plan:'<path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/>',fin:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>'});
+const fict=t=>`<div class="fict">${t||'Données fictives : exemples pour montrer l\'outil, à remplacer par les vraies'}</div>`;
+const nul=v=>v==null||v==='';
+const ren=x=>'<span class="muted">À renseigner</span>';
+const kEn=v=>ok(v)?kE(v):ren();
+function pIdx(id){return CX().poles.findIndex(p=>p.id===id)}
+function pole(id){return CX().poles.find(p=>p.id===id)}
+function scoef(){const s=D.previsionnel.scenarios,k=D.previsionnel.scenario_actif;return s&&s[k]!=null?s[k]:1}
+function myPoles(){if(!NET)return null;const m=MEMBRES.find(x=>x.user_id===NET.uid);return m&&Array.isArray(m.poles)&&m.poles.length&&!NET.owner?m.poles:null}
+function visPoles(){const a=myPoles();return CX().poles.filter(p=>!a||a.includes(p.id)).sort((x,y)=>(x.ordre??50)-(y.ordre??50))}
+function noCx(){return `<h1>Le complexe</h1><div class="alert i"><span class="ic">i</span><div>Les données du complexe ne sont pas encore dans la base partagée. L'administrateur doit faire la mise à jour de la base.</div></div>`}
+function cxLabel(path){const k=path.split('.');const L={prix_ht:'prix',volume_mois:'volume par mois',montant:'montant',nom:'libellé',exploitant:'exploitant',modele:'modèle',etp:'ETP',brut:'brut',cout_variable:'coût variable',occupation:'occupation cible',abonnes:'abonnés',abo_prix:'prix abonnement',cours_mois:'cours par mois',cours_prix:'prix du cours',tournois_mois:'tournois par mois',tournoi_ca:'CA par tournoi',shop_ca:'CA du shop',shop_marge:'marge du shop',tarif_plein:'tarif heures pleines',tarif_creux:'tarif heures creuses',duree_min:'durée du créneau',ouverture:'ouverture',fermeture:'fermeture',hp_debut:'début des heures pleines',terrains:'terrains',pu:'prix',qte:'quantité',pers:'personnes',client:'client',date:'date',statut:'statut',remise:'remise',service:'ratio service',accueil_par:'ratio accueil',heures:'heures par poste',dispo_jour:'personnel disponible'};
+  if(k[1]==='previ'){const M=XM[k[2]];const h=M&&(k[3]==='h'?M.H:M.F).find(x=>x[0]===k[4]);return 'PRÉVI '+(M?M.nom:k[2])+' · '+(k[3]==='loyer'?'loyer':h?h[1]+(k[3]==='h'?' (an '+(+k[5]+1)+')':''):k.slice(3).join('.'))}
+  let who=k[1]==='poles'?(CX().poles[k[2]]||{}).nom:k[1]==='padel'?'Padel':k[1]==='seminaires'?'Séminaires':'Complexe';
+  if(k[1]==='seminaires'&&k[2]==='evenements'){const ev=CX().seminaires.evenements[k[3]];if(ev)who='Séminaire '+ev.client}
+  const last=k.filter(x=>isNaN(+x)).pop();return who+' · '+(L[last]||last)}
+// ---------- navigation
+function poleHead(id){const p=pole(id),subs=id==='restauration'?RTABS:id==='padel'?PSUB:id==='seminaires'?SSUB:GSUB;
+  const cur=id==='restauration'?UI.tab:(UI.sub||subs[0][0]);
+  return `<button class="back" data-tab="poles">‹ Pôles</button><div class="phd"><span class="pi" style="background:${PCOL[id]}"><svg viewBox="0 0 24 24">${PIC[p.ic]||IC.poles}</svg></span><div><h1 style="margin:0">${esc(p.nom)}</h1><div class="small muted">${esc(p.court)} · ${esc(p.niveau)}</div></div></div>
+  <div class="tabsub">${subs.map(([k,l])=>`<button ${id==='restauration'?`data-tab="${k}"`:`data-set="sub=${k}"`} class="${cur===k?'on':''}">${l}</button>`).join('')}</div>`}
+Object.assign(ACT,{
+  pole(t){const id=t.dataset.p;UI.view=null;UI.plat=null;if(id==='restauration'){UI.tab='home'}else{UI.tab='pole';UI.pole=id;UI.sub=null;UI.cell=null;UI.ev=null}render();scrollTo(0,0)},
+  cxAdd(t){const p=t.dataset.p,a=clone(getP(D,p)||[]);a.push(JSON.parse(t.dataset.v));commit(p,a,t.dataset.l||cxLabel(p)+' · ajout')},
+  cxDel(t){const p=t.dataset.p,a=clone(getP(D,p)||[]),i=+t.dataset.i;const x=a.splice(i,1)[0];commit(p,a,(t.dataset.l||cxLabel(p))+' · suppression'+(x&&(x.nom||x.lib||x.poste)?' de '+(x.nom||x.lib||x.poste):''))}
+});
+function delBtn(p,i,l){return `<button class="rst noprint" data-act="cxDel" data-p="${p}" data-i="${i}" ${l?`data-l="${esc(l)}"`:''} title="Supprimer" aria-label="Supprimer">×</button>`}
+function addBtn(p,v,txt,l){return `<button class="btn sm noprint" data-act="cxAdd" data-p="${p}" data-v="${esc(JSON.stringify(v))}" ${l?`data-l="${esc(l)}"`:''}>+ ${txt}</button>`}
+function vPole(K){if(!CX())return noCx();const id=UI.pole,p=pole(id);if(!p){UI.tab='poles';return vPoleGrid()}
+  if(myPoles()&&!myPoles().includes(id))return `<h1>Accès réservé</h1><p class="say">Ce pôle n'est pas ouvert à ton compte.</p>`;
+  if(id==='padel')return poleHead(id)+vPadel();if(id==='seminaires')return poleHead(id)+vSem();return poleHead(id)+vGen(p)}
+// ---------- dates
+const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const pd=s=>new Date(s+'T12:00:00');
+const addD=(s,n)=>{const d=pd(s);d.setDate(d.getDate()+n);return ymd(d)};
+const TODAY=()=>ymd(new Date());
+const JC=['dim.','lun.','mar.','mer.','jeu.','ven.','sam.'];
+const MOIS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+const dLong=s=>{const d=pd(s);return JC[d.getDay()]+' '+d.getDate()+' '+MOIS[d.getMonth()]};
+const dShort=s=>{const d=pd(s);return JC[d.getDay()]+' '+d.getDate()+'/'+String(d.getMonth()+1).padStart(2,'0')};
+const monday=s=>{const d=pd(s);return addD(s,-((d.getDay()+6)%7))};
+const isoW=s=>{const d=pd(s);d.setDate(d.getDate()+3-(d.getDay()+6)%7);const w1=new Date(d.getFullYear(),0,4);return 1+Math.round(((d-w1)/864e5-3+(w1.getDay()+6)%7)/7)};
+const hm=m=>String(Math.floor(m/60)).padStart(2,'0')+':'+String(m%60).padStart(2,'0');
+// ================= PADEL
+const PSUB=[['cal','Calendrier'],['stats','Statistiques'],['prev','Prévisionnel'],['equipe','Équipe'],['shop','Shop & bar'],['src','Sources']];
+const PT={loc:'Location',abo:'Abonné',cou:'Cours',tou:'Tournoi',blo:'Bloqué'};
+const PTS={loc:'Loc',abo:'Abo',cou:'Cours',tou:'Tour',blo:'—'};
+function PAD(){return CX().padel}
+function slots(){const P=PAD(),r=[],du=Math.max(30,+P.duree_min||90);for(let m=P.ouverture*60;m+du<=P.fermeture*60;m+=du)r.push(m);return r}
+function plein(s,m){const w=pd(s).getDay(),P=PAD();return (P.weekend_plein&&(w===0||w===6))||m>=P.hp_debut*60||(P.hp_midi!=null&&m>=P.hp_midi*60&&m<(P.hp_midi+2)*60)}
+function prixC(s,m){return plein(s,m)?PAD().tarif_plein:PAD().tarif_creux}
+function hsh(str){let h=1779033703^str.length;for(let i=0;i<str.length;i++){h=Math.imul(h^str.charCodeAt(i),3432918353);h=h<<13|h>>>19}h=Math.imul(h^h>>>16,2246822507);h=Math.imul(h^h>>>13,3266489909);return ((h^=h>>>16)>>>0)/4294967296}
+function fictive(s,t,m){if(!PAD().fictif)return null;const T=TODAY();if(s<addD(T,-84)||s>addD(T,13))return null;
+  const w=pd(s).getDay(),we=w===0||w===6,h=m/60;
+  if(w===1&&m===PAD().ouverture*60&&t===(isoW(s)%PAD().terrains)+1)return {type:'blo',nom:'Maintenance (exemple)'};
+  if(w===6&&h>=14&&h<18.5&&t<=4&&isoW(s)%2===0)return {type:'tou',nom:'Tournoi (exemple)'};
+  let p=we?(h<12?.75:h<19?.7:.6):(h<10?.22:h<12?.35:h<14?.52:h<17?.3:h<19?.86:h<21?.95:.68);if(t<=4)p+=.04;
+  const r=hsh(s+'|'+t+'|'+m);if(r>=p)return null;const r2=hsh(m+'#'+t+'#'+s);
+  const type=!we&&h<12?(r2<.35?'cou':r2<.6?'abo':'loc'):(r2<.2?'abo':r2<.26?'cou':'loc');return {type,nom:'Exemple'}}
+function resaAt(s,t,m){const r=PAD().resas.find(x=>x.d===s&&+x.t===t&&+x.h===m);if(r)return Object.assign({reel:true},r);const f=fictive(s,t,m);return f?Object.assign({fictif:true},f):null}
+function vPadel(){const s=UI.sub||'cal';return ({cal:vPadCal,stats:vPadStats,prev:vPadPrev,equipe:()=>vGEquipe(pole('padel')),shop:vPadShop,src:vPadSrc}[s]||vPadCal)()}
+function cellTd(s,t,m){const r=resaAt(s,t,m),sel=UI.cell===s+'|'+t+'|'+m;
+  return `<td class="${r?'x '+r.type:''} ${r&&r.fictif?'fic':''} ${plein(s,m)?'hp':''} ${sel?'sel':''}" data-act="padCell" data-c="${s}|${t}|${m}" title="${r?esc(PT[r.type]+(r.nom?' · '+r.nom:'')):'Libre'}">${r?PTS[r.type]:''}</td>`}
+const PLEG=`<div class="lgd">${Object.keys(PT).map(k=>`<span><i class="${k}"></i>${PT[k]}</span>`).join('')}<span><i style="background:var(--card);border:1px solid var(--line2)"></i>Libre</span><span><i style="background:none;border-bottom:2px solid var(--line2);border-radius:0"></i>Heures pleines</span></div>`;
+function vPadCal(){const P=PAD(),mode=UI.pm||'jour',d=UI.pday||TODAY(),S=slots(),N=+P.terrains||8,T=[...Array(N)].map((_,i)=>i+1);
+  const step=mode==='mois'?null:mode==='semaine'?7:1;
+  const nav=`<div class="caln"><button class="btn sm" data-act="padNav" data-n="-1">‹</button><b>${mode==='mois'?MOIS[pd(d).getMonth()]+' '+pd(d).getFullYear():mode==='semaine'?'Semaine du '+dShort(monday(d)):dLong(d)}</b><button class="btn sm" data-act="padNav" data-n="1">›</button>${d!==TODAY()?'<button class="btn sm" data-set="pday=">Aujourd\'hui</button>':''}</div>`;
+  let body='';
+  if(mode==='jour'){const occ=S.reduce((a,m)=>a+T.filter(t=>resaAt(d,t,m)).length,0);
+    body=`<div class="small muted" style="margin:6px 0">${occ} créneaux pris sur ${S.length*N} (${pct0(occ/(S.length*N))}). Touche un créneau pour le voir ou le modifier.</div>
+    <div class="calw"><table class="cal"><tr><th></th>${T.map(t=>`<th>T${t}</th>`).join('')}</tr>${S.map(m=>`<tr><td class="h">${hm(m)}</td>${T.map(t=>cellTd(d,t,m)).join('')}</tr>`).join('')}</table></div>`}
+  else if(mode==='semaine'){const t=+(UI.pt||1),mo=monday(d),days=[...Array(7)].map((_,i)=>addD(mo,i));
+    body=`<div class="tabsub">${T.map(x=>`<button data-set="pt=${x}" class="${x===t?'on':''}">Terrain ${x}</button>`).join('')}</div>
+    <div class="calw"><table class="cal"><tr><th></th>${days.map(x=>`<th>${JC[pd(x).getDay()]}<br>${pd(x).getDate()}</th>`).join('')}</tr>${S.map(m=>`<tr><td class="h">${hm(m)}</td>${days.map(x=>cellTd(x,t,m)).join('')}</tr>`).join('')}</table></div>`}
+  else{const f=pd(d);f.setDate(1);const first=ymd(f),nd=new Date(f.getFullYear(),f.getMonth()+1,0).getDate(),off=(f.getDay()+6)%7;let cells='';
+    for(let i=0;i<off;i++)cells+='<td class="e"></td>';
+    for(let i=0;i<nd;i++){const x=addD(first,i);const o=S.reduce((a,m)=>a+T.filter(t=>resaAt(x,t,m)).length,0)/(S.length*N);
+      cells+=`<td data-act="padDay" data-d="${x}" style="background:${o?`rgba(47,93,80,${(.12+o*.88).toFixed(2)})`:'var(--card)'};color:${o>.55?'#fff':'var(--ink)'}"><b>${i+1}</b><br>${o?pct0(o):''}</td>`;if((off+i)%7===6)cells+='</tr><tr>'}
+    body=`<div class="small muted" style="margin:6px 0">Taux d'occupation par jour, tous terrains. Touche un jour pour l'ouvrir.</div><table class="cal mcal"><tr>${['lun.','mar.','mer.','jeu.','ven.','sam.','dim.'].map(x=>`<th>${x}</th>`).join('')}</tr><tr>${cells}</tr></table>`}
+  return `${P.fictif?fict('Réservations fictives pour montrer l\'outil. Tes vraies réservations s\'ajoutent par-dessus.'):''}
+  <div class="seg sm">${[['jour','Jour'],['semaine','Semaine'],['mois','Mois']].map(([k,l])=>`<button data-set="pm=${k}" class="${mode===k?'on':''}">${l}</button>`).join('')}</div>${nav}${vPadDetail()}${body}${PLEG}`}
+function vPadDetail(){if(!UI.cell)return '';const [s,t0,m0]=UI.cell.split('|'),t=+t0,m=+m0,r=resaAt(s,t,m),S=slots(),N=+PAD().terrains||8;
+  const head=`<b>Terrain ${t} · ${dLong(s)} · ${hm(m)} à ${hm(m+(+PAD().duree_min))}</b><div class="xs muted">${plein(s,m)?'Heures pleines':'Heures creuses'} · ${eur(prixC(s,m))} le créneau</div>`;
+  const ro=NET&&NET.ro;
+  const form=(r)=>`<div class="rowf"><div class="lab">Type</div><select id="pd-type">${Object.keys(PT).map(k=>`<option value="${k}" ${r&&r.type===k?'selected':''}>${PT[k]}</option>`).join('')}</select></div>
+   <div class="rowf"><div class="lab">Nom</div><input type="text" class="wide" id="pd-nom" value="${esc(r&&r.reel?r.nom||'':'')}" placeholder="Joueur, groupe, coach"></div>`;
+  let inner;
+  if(r&&r.fictif)inner=`<div class="small" style="margin-top:8px">${PT[r.type]} · <span class="tag t-E">Exemple fictif</span></div>${ro?'':`<div class="small muted" style="margin-top:6px">Tu peux mettre une vraie réservation à la place :</div>${form(null)}<button class="btn pri full" data-act="padSave">Réserver ce créneau</button>`}`;
+  else if(r)inner=ro?`<div class="small" style="margin-top:8px">${PT[r.type]} · ${esc(r.nom||'')}</div>`:`${form(r)}
+   <div class="rowf"><div class="lab">Déplacer vers</div><span class="fld"><input type="date" id="pd-d" value="${s}"><select id="pd-t">${[...Array(N)].map((_,i)=>`<option value="${i+1}" ${i+1===t?'selected':''}>T${i+1}</option>`).join('')}</select><select id="pd-h">${S.map(x=>`<option value="${x}" ${x===m?'selected':''}>${hm(x)}</option>`).join('')}</select></span></div>
+   <div class="duo2"><button class="btn pri" data-act="padSave" data-id="${r.id}">Enregistrer</button><button class="btn" data-act="padCancel" data-id="${r.id}">Annuler la réservation</button></div>`;
+  else inner=ro?'<div class="small muted">Libre</div>':`<div class="small muted" style="margin-top:6px">Créneau libre.</div>${form(null)}<button class="btn pri full" data-act="padSave">Réserver ce créneau</button>`;
+  return `<div class="card pdet">${head}${inner}<button class="btn sm" style="margin-top:8px" data-set="cell=">Fermer</button></div>`}
+Object.assign(ACT,{
+  padCell(t){UI.cell=UI.cell===t.dataset.c?null:t.dataset.c;render();const e=document.querySelector('.pdet');if(e)e.scrollIntoView({block:'nearest'})},
+  padDay(t){UI.pday=t.dataset.d;UI.pm='jour';render()},
+  padNav(t){const n=+t.dataset.n,d=UI.pday||TODAY(),mode=UI.pm||'jour';if(mode==='mois'){const x=pd(d);x.setDate(1);x.setMonth(x.getMonth()+n);UI.pday=ymd(x)}else UI.pday=addD(d,n*(mode==='semaine'?7:1));UI.cell=null;render()},
+  padSave(t){const [s,t0,m0]=UI.cell.split('|');const g=id=>document.getElementById(id);const a=clone(PAD().resas);const type=g('pd-type').value,nom=g('pd-nom').value.trim();
+    let r;if(t.dataset.id){r=a.find(x=>x.id===t.dataset.id);r.type=type;r.nom=nom;r.d=g('pd-d').value||s;r.t=+g('pd-t').value;r.h=+g('pd-h').value;
+      if(a.some(x=>x!==r&&x.d===r.d&&+x.t===r.t&&+x.h===r.h)){toast('Ce créneau est déjà réservé');return}}
+    else{r={id:'r'+Date.now().toString(36),d:s,t:+t0,h:+m0,type,nom};a.push(r)}
+    UI.cell=r.d+'|'+r.t+'|'+r.h;UI.pday=r.d;commit('complexe.padel.resas',a,`Padel · ${PT[type]} T${r.t} ${dShort(r.d)} ${hm(r.h)}${nom?' ('+nom+')':''}`);toast('Réservation enregistrée')},
+  padCancel(t){const a=clone(PAD().resas),i=a.findIndex(x=>x.id===t.dataset.id);if(i<0)return;const r=a.splice(i,1)[0];commit('complexe.padel.resas',a,`Padel · annulation T${r.t} ${dShort(r.d)} ${hm(r.h)}`);toast('Réservation annulée')}
+});
+function padStats(weeks){const S=slots(),N=+PAD().terrains||8,T=TODAY(),end=addD(monday(T),-1),start=addD(monday(T),-7*weeks);
+  const z=()=>({n:0,o:0,ca:0});const all=z(),hp=z(),hc=z(),byT=[...Array(N)].map(z),byW=[...Array(7)].map(z),grid={},byWeek={},types={loc:0,abo:0,cou:0,tou:0,blo:0};
+  for(let s=start;s<=end;s=addD(s,1)){const w=(pd(s).getDay()+6)%7,wk=monday(s);byWeek[wk]=byWeek[wk]||z();
+    for(const m of S){const g=grid[w+'|'+m]=grid[w+'|'+m]||z();const H=plein(s,m)?hp:hc;
+      for(let t=1;t<=N;t++){const r=resaAt(s,t,m),o=r&&r.type!=='blo'?1:0,ca=o?prixC(s,m):0;
+        for(const x of [all,H,byT[t-1],byW[w],g,byWeek[wk]]){x.n++;x.o+=o;x.ca+=ca}if(r)types[r.type]++}}}
+  return {all,hp,hc,byT,byW,grid,byWeek,types,S,N,start,end}}
+function vPadStats(){const wk=+(UI.pw||4),st=padStats(wk),S=st.S,W=['lun.','mar.','mer.','jeu.','ven.','sam.','dim.'];const r=x=>x.n?x.o/x.n:0;
+  const cr=[];for(let w=0;w<7;w++)for(const m of S){const g=st.grid[w+'|'+m];cr.push({l:W[w]+' '+hm(m),o:r(g),manque:(g.n-g.o)*(prixC(addD(monday(TODAY()),w),m))/wk,w,m,hp:plein(addD(monday(TODAY()),w),m)})}
+  const top=cr.slice().sort((a,b)=>b.o-a.o).slice(0,5),low=cr.slice().sort((a,b)=>a.o-b.o).slice(0,5),pot=cr.filter(x=>x.hp&&x.o<.9).sort((a,b)=>b.manque-a.manque).slice(0,5);
+  const weeks=Object.keys(st.byWeek).sort(),mx=Math.max(...weeks.map(k=>st.byWeek[k].ca),1),tt=Object.values(st.types).reduce((a,b)=>a+b,0)||1;
+  const hb=(rows)=>`<div class="bars">${rows.map(x=>`<div class="br"><div class="bl"><span class="bn">${x.l}</span><span class="bv">${x.v}</span></div><div class="bt"><i class="bm" style="width:${x.p*100}%;background:#2F5D50"></i></div></div>`).join('')}</div>`;
+  return `${PAD().fictif?fict('Statistiques calculées sur les réservations fictives et les vraies'):''}
+  <div class="seg sm">${[4,12].map(x=>`<button data-set="pw=${x}" class="${wk===x?'on':''}">${x} dernières semaines</button>`).join('')}</div>
+  <div class="big" style="margin-top:12px">
+   <div class="kp"><div class="l">Occupation</div><div class="v">${pct0(r(st.all))}</div><div class="s">${nf0.format(st.all.o)} créneaux pris sur ${nf0.format(st.all.n)}</div></div>
+   <div class="kp"><div class="l">Heures pleines</div><div class="v">${pct0(r(st.hp))}</div><div class="s">heures creuses ${pct0(r(st.hc))}</div></div>
+   <div class="kp"><div class="l">Recettes</div><div class="v">${kE(st.all.ca)}</div><div class="s">au tarif du créneau, ${kE(st.all.ca/wk)} par semaine</div></div>
+   <div class="kp"><div class="l">Par terrain</div><div class="v">${kE(st.all.ca/wk/st.N)}</div><div class="s">de recettes par semaine en moyenne</div></div></div>
+  ${PV()?(()=>{const y=xlY('padel',0),loc=y.ca.slice(0,3).reduce((a,x)=>a+x[1],0),w=+PV().padel.h.semaines[0]||51,obj=loc/w,real=st.all.ca/wk/(1+(+PV().padel.h.tva[0]||0)),e=real/obj;
+   return `<h2>Rythme comparé au PRÉVI</h2><div class="card"><div class="rowf"><div class="lab">Location des terrains par semaine, objectif an 1 <span class="xs muted">PRÉVI GLOBAL, HT</span></div><b>${eur0(obj)}</b></div><div class="rowf"><div class="lab">Réalisé sur la période <span class="xs muted">HT</span></div><b class="${e>=1?'pos':'neg'}">${eur0(real)}</b></div><div class="bt" style="margin-top:6px"><i class="bm" style="width:${Math.min(1,e)*100}%;background:${e>=1?'#3F6146':'#A33E2A'}"></i></div><div class="xs muted" style="margin-top:4px">${pct0(e)} de l'objectif. Le PRÉVI compte tous les créneaux pleins vendus (4 par jour en semaine, 6 le week-end).</div></div>`})():''}
+  <h2>Carte de chaleur : jour × créneau</h2><div class="card"><div class="calw"><table class="cal heat"><tr><th></th>${W.map(x=>`<th>${x}</th>`).join('')}</tr>${S.map(m=>`<tr><td class="h">${hm(m)}</td>${W.map((_,w)=>{const o=r(st.grid[w+'|'+m]);return `<td style="background:rgba(47,93,80,${(.06+o*.94).toFixed(2)});color:${o>.55?'#fff':'var(--ink)'};cursor:default">${pct0(o)}</td>`}).join('')}</tr>`).join('')}</table></div></div>
+  <div class="grid g2"><div><h2>Les plus réservés</h2><div class="card">${hb(top.map(x=>({l:x.l,v:pct0(x.o),p:x.o})))}</div></div>
+   <div><h2>Les moins réservés</h2><div class="card">${hb(low.map(x=>({l:x.l,v:pct0(x.o),p:x.o})))}</div></div></div>
+  <h2>Créneaux à fort potentiel</h2><div class="card"><div class="small muted" style="margin-bottom:6px">Heures pleines pas encore complètes, classées par recettes manquées par semaine.</div>${hb(pot.map(x=>({l:x.l,v:eur0(x.manque)+' manqués/sem.',p:x.o})))}</div>
+  <div class="grid g2"><div><h2>Par terrain</h2><div class="card">${hb(st.byT.map((x,i)=>({l:'Terrain '+(i+1),v:pct0(r(x))+' · '+kE(x.ca),p:r(x)})))}</div></div>
+   <div><h2>Par jour</h2><div class="card">${hb(st.byW.map((x,i)=>({l:W[i],v:pct0(r(x)),p:r(x)})))}</div></div></div>
+  <h2>Évolution des recettes par semaine</h2><div class="card"><div class="wkb">${weeks.map(k=>`<div title="${dShort(k)} : ${kE(st.byWeek[k].ca)}"><i style="height:${st.byWeek[k].ca/mx*100}%"></i><span>${pd(k).getDate()}/${pd(k).getMonth()+1}</span></div>`).join('')}</div></div>
+  <h2>Répartition par type</h2><div class="card"><div class="stk">${Object.keys(PT).map(k=>`<i class="${k}" style="width:${st.types[k]/tt*100}%"></i>`).join('')}</div><div class="stl">${Object.keys(PT).map(k=>`<span><i class="${k}"></i>${PT[k]} <b>${pct0(st.types[k]/tt)}</b></span>`).join('')}</div></div>`}
+function padPrev(){return poleXL('padel')}
+function finish(rec,cv,charges,pers,inv,montee){const caM=rec.some(x=>x.ca!=null)?rec.reduce((a,x)=>a+(x.ca||0),0):null;
+  const chs=(charges||[]).filter(c=>!nul(c.montant)),cp=D.charges.personnel.charges_patronales,persM=(pers||[]).reduce((a,p)=>a+(+p.etp||0)*(+p.brut||0)*(1+cp),0);
+  const chM=chs.length||persM?chs.reduce((a,c)=>a+c.montant,0)+persM:null,cvr=nul(cv)?0:cv,k=scoef();
+  const years=[0,1,2].map(y=>{const ca=caM==null?null:caM*12*((montee&&montee[y])!=null?montee[y]:1)*k;return {ca,charges:chM==null&&ca==null?null:(chM||0)*12+(ca||0)*cvr,res:ca==null||chM==null?null:ca*(1-cvr)-chM*12}});
+  const invT=(inv||[]).filter(i=>!nul(i.montant)).reduce((a,i)=>a+i.montant,0);
+  return {rec,caM,chM,persM,cvr,years,inv:invT||null,pm:chM!=null?chM/(1-cvr):null,empty:rec.filter(x=>x.ca==null).length+(charges||[]).filter(c=>nul(c.montant)).length}}
+function prevTable(o){return `<table class="tbl"><tr><th></th><th class="n">An 1</th><th class="n">An 2</th><th class="n">An 3</th></tr>
+  <tr><td>Chiffre d'affaires</td>${o.years.map(y=>`<td class="n">${kEn(y.ca)}</td>`).join('')}</tr><tr><td>Charges</td>${o.years.map(y=>`<td class="n">${kEn(y.charges)}</td>`).join('')}</tr>
+  <tr class="tot"><td><b>Résultat</b></td>${o.years.map(y=>`<td class="n"><b class="${ok(y.res)?sgn(y.res):''}">${kEn(y.res)}</b></td>`).join('')}</tr></table>
+  <div class="xs muted" style="margin-top:6px">Scénario ${D.previsionnel.scenario_actif} (× ${nf2.format(scoef())} sur les volumes), réglé dans le pôle Restauration ou dans Finances. Avant amortissements, intérêts et impôts.</div>`}
+function scen3(fn){const s=D.previsionnel.scenarios,k0=D.previsionnel.scenario_actif;const r=Object.keys(s).map(k=>{D.previsionnel.scenario_actif=k;const o=fn();return [k,o.years[2]]});D.previsionnel.scenario_actif=k0;
+  return `<table class="tbl"><tr><th>An 3</th>${r.map(([k])=>`<th class="n">${k[0].toUpperCase()+k.slice(1)}</th>`).join('')}</tr><tr><td>CA</td>${r.map(([,y])=>`<td class="n">${kEn(y.ca)}</td>`).join('')}</tr><tr><td>Résultat</td>${r.map(([,y])=>`<td class="n ${ok(y.res)?sgn(y.res):''}">${kEn(y.res)}</td>`).join('')}</tr></table>`}
+function linesEdit(base,arr,txt){return `${arr.map((c,i)=>`<div class="rowf"><div class="lab">${field(`${base}.${i}.nom`,{type:'text'})}</div>${field(`${base}.${i}.montant`,{cls:'s',suf:'€'})}${delBtn(base,i)}</div>`).join('')}<div style="margin-top:8px">${addBtn(base,{nom:'Nouvelle ligne',montant:null},txt)}</div>`}
+function monteeEdit(base){return `<div class="rowf"><div class="lab">Montée en charge <span class="xs muted">part du régime normal atteinte, an 1 / 2 / 3</span></div><span class="fld">${[0,1,2].map(y=>field(`${base}.${y}`,{pct:1,cls:'s',noreset:1})).join('')}<span class="u">%</span></span></div>`}
+function vPadPrev(){const P=PAD();
+  return `<p class="lead">Chiffres du PRÉVI GLOBAL. Change une hypothèse : le compte de résultat, les Finances et la SCI se recalculent.</p>${xlView('padel')}
+  <h3>Calendrier : terrains, horaires et tarifs</h3><div class="card">
+   <div class="rowf"><div class="lab">Nombre de terrains <span class="tag t-R">Confirmé</span></div>${stepper('complexe.padel.terrains',1)}</div>
+   <div class="rowf"><div class="lab">Ouverture et fermeture</div><span class="fld">${field('complexe.padel.ouverture',{cls:'s',noreset:1})}<span class="u">h à</span>${field('complexe.padel.fermeture',{cls:'s',noreset:1})}<span class="u">h</span></span></div>
+   <div class="rowf"><div class="lab">Durée du créneau</div>${field('complexe.padel.duree_min',{cls:'s',suf:'min'})}</div>
+   <div class="rowf"><div class="lab">Heures pleines le soir à partir de <span class="xs muted">plus le créneau du midi et tout le week-end</span></div>${field('complexe.padel.hp_debut',{cls:'s',suf:'h'})}</div>
+   <div class="rowf"><div class="lab">Créneau plein du midi à partir de</div>${field('complexe.padel.hp_midi',{cls:'s',suf:'h'})}</div>
+   <div class="rowf"><div class="lab">Créneau plein (4 joueurs) <span class="tag t-R">PRÉVI</span></div>${field('complexe.padel.tarif_plein',{cls:'s',suf:'€ TTC'})}</div>
+   <div class="rowf"><div class="lab">Créneau creux (4 joueurs) <span class="tag t-R">PRÉVI</span></div>${field('complexe.padel.tarif_creux',{cls:'s',suf:'€ TTC'})}</div>
+   <div class="xs muted" style="margin-top:6px">Ces tarifs servent au calendrier et aux statistiques. ${esc(P.tarif_src.note)}.</div></div>`}
+function vPadShop(){const sh=PAD().shop,b='complexe.padel.shop';const mg=sh.reduce((a,x)=>a+((+x.pv||0)-(+x.pa||0))*(+x.stock||0),0);
+  return `<h2>Catalogue du shop</h2><div class="card">${sh.length?'':'<div class="small muted">Aucun article pour l\'instant. Ajoute les produits avec leur prix d\'achat, de vente et le stock.</div>'}
+  ${sh.map((x,i)=>`<div class="rowf"><div class="lab">${field(`${b}.${i}.nom`,{type:'text'})}<span class="xs muted">marge ${ok(x.pv)&&ok(x.pa)&&x.pv?pct0((x.pv-x.pa)/x.pv):'?'}</span></div><span class="fld">${field(`${b}.${i}.pa`,{cls:'s',noreset:1,ph:'achat'})}${field(`${b}.${i}.pv`,{cls:'s',noreset:1,ph:'vente'})}${field(`${b}.${i}.stock`,{cls:'s',noreset:1,ph:'stock'})}</span>${delBtn(b,i)}</div>`).join('')}
+  <div style="margin-top:8px">${addBtn(b,{nom:'Nouvel article',pa:null,pv:null,stock:null},'Ajouter un article')}</div>${sh.length?`<div class="rowf"><div class="lab"><b>Marge sur le stock</b></div><b>${eur0(mg)}</b></div>`:''}</div>
+  <h2>Bar du rez-de-chaussée</h2><div class="card"><div class="rowf"><div class="lab">Périmètre d'exploitation</div>${field('complexe.padel.bar.perimetre',{type:'text'})}</div><div class="small muted" style="margin-top:6px">${esc(PAD().bar.note)}</div></div>`}
+function vPadSrc(){const p=pole('padel'),s=PAD().tarif_src;return `<h2>Sources</h2><div class="card small"><p><b>Tarifs</b> <span class="tag t-R">PRÉVI GLOBAL</span> : ${esc(s.note)}. Relevé le ${dateFR(s.date)}. Repères du Var : 44 € les 1 h 30 à <a href="https://cotedazurfrance.fr/offres/tennis-padel-ramatuelle-ramatuelle-fr-3008571/" target="_blank" rel="noopener">Ramatuelle</a>, à partir de 40 € aux <a href="https://cotedazurfrance.fr/offres/padel-les-issambres-roquebrune-sur-argens-fr-2909123/" target="_blank" rel="noopener">Issambres</a>.</p><p><b>Terrains</b> : 8, confirmé par Sacha le 29/11/2026. Plan : ${esc(CX().src_plans.nom)}.</p><p><b>Réservations</b> : fictives tant qu'aucun logiciel de réservation n'est branché. Saisie manuelle possible dans le calendrier.</p>
+  <div class="rowf"><div class="lab">Afficher les réservations fictives</div>${sel('complexe.padel.fictif',[[true,'Oui'],[false,'Non']])}</div></div>${vChecks(p)}`}
+function vChecks(p){return `<h2>À vérifier</h2><div class="card">${(p.a_verifier||[]).map(x=>`<div class="rowf"><div class="lab">${esc(x)}</div><span class="tag t-V">À vérifier</span></div>`).join('')||'<div class="small muted">Rien pour l\'instant.</div>'}
+  ${CX().espaces.filter(e=>e.pole===p.id&&e.note).map(e=>`<div class="rowf"><div class="lab"><b style="font-weight:600">${esc(e.nom)}</b><span class="xs muted">${esc(e.note)} (${esc(e.src)})</span></div></div>`).join('')}</div>
+  <h2>Accès</h2><div class="card small">Aujourd'hui, chaque membre de l'équipe voit tous les pôles. Les accès par pôle (un responsable ne voit que son pôle) sont prêts côté serveur et seront activés avec l'administrateur.</div>`}
+// ================= SÉMINAIRES
+const SSUB=[['plan','Planning'],['pers','Personnel'],['devis','Devis'],['pipe','Pipeline'],['prev','Prévisionnel'],['tarifs','Salles & tarifs']];
+const ST={demande:'Demande',devis:'Devis envoyé',option:'Option',confirme:'Confirmé',realise:'Réalisé',perdu:'Perdu'};
+const STC={demande:'#B9A58C',devis:'#8A6A4F',option:'#86591B',confirme:'#3F6146',realise:'#2F5D50',perdu:'#A33E2A'};
+function SEM(){return CX().seminaires}
+function vSem(){return ({plan:vSemPlan,pers:vSemPers,devis:vSemDevis,pipe:vSemPipe,prev:vSemPrev,tarifs:vSemTarifs}[UI.sub||'plan']||vSemPlan)()}
+function evIdx(id){return SEM().evenements.findIndex(e=>e.id===id)}
+function salleNom(id){const s=SEM().salles.find(x=>x.id===id);return s?s.nom:'Salle à choisir'}
+function fcResto(){const m=keyFigures().m;const f=m.tB&&m.tB.ht?m.tB.cm/m.tB.ht:D.parametres.food_cost_cible.valeur;const bar=(D.previsionnel.autres_activites.find(a=>a.id==='bar')||{}).cout_matiere;return {food:f,bois:bar!=null?bar:0.22}}
+function devCalc(ev){const fc=fcResto();let ht=0,cm=0;const tv={};
+  ev.lignes.forEach(l=>{const t=(+l.qte||0)*(+l.pu||0);ht+=t;cm+=l.cm!=null?(+l.qte||0)*l.cm:l.cat==='food'?t*fc.food:l.cat==='bois'?t*fc.bois:0});
+  const rem=ht*(+ev.remise||0),net=ht-rem;ev.lignes.forEach(l=>{const t=(+l.qte||0)*(+l.pu||0)*(1-(+ev.remise||0));tv[l.tva]=(tv[l.tva]||0)+t*l.tva});
+  const tva=Object.values(tv).reduce((a,b)=>a+b,0),st=staffEv(ev);return {ht,rem,net,tv,tva,ttc:net+tva,cm,pers:st.cout,marge:net-cm-st.cout,st}}
+function coutH(){const P=D.charges.personnel,p=P.postes.find(x=>/serv|salle|runner|barman/i.test(x.poste))||P.postes[P.postes.length-1];return {v:p.brut*(1+P.charges_patronales)/151.67,src:p.poste}}
+function staffEv(ev){const R=SEM().ratios,food=ev.lignes.some(l=>l.cat==='food'||l.cm!=null),n=+ev.pers||0;
+  const service=food&&R.service?Math.ceil(n/R.service):0,accueil=n?(+R.accueil_base||0)+(R.accueil_par?Math.floor(n/R.accueil_par):0):0,tech=ev.salle==='amphi'?(+R.technique_amphi||0):0,tot=service+accueil+tech;
+  return {service,accueil,tech,tot,cout:tot*(+R.heures||0)*coutH().v}}
+function upcoming(){const T=TODAY();return SEM().evenements.filter(e=>e.date>=T&&e.statut!=='perdu').sort((a,b)=>a.date<b.date?-1:1)}
+function evRow(e){const c=devCalc(e);return `<div class="it" data-act="semOpen" data-id="${e.id}"><div class="m"><div class="n">${esc(e.client)}${e.fictif?' <span class="tag t-E">fictif</span>':''}</div><div class="sub">${dLong(e.date)} · ${e.pers} pers. · ${esc(salleNom(e.salle))}</div></div><div class="r"><span class="stt" style="background:${STC[e.statut]}">${ST[e.statut]}</span><div class="xs muted" style="text-align:right;margin-top:3px">${eur0(c.net)} HT</div></div><span class="chev">›</span></div>`}
+Object.assign(ACT,{
+  semOpen(t){UI.sub='devis';UI.ev=t.dataset.id;render();scrollTo(0,0)},
+  semNew(){const a=clone(SEM().evenements),id='e'+Date.now().toString(36);a.push({id,date:addD(TODAY(),14),client:'Nouveau client',pers:20,salle:'reunion',statut:'demande',lignes:[],remise:0,notes:''});UI.sub='devis';UI.ev=id;commit('complexe.seminaires.evenements',a,'Séminaires · nouvelle demande')},
+  semAddCat(){const ev=SEM().evenements[evIdx(UI.ev)],v=document.getElementById('sd-cat').value;if(!v)return;const [k,id]=v.split(':');let l;
+    if(k==='c'){const c=SEM().catalogue.find(x=>x.id===id);l={lib:c.lib,qte:c.u==='forfait'?1:ev.pers,pu:c.pu,tva:c.tva,cat:c.cat}}
+    else if(k==='s'){const [sid,du]=id.split('|'),s=SEM().salles.find(x=>x.id===sid);l={lib:'Location '+s.nom+' ('+({h2:'2 h',demi:'demi-journée',jour:'journée'}[du])+')',qte:1,pu:s[du],tva:.2,cat:'salle'}}
+    else{const p=D.plats.find(x=>x.id===id),c=platCalc(p),tva=(D.parametres.tva&&D.parametres.tva.valeur)||0.1;l={lib:p.nom+' (carte restauration)',qte:ev.pers,pu:+(p.prix_ttc/(1+tva)).toFixed(2),tva:.1,cat:'food',cm:+(c.cm||0).toFixed(3)}}
+    const i=evIdx(UI.ev),a=clone(ev.lignes);a.push(l);commit(`complexe.seminaires.evenements.${i}.lignes`,a,`Séminaire ${ev.client} · ajout ${l.lib}`)},
+  semDelEv(t){if(_conf!=='delev'){_conf='delev';t.textContent='Toucher encore pour supprimer';setTimeout(()=>{_conf=null},4000);return}_conf=null;const a=clone(SEM().evenements),i=evIdx(UI.ev),x=a.splice(i,1)[0];UI.ev=null;commit('complexe.seminaires.evenements',a,'Séminaires · suppression '+x.client)},
+  semPrint(){document.body.classList.add('pdv');setTimeout(()=>{window.print();setTimeout(()=>document.body.classList.remove('pdv'),500)},50)}
+});
+function vSemPlan(){const E=SEM().evenements,d=UI.sday||TODAY(),f=pd(d);f.setDate(1);const first=ymd(f),nd=new Date(f.getFullYear(),f.getMonth()+1,0).getDate(),off=(f.getDay()+6)%7;let cells='';
+  for(let i=0;i<off;i++)cells+='<td class="e"></td>';
+  for(let i=0;i<nd;i++){const x=addD(first,i),ev=E.filter(e=>e.date===x);cells+=`<td style="cursor:default;${x===TODAY()?'outline:2px solid var(--ink);':''}"><b>${i+1}</b>${ev.map(e=>`<i class="dot" style="background:${STC[e.statut]}" title="${esc(e.client)}"></i>`).join('')}</td>`;if((off+i)%7===6)cells+='</tr><tr>'}
+  const nx=(n)=>{const x=pd(d);x.setDate(1);x.setMonth(x.getMonth()+n);return ymd(x)},up=upcoming();
+  return `${E.some(e=>e.fictif)?fict('Les séminaires marqués « fictif » sont des exemples, à supprimer quand les vrais arrivent'):''}
+  ${NET&&NET.ro?'':'<button class="btn pri full" data-act="semNew">+ Nouvelle demande</button>'}
+  <h2>Prochains séminaires</h2><div class="list">${up.map(evRow).join('')||'<div class="it"><div class="m"><div class="sub">Aucun séminaire à venir.</div></div></div>'}</div>
+  <h2>Calendrier</h2><div class="card"><div class="caln"><button class="btn sm" data-set="sday=${nx(-1)}">‹</button><b>${MOIS[f.getMonth()]} ${f.getFullYear()}</b><button class="btn sm" data-set="sday=${nx(1)}">›</button></div>
+  <table class="cal mcal"><tr>${['lun.','mar.','mer.','jeu.','ven.','sam.','dim.'].map(x=>`<th>${x}</th>`).join('')}</tr><tr>${cells}</tr></table>
+  <div class="lgd">${Object.keys(ST).map(k=>`<span><i style="background:${STC[k]}"></i>${ST[k]}</span>`).join('')}</div></div>
+  <h2>Passés et perdus</h2><div class="list">${E.filter(e=>!up.includes(e)).sort((a,b)=>a.date<b.date?1:-1).map(evRow).join('')||'<div class="it"><div class="m"><div class="sub">Aucun.</div></div></div>'}</div>`}
+function vSemPers(){const R=SEM().ratios,b='complexe.seminaires.ratios',ch=coutH(),ev=upcoming().filter(e=>e.statut!=='demande');const days={},wks={};
+  ev.forEach(e=>{const s=staffEv(e);days[e.date]=(days[e.date]||0)+s.tot;const w='S'+isoW(e.date)+' · '+dShort(monday(e.date));wks[w]=(wks[w]||0)+s.tot*(+R.heures||0)});
+  const under=Object.keys(days).filter(d=>!nul(R.dispo_jour)&&days[d]>R.dispo_jour);
+  return `<p class="lead">Personnel nécessaire pour les séminaires à venir (devis envoyés, options et confirmés). Les ratios se règlent en bas.</p>
+  ${under.length?`<div class="alert w"><span class="ic">!</span><div>Équipe trop juste le ${under.map(dShort).join(', ')} : plus de ${R.dispo_jour} personnes nécessaires.</div></div>`:''}
+  <div class="list">${ev.map(e=>{const s=staffEv(e);return `<div class="it" data-act="semOpen" data-id="${e.id}"><div class="m"><div class="n">${dLong(e.date)} · ${esc(e.client)}</div><div class="sub">${e.pers} pers. · service ${s.service} · accueil ${s.accueil} · technique ${s.tech}</div></div><div class="r"><b>${s.tot}</b><div class="xs muted">${eur0(s.cout)}</div></div><span class="chev">›</span></div>`}).join('')||'<div class="it"><div class="m"><div class="sub">Rien à prévoir.</div></div></div>'}</div>
+  <div class="grid g2"><div><h2>Par jour</h2><div class="card">${Object.keys(days).sort().map(d=>`<div class="rowf"><div class="lab">${dLong(d)}</div><b class="${under.includes(d)?'neg':''}">${days[d]} pers.</b></div>`).join('')||'<div class="small muted">—</div>'}</div></div>
+   <div><h2>Par semaine</h2><div class="card">${Object.keys(wks).sort().map(w=>`<div class="rowf"><div class="lab">${w}</div><b>${nf0.format(wks[w])} h</b></div>`).join('')||'<div class="small muted">—</div>'}</div></div></div>
+  <h2>Ratios <span class="tag t-E">Estimation</span></h2><div class="card">
+   <div class="rowf"><div class="lab">1 serveur pour</div>${field(b+'.service',{cls:'s',suf:'pers.'})}</div>
+   <div class="rowf"><div class="lab">Accueil : base par événement</div>${field(b+'.accueil_base',{cls:'s',suf:'pers.'})}</div>
+   <div class="rowf"><div class="lab">Accueil : 1 de plus par</div>${field(b+'.accueil_par',{cls:'s',suf:'pers.'})}</div>
+   <div class="rowf"><div class="lab">Technique pour l'amphithéâtre</div>${field(b+'.technique_amphi',{cls:'s',suf:'pers.'})}</div>
+   <div class="rowf"><div class="lab">Heures par poste et par séminaire</div>${field(b+'.heures',{cls:'s',suf:'h'})}</div>
+   <div class="rowf"><div class="lab">Personnel disponible par jour <span class="xs muted">pour l'alerte</span></div>${field(b+'.dispo_jour',{cls:'s',suf:'pers.',ph:'?'})}</div>
+   <div class="xs muted" style="margin-top:6px">Coût horaire chargé : ${eur(ch.v)}, repris du poste « ${esc(ch.src)} » de la restauration (brut × charges patronales ÷ 151,67 h).</div></div>`}
+function vSemDevis(){const E=SEM().evenements;if(!UI.ev||evIdx(UI.ev)<0){return `<p class="lead">Choisis un séminaire pour préparer son devis.</p>${NET&&NET.ro?'':'<button class="btn pri full" data-act="semNew">+ Nouvelle demande</button>'}<div class="list" style="margin-top:12px">${E.slice().sort((a,b)=>a.date<b.date?1:-1).map(evRow).join('')}</div>`}
+  const i=evIdx(UI.ev),ev=E[i],b=`complexe.seminaires.evenements.${i}`,c=devCalc(ev),fc=fcResto();
+  const opts=`<option value="">Ajouter une ligne…</option><optgroup label="Salles">${SEM().salles.map(s=>['h2','demi','jour'].map(du=>`<option value="s:${s.id}|${du}">${esc(s.nom)} · ${({h2:'2 h',demi:'½ journée',jour:'journée'})[du]} · ${eur0(s[du])}</option>`).join('')).join('')}</optgroup>
+   <optgroup label="Prestations (plaquette)">${SEM().catalogue.map(x=>`<option value="c:${x.id}">${esc(x.lib)} · ${eur(x.pu)}</option>`).join('')}</optgroup>
+   <optgroup label="Plats de la carte restauration">${D.plats.filter(p=>p.prix_ttc>0).map(p=>`<option value="p:${p.id}">${esc(p.nom)} · ${eur(p.prix_ttc)} TTC</option>`).join('')}</optgroup>`;
+  const tvl=Object.keys(c.tv).sort().map(k=>`<div class="rowf"><div class="lab">TVA ${pct0(+k)}</div><span>${eur(c.tv[k])}</span></div>`).join('');
+  return `<button class="back noprint" data-set="ev=">‹ Tous les devis</button>${ev.fictif?fict('Séminaire fictif (exemple)'):''}
+  <h2>${esc(ev.client)}</h2><div class="card">
+   <div class="rowf"><div class="lab">Client</div>${field(b+'.client',{type:'text'})}</div>
+   <div class="rowf"><div class="lab">Date</div><span class="fld"><input type="date" data-path="${b}.date" value="${ev.date}"></span></div>
+   <div class="rowf"><div class="lab">Personnes</div>${stepper(b+'.pers',1)}</div>
+   <div class="rowf"><div class="lab">Salle</div>${sel(b+'.salle',SEM().salles.map(s=>[s.id,s.nom]))}</div>
+   <div class="rowf"><div class="lab">Statut</div>${sel(b+'.statut',Object.keys(ST).map(k=>[k,ST[k]]))}</div>
+   <div class="rowf"><div class="lab">Remise</div>${field(b+'.remise',{pct:1,cls:'s',suf:'%'})}</div></div>
+  <h2>Lignes du devis</h2><div class="card"><div class="calw"><table class="tbl dl"><tr><th>Désignation</th><th class="n">Qté</th><th class="n">PU HT</th><th class="n">TVA</th><th class="n">Total</th><th></th></tr>
+   ${ev.lignes.map((l,j)=>`<tr><td>${field(`${b}.lignes.${j}.lib`,{type:'text',noreset:1})}</td><td class="n">${field(`${b}.lignes.${j}.qte`,{cls:'s',noreset:1})}</td><td class="n">${field(`${b}.lignes.${j}.pu`,{cls:'s',noreset:1})}</td><td class="n"><select data-path="${b}.lignes.${j}.tva"><option value="0.1" ${l.tva==0.1?'selected':''}>10 %</option><option value="0.2" ${l.tva==0.2?'selected':''}>20 %</option></select></td><td class="n">${eur0((+l.qte||0)*(+l.pu||0))}</td><td>${delBtn(b+'.lignes',j)}</td></tr>`).join('')||'<tr><td colspan="6" class="muted">Aucune ligne. Ajoute une salle, des prestations ou des plats.</td></tr>'}</table></div>
+   ${NET&&NET.ro?'':`<div class="fld" style="margin-top:10px;width:100%"><select id="sd-cat" class="wide">${opts}</select><button class="btn sm" data-act="semAddCat">Ajouter</button></div>`}</div>
+  <h2>Totaux</h2><div class="card"><div class="rowf"><div class="lab">Total HT</div><b>${eur(c.ht)}</b></div>${c.rem?`<div class="rowf"><div class="lab">Remise</div><span>− ${eur(c.rem)}</span></div><div class="rowf"><div class="lab">Net HT</div><b>${eur(c.net)}</b></div>`:''}${tvl}
+   <div class="rowf"><div class="lab"><b>Total TTC</b></div><b>${eur(c.ttc)}</b></div><div class="rowf"><div class="lab">Par personne HT</div><span>${ev.pers?eur(c.net/ev.pers):'—'}</span></div></div>
+  <h2>Ce que ça rapporte</h2><div class="card"><div class="rowf"><div class="lab">Coût matière estimé<span class="xs muted">repris de la restauration : repas ${pct0(fc.food)} (moyenne brasserie), boissons ${pct0(fc.bois)}, plats de la carte au coût de leur fiche</span></div><span>${eur(c.cm)}</span></div>
+   <div class="rowf"><div class="lab">Personnel<span class="xs muted">${c.st.tot} personnes × ${SEM().ratios.heures} h</span></div><span>${eur(c.pers)}</span></div>
+   <div class="rowf"><div class="lab"><b>Marge après matière et personnel</b></div><b class="${sgn(c.marge)}">${eur(c.marge)}</b></div></div>
+  <div class="duo2 noprint" style="margin-top:12px"><button class="btn pri" data-act="semPrint">Imprimer ou PDF</button>${NET&&NET.ro?'':'<button class="btn" data-act="semDelEv">Supprimer ce séminaire</button>'}</div>
+  <div class="xs muted" style="margin-top:8px">Rien n'est envoyé au client depuis l'appli. Prix de départ : plaquette séminaires (brouillon), à confirmer.</div>
+  <div class="devp"><h1>Devis</h1><p>${esc(ev.client)}<br>${dLong(ev.date)} · ${ev.pers} personnes · ${esc(salleNom(ev.salle))}</p>
+   <table class="tbl"><tr><th>Désignation</th><th class="n">Qté</th><th class="n">PU HT</th><th class="n">TVA</th><th class="n">Total HT</th></tr>${ev.lignes.map(l=>`<tr><td>${esc(l.lib)}</td><td class="n">${l.qte}</td><td class="n">${eur(l.pu)}</td><td class="n">${pct0(+l.tva)}</td><td class="n">${eur((+l.qte||0)*(+l.pu||0))}</td></tr>`).join('')}</table>
+   <p style="text-align:right">Total HT ${eur(c.ht)}${c.rem?`<br>Remise − ${eur(c.rem)}<br>Net HT ${eur(c.net)}`:''}<br>${Object.keys(c.tv).sort().map(k=>`TVA ${pct0(+k)} ${eur(c.tv[k])}`).join('<br>')}<br><b>Total TTC ${eur(c.ttc)}</b></p>
+   <p class="small">Acompte de 30 % à la réservation, effectif confirmé 5 jours avant. Devis valable 30 jours.</p></div>`}
+function vSemPipe(){const E=SEM().evenements,P=SEM().proba,keys=Object.keys(ST);const g={};keys.forEach(k=>g[k]={n:0,ht:0});E.forEach(e=>{const c=devCalc(e);g[e.statut].n++;g[e.statut].ht+=c.net});
+  const pond=keys.reduce((a,k)=>a+g[k].ht*(P[k]||0),0),won=g.confirme.n+g.realise.n,tr=won+g.perdu.n?won/(won+g.perdu.n):null,mx=Math.max(...keys.map(k=>g[k].ht),1);
+  return `${E.some(e=>e.fictif)?fict():''}<div class="big"><div class="kp"><div class="l">CA pondéré</div><div class="v">${kE(pond)}</div><div class="s">HT, selon la probabilité de chaque étape</div></div>
+  <div class="kp"><div class="l">Transformation</div><div class="v">${tr==null?'—':pct0(tr)}</div><div class="s">${won} gagné(s), ${g.perdu.n} perdu(s)</div></div>
+  <div class="kp"><div class="l">En cours</div><div class="v">${g.demande.n+g.devis.n+g.option.n}</div><div class="s">demandes, devis et options</div></div>
+  <div class="kp"><div class="l">Confirmé</div><div class="v">${kE(g.confirme.ht+g.realise.ht)}</div><div class="s">HT, confirmés et réalisés</div></div></div>
+  <h2>Étapes</h2><div class="card"><div class="bars">${keys.map(k=>`<div class="br"><div class="bl"><span class="bn">${ST[k]} · ${g[k].n}</span><span class="bv">${kE(g[k].ht)}</span></div><div class="bt"><i class="bm" style="width:${g[k].ht/mx*100}%;background:${STC[k]}"></i></div></div>`).join('')}</div></div>
+  ${keys.map(k=>{const l=E.filter(e=>e.statut===k);return l.length?`<h2>${ST[k]}</h2><div class="list">${l.map(evRow).join('')}</div>`:''}).join('')}
+  <details class="sec"><summary>Probabilités par étape <span class="tag t-E">Estimation</span></summary><div class="in">${keys.map(k=>`<div class="rowf"><div class="lab">${ST[k]}</div>${field('complexe.seminaires.proba.'+k,{pct:1,cls:'s',suf:'%'})}</div>`).join('')}</div></details>`}
+function vSemTarifs(){const b='complexe.seminaires',s=SEM().src;
+  return `<div class="alert i"><span class="ic">i</span><div>Prix repris de la ${esc(s.nom)}. ${esc(s.note)}.</div></div>
+  <h2>Location des salles (HT)</h2><div class="card"><table class="tbl"><tr><th>Salle</th><th class="n">2 h</th><th class="n">½ j.</th><th class="n">Journée</th></tr>${SEM().salles.map((x,i)=>`<tr><td><b style="font-weight:600">${esc(x.nom)}</b><div class="xs muted">${esc(x.niveau)} · ${esc(x.cap)}</div></td><td class="n">${field(`${b}.salles.${i}.h2`,{cls:'s',noreset:1})}</td><td class="n">${field(`${b}.salles.${i}.demi`,{cls:'s',noreset:1})}</td><td class="n">${field(`${b}.salles.${i}.jour`,{cls:'s',noreset:1})}</td></tr>`).join('')}</table>
+  <div class="xs muted" style="margin-top:6px">À vérifier : la plaquette compte 80 et 60 m² pour les salles vitrées du R+1 (anciennes notes : 65 et 67 m²), et un amphithéâtre plus 3 salles au R+2 alors que le plan V2 montre une seule salle de 510,69 m².</div></div>
+  <h2>Prestations par personne (HT)</h2><div class="card">${SEM().catalogue.map((x,i)=>`<div class="rowf"><div class="lab">${esc(x.lib)}<span class="xs muted">TVA ${pct0(x.tva)}${x.u==='forfait'?' · forfait':''}</span></div>${field(`${b}.catalogue.${i}.pu`,{cls:'s',suf:'€'})}</div>`).join('')}</div>`}
+// ================= GABARIT DES AUTRES PÔLES
+const GSUB=[['pilot','Pilotage'],['planning','Planning'],['offres','Offres'],['prev','Prévisionnel'],['equipe','Équipe'],['src','Sources']];
+function gPrev(p){const X=poleXL(p.id);if(X)return X;const V=p.prev;return finish(V.recettes.map(r=>({nom:r.nom,ca:nul(r.prix_ht)||nul(r.volume_mois)?null:r.prix_ht*r.volume_mois})),V.cout_variable,V.charges,p.personnel,V.investissements,V.montee)}
+function vGen(p){return ({pilot:vGPilot,planning:vGPlan,offres:vGOffres,prev:vGPrev,equipe:vGEquipe,src:()=>vChecks(p)}[UI.sub||'pilot']||vGPilot)(p)}
+function lotsOf(pid){const P=PV();if(!P)return [];const id=pid==='osteo'?'kine':pid;return P.sci.lots.filter(l=>l.pole===id).map(l=>pid==='osteo'?Object.assign({},l,{note:'lot partagé avec la kinésithérapie, loyer compté une seule fois'}):l)}
+function lotLoyer(l){return l.act?+PV()[l.act].loyer:+l.loyer}
+function lotCard(pid){const L=lotsOf(pid);if(!L.length)return '';return `<h2>Lot loué par la SCI LMFAB</h2><div class="card">${L.map(l=>`<div class="rowf"><div class="lab"><b style="font-weight:600">${esc(l.lot)}</b><span class="xs muted">${esc(l.niveau)} · ${esc(l.locataire)}${l.note?' · '+esc(l.note):''}</span></div><span>${nf0.format(l.m2)} m² · <b>${eur0(lotLoyer(l))}</b>/mois</span></div>`).join('')}<div class="xs muted" style="margin-top:6px">${L.some(l=>!l.act)?'Locataire extérieur : son chiffre d\'affaires ne compte pas dans LMF Padel, seul le loyer revient à la SCI.':'Exploité par LMF Padel, qui verse ce loyer à la SCI.'} Source : PRÉVI GLOBAL, onglet SCI LMFAB.</div></div>`}
+function vGPilot(p){if(XPOLE[p.id])return vXPilot(p);const o=gPrev(p),b=`complexe.poles.${pIdx(p.id)}`,es=CX().espaces.filter(e=>e.pole===p.id),pl=planOcc(p),L=lotsOf(p.id);
+  if(L.length){const lm=L.reduce((a,l)=>a+lotLoyer(l),0),m2=L.reduce((a,l)=>a+l.m2,0),mk=CX().marche&&CX().marche[p.id];
+   return `<div class="big"><div class="kp"><div class="l">Loyer à la SCI</div><div class="v">${eur0(lm)}</div><div class="s">par mois, ${kE(lm*12)} par an</div></div>
+   <div class="kp"><div class="l">Surface du lot</div><div class="v">${nf0.format(m2)} m²</div><div class="s">${eur0(lm*12/m2)} par m² et par an</div></div>
+   ${mk&&mk.reco?`<div class="kp"><div class="l">Mensuel illimité</div><div class="v">${eur0(mk.reco.mensuel)}</div><div class="s">prix médian du marché PACA</div></div><div class="kp"><div class="l">Séance à l'unité</div><div class="v">${eur0(mk.reco.unite)}</div><div class="s">carnet de 10 : ${eur0(mk.reco.carnet10)}</div></div>`:`<div class="kp"><div class="l">Occupation</div><div class="v">${pl==null?'—':pct0(pl)}</div><div class="s">de la semaine type (planning)</div></div>`}</div>
+   ${(p.a_verifier||[]).length?`<h2>À regarder</h2><div class="stack">${p.a_verifier.map(x=>`<div class="alert i"><span class="ic">i</span><div>${esc(x)}</div></div>`).join('')}</div>`:''}
+   ${lotCard(p.id)}${p.id==='hyrox'?hyMarket():''}<h2>Exploitation</h2><div class="card"><div class="rowf"><div class="lab">Exploitant / périmètre</div>${field(b+'.exploitant',{type:'text'})}</div>${p.modele!=null?`<div class="rowf"><div class="lab">Modèle économique</div>${field(b+'.modele',{type:'text'})}</div>`:''}</div>
+   <h2>Espaces (plan V2)</h2><div class="list">${es.map(e=>`<div class="it" style="cursor:default"><div class="m"><div class="n">${esc(e.nom)}</div><div class="sub">${esc(nivNom(e.niveau))} · ${e.m2!=null?nf1.format(e.m2)+' m²':'surface non cotée'} · ${esc(e.src)}</div></div><div class="r">${conf(e.conf)}</div></div>`).join('')||'<div class="it"><div class="m"><div class="sub">Aucun espace rattaché sur le plan.</div></div></div>'}</div>`}
+  return `<div class="big"><div class="kp"><div class="l">CA an 1</div><div class="v">${kEn(o.years[0].ca)}</div><div class="s">${o.empty} hypothèse(s) à renseigner</div></div>
+  <div class="kp"><div class="l">Résultat an 1</div><div class="v ${ok(o.years[0].res)?sgn(o.years[0].res):''}">${kEn(o.years[0].res)}</div><div class="s">avant amortissements</div></div>
+  <div class="kp"><div class="l">Point mort</div><div class="v">${o.pm==null?ren():kE(o.pm)}</div><div class="s">de CA par mois</div></div>
+  <div class="kp"><div class="l">Occupation</div><div class="v">${pl==null?'—':pct0(pl)}</div><div class="s">de la semaine type (planning)</div></div></div>
+  <h2>À regarder</h2><div class="stack">${o.empty?`<div class="alert w"><span class="ic">!</span><div>${o.empty} hypothèse(s) du prévisionnel encore vides. <a href="#" data-set="sub=prev">Les renseigner</a>.</div></div>`:''}
+   ${(p.a_verifier||[]).map(x=>`<div class="alert i"><span class="ic">i</span><div>${esc(x)}</div></div>`).join('')}</div>
+  ${lotCard(p.id)}${p.id==='hyrox'?hyMarket():''}<h2>Exploitation</h2><div class="card"><div class="rowf"><div class="lab">Exploitant / périmètre</div>${field(b+'.exploitant',{type:'text'})}</div>${p.modele!=null?`<div class="rowf"><div class="lab">Modèle économique</div>${field(b+'.modele',{type:'text'})}</div>`:''}</div>
+  <h2>Espaces (plan V2)</h2><div class="list">${es.map(e=>`<div class="it" style="cursor:default"><div class="m"><div class="n">${esc(e.nom)}</div><div class="sub">${esc(nivNom(e.niveau))} · ${e.m2!=null?nf1.format(e.m2)+' m²':'surface non cotée'} · ${esc(e.src)}</div></div><div class="r">${conf(e.conf)}</div></div>`).join('')}</div>`}
+const HRS=[...Array(16)].map((_,i)=>i+7),DJ=['lun','mar','mer','jeu','ven','sam','dim'];
+function planOcc(p){const P=p.planning||{},n=(p.ressources||[]).length*HRS.length*7;if(!n)return null;let f=0;for(const r of p.ressources)f+=Object.keys(P[r]||{}).length;return f/n}
+Object.assign(ACT,{gCell(t){const p=pole(UI.pole),i=pIdx(p.id),r=t.dataset.r||UI.gres||p.ressources[0],k=t.dataset.k,P=clone(p.planning||{});P[r]=P[r]||{};const lab=(document.getElementById('g-lab')||{}).value||'Occupé';
+  if(P[r][k])delete P[r][k];else P[r][k]=lab.slice(0,30);commit(`complexe.poles.${i}.planning`,P,`${p.nom} · planning ${k}`)}});
+function capRes(p,r){if(p.id==='pilates'&&PV())return (+PV().pilates.h.machines[0])+' machines';if(p.id==='bienetre'&&PV()&&r===p.ressources[0])return (+PV().bienetre.h.capacite[0])+' pers./h pour tout l\'espace';return ''}
+function vGDay(p){const d=+(UI.gday??((new Date().getDay()+6)%7)),en=id=>(CX().espaces.find(e=>e.id===id)||{nom:id}).nom,ro=NET&&NET.ro,P=p.planning||{};
+  const busy=p.ressources.reduce((a,r)=>a+HRS.filter(h=>(P[r]||{})[DJ[d]+'-'+h]).length,0);
+  return `<p class="lead">Toutes les salles du jour côte à côte, comme un agenda de spa ou de studio : une colonne par salle ou cabine.</p>
+  <div class="tabsub">${DJ.map((x,i)=>`<button data-set="gday=${i}" class="${i===d?'on':''}">${x}.</button>`).join('')}</div>
+  ${ro?'':`<div class="rowf"><div class="lab">Libellé à placer</div><input type="text" class="wide" id="g-lab" value="${esc(UI.glab||'Cours collectif')}" data-ui="glab"></div>`}
+  <div class="calw"><table class="cal"><tr><th></th>${p.ressources.map(r=>`<th>${esc(en(r))}${capRes(p,r)?`<br><span style="font-weight:400">${capRes(p,r)}</span>`:''}</th>`).join('')}</tr>${HRS.map(h=>`<tr><td class="h">${h} h</td>${p.ressources.map(r=>{const k=DJ[d]+'-'+h,v=(P[r]||{})[k];return `<td class="${v?'x gocc':''}" ${ro?'':`data-act="gCell" data-r="${r}" data-k="${k}"`} title="${esc(v||'Libre')}">${v?esc(v.slice(0,10)):''}</td>`}).join('')}</tr>`).join('')}</table></div>
+  <div class="small muted" style="margin-top:6px">${busy} heure(s) occupée(s) sur ${HRS.length*p.ressources.length} ce jour-là, soit ${pct0(busy/(HRS.length*p.ressources.length))}. Aucune donnée personnelle ni de santé : seulement des créneaux.</div>`}
+function vGPlan(p){if((UI.gmode||'jour')==='jour'&&p.ressources.length>1)return `<div class="seg sm">${[['jour','Jour, toutes les salles'],['sem','Semaine, une salle']].map(([k,l])=>`<button data-set="gmode=${k}" class="${(UI.gmode||'jour')===k?'on':''}">${l}</button>`).join('')}</div>`+vGDay(p);
+  return (p.ressources.length>1?`<div class="seg sm">${[['jour','Jour, toutes les salles'],['sem','Semaine, une salle']].map(([k,l])=>`<button data-set="gmode=${k}" class="${(UI.gmode||'jour')===k?'on':''}">${l}</button>`).join('')}</div>`:'')+vGWeek(p)}
+function vGWeek(p){const r=UI.gres&&p.ressources.includes(UI.gres)?UI.gres:p.ressources[0],P=(p.planning||{})[r]||{},en=id=>(CX().espaces.find(e=>e.id===id)||{nom:id}).nom,ro=NET&&NET.ro;
+  return `<p class="lead">Semaine type de chaque salle : touche une case pour la marquer occupée (avec le libellé ci-dessous), touche-la encore pour la libérer.</p>
+  <div class="tabsub">${p.ressources.map(x=>`<button data-set="gres=${x}" class="${x===r?'on':''}">${esc(en(x))}</button>`).join('')}</div>
+  ${ro?'':`<div class="rowf"><div class="lab">Libellé à placer</div><input type="text" class="wide" id="g-lab" value="${esc(UI.glab||'Cours collectif')}" data-ui="glab"></div>`}
+  <div class="calw"><table class="cal"><tr><th></th>${DJ.map(x=>`<th>${x}.</th>`).join('')}</tr>${HRS.map(h=>`<tr><td class="h">${h} h</td>${DJ.map(d=>{const k=d+'-'+h,v=P[k];return `<td class="${v?'x gocc':''}" ${ro?'':`data-act="gCell" data-k="${k}"`} title="${esc(v||'Libre')}">${v?esc(v.slice(0,6)):''}</td>`}).join('')}</tr>`).join('')}</table></div>
+  <div class="small muted" style="margin-top:6px">${Object.keys(P).length} heure(s) occupée(s) sur ${HRS.length*7} · aucune donnée personnelle ni de santé.</div>`}
+function vGOffres(p){const b=`complexe.poles.${pIdx(p.id)}.offres`;return `<h2>Offres et tarifs</h2><div class="card">${p.offres.length?'':'<div class="small muted">Aucune offre pour l\'instant.</div>'}
+  ${p.offres.map((x,i)=>`<div class="rowf"><div class="lab">${field(`${b}.${i}.nom`,{type:'text'})}<span class="xs muted">${field(`${b}.${i}.unite`,{type:'text',ph:'par séance, par mois…',noreset:1})}</span></div>${field(`${b}.${i}.prix`,{cls:'s',suf:'€',noreset:1})}${delBtn(b,i)}</div>`).join('')}
+  <div style="margin-top:8px">${addBtn(b,{nom:'Nouvelle offre',prix:null,unite:''},'Ajouter une offre')}</div></div>`}
+function vGPrev(p){if(XPOLE[p.id])return `<p class="lead">Chiffres du PRÉVI GLOBAL. Change une hypothèse : tout se recalcule, jusqu'aux Finances.</p>`+XPOLE[p.id].map(id=>xlView(id,XPOLE[p.id].length>1?false:undefined)).join('');const o=gPrev(p),b=`complexe.poles.${pIdx(p.id)}.prev`;
+  return `${lotsOf(p.id).length?`<div class="alert i"><span class="ic">i</span><div>Ce pôle est loué à un exploitant extérieur (${eur0(lotsOf(p.id).reduce((a,l)=>a+lotLoyer(l),0))} par mois à la SCI). Ce prévisionnel sert à simuler <b>son</b> activité, il ne compte pas dans LMF Padel.</div></div>`:''}<p class="lead">Tout se recalcule quand tu changes une valeur. Ce qui est vide reste « À renseigner ».</p>
+  <h2>Recettes par mois</h2><div class="card">${p.prev.recettes.map((r,i)=>`<div class="rowf"><div class="lab">${field(`${b}.recettes.${i}.nom`,{type:'text',noreset:1})}<span class="xs muted">${kEn(o.rec[i].ca)} par mois</span></div><span class="fld">${field(`${b}.recettes.${i}.prix_ht`,{cls:'s',noreset:1,ph:'prix'})}<span class="u">€ ×</span>${field(`${b}.recettes.${i}.volume_mois`,{cls:'s',noreset:1,ph:'vol.'})}</span>${delBtn(b+'.recettes',i)}</div>`).join('')}
+   <div style="margin-top:8px">${addBtn(b+'.recettes',{nom:'Nouvelle recette',prix_ht:null,volume_mois:null},'Ajouter une recette')}</div>
+   <div class="rowf"><div class="lab">Coût variable <span class="xs muted">en % du CA (consommables, commissions)</span></div>${field(b+'.cout_variable',{pct:1,cls:'s',suf:'%',ph:'?'})}</div>${monteeEdit(b+'.montee')}</div>
+  <h2>Charges par mois</h2><div class="card">${linesEdit(b+'.charges',p.prev.charges,'Ajouter une charge')}${o.persM?`<div class="rowf"><div class="lab">Équipe (onglet Équipe)</div><b>${eur0(o.persM)}</b></div>`:''}</div>
+  <h2>Investissements</h2><div class="card">${linesEdit(b+'.investissements',p.prev.investissements,'Ajouter un investissement')}<div class="rowf"><div class="lab"><b>Total</b></div><b>${kEn(o.inv)}</b></div></div>
+  <h2>Sur trois ans</h2><div class="card">${prevTable(o)}<div class="rowf"><div class="lab">Point mort</div><b>${o.pm==null?ren():kE(o.pm)+' de CA par mois'}</b></div></div>
+  <h2>Trois scénarios</h2><div class="card">${scen3(()=>gPrev(p))}</div>`}
+function vGEquipe(p){const b=`complexe.poles.${pIdx(p.id)}.personnel`,cp=D.charges.personnel.charges_patronales,ro=NET&&NET.ro,X=p.personnel;
+  const th=x=>(+x.brut||0)*(1+cp)/151.67,hs=x=>[0,1,2,3,4,5,6].map(d=>+((x.h||[])[d])||0),tot=X.reduce((a,x)=>a+(+x.etp||0)*(+x.brut||0)*(1+cp),0);
+  const wk=X.reduce((a,x)=>a+hs(x).reduce((u,v)=>u+v,0)*th(x),0),o=gPrev(p),caM=o&&o.years[0].ca!=null?o.years[0].ca/12:null;
+  const pm=PV()&&PV()[p.id]&&PV()[p.id].f&&PV()[p.id].f.masse,al=[];
+  X.forEach(x=>{const h=hs(x),t=h.reduce((a,v)=>a+v,0),c=(+x.etp||0)*35;h.forEach((v,d)=>{if(v>10)al.push(`${x.poste} : ${v} h le ${DJ[d]}. au-delà de 10 h par jour`)});if(t>48)al.push(`${x.poste} : ${t} h dans la semaine, au-delà de 48 h`);else if(c&&t>c)al.push(`${x.poste} : ${nf1.format(t-c)} h au-delà du contrat (${nf1.format(c)} h), heures supplémentaires`)});
+  return `<p class="lead">Les postes du pôle et leur semaine type, comme dans un outil de planning : heures prévues contre contrat, coût de la semaine et part de la masse salariale dans le CA. Des postes, pas de noms.</p>
+  <div class="big"><div class="kp"><div class="l">Masse salariale</div><div class="v">${eur0(tot)}</div><div class="s">chargée par mois (postes ci-dessous)</div></div>
+   <div class="kp"><div class="l">Coût du planning</div><div class="v">${eur0(wk)}</div><div class="s">pour la semaine type saisie</div></div>
+   <div class="kp"><div class="l">Masse salariale / CA</div><div class="v">${caM&&(tot||pm)?pct0((tot||pm)/caM):'—'}</div><div class="s">${tot?'postes saisis':pm?'masse salariale du PRÉVI':'à renseigner'}${caM?' · CA '+kE(caM)+'/mois':''}</div></div>
+   ${pm?`<div class="kp"><div class="l">Prévu au PRÉVI</div><div class="v">${eur0(pm)}</div><div class="s">de masse salariale chargée par mois</div></div>`:''}</div>
+  ${al.length?`<div class="stack" style="margin-top:12px">${al.map(x=>`<div class="alert w"><span class="ic">!</span><div>${esc(x)}</div></div>`).join('')}</div>`:''}
+  <h2>Postes</h2><div class="card">${X.length?'':'<div class="small muted">Aucun poste pour l\'instant.</div>'}
+  ${X.map((x,i)=>`<div class="rowf"><div class="lab">${field(`${b}.${i}.poste`,{type:'text',noreset:1})}<span class="xs muted">${eur0((+x.etp||0)*(+x.brut||0)*(1+cp))} chargé par mois · ${eur(th(x))} de l'heure</span></div><span class="fld">${field(`${b}.${i}.etp`,{cls:'s',noreset:1,ph:'ETP'})}${field(`${b}.${i}.brut`,{cls:'s',noreset:1,ph:'brut'})}</span>${delBtn(b,i)}</div>`).join('')}
+  <div style="margin-top:8px">${addBtn(b,{poste:'Nouveau poste',etp:1,brut:null,h:[null,null,null,null,null,null,null]},'Ajouter un poste')}</div></div>
+  ${X.length?`<h2>Semaine type <span class="xs muted">heures par jour</span></h2><div class="card calw"><table class="tbl xh wk7"><tr><th>Poste</th>${DJ.map(d=>`<th class="n">${d}.</th>`).join('')}</tr>
+   ${X.map((x,i)=>{const t=hs(x).reduce((a,v)=>a+v,0),c=(+x.etp||0)*35;return `<tr><td>${esc(x.poste)}<div class="xs"><b class="${c&&t>c?'neg':''}">${nf1.format(t)} h</b> <span class="muted">/ ${nf1.format(c)} h</span></div></td>${DJ.map((_,d)=>`<td class="n">${ro?hs(x)[d]||'':field(`${b}.${i}.h.${d}`,{noreset:1,ph:'0'})}</td>`).join('')}</tr>`}).join('')}</table></div>`:''}
+  <div class="xs muted" style="margin-top:8px">Charges patronales ${pct0(cp)}, reprises de la restauration. Alertes : 10 h par jour et 48 h par semaine au maximum (Code du travail, articles L3121-18 et L3121-20), contrat = ETP × 35 h. À vérifier avec la convention collective applicable.</div>`}
+// ================= VUES DU COMPLEXE
+function nivNom(id){const n=CX().niveaux.find(x=>x.id===id);return n?n.nom:id}
+function poleKey(p,K){if(p.id==='restauration')return {v:kE(K.ca1),l:'CA an 1'};
+  if(p.id==='padel'&&!PV()){const T=TODAY(),S=slots(),N=+PAD().terrains||8,o=S.reduce((a,m)=>a+[...Array(N)].filter((_,t)=>resaAt(T,t+1,m)).length,0);return {v:pct0(o/(S.length*N)),l:'occupation aujourd\'hui'}}
+  if(p.id==='seminaires'){const u=upcoming()[0];return u?{v:dShort(u.date),l:'prochain : '+u.client}:{v:'—',l:'aucun à venir'}}
+  if(XPOLE[p.id]&&PV()){const o=poleXL(p.id);return {v:kE(o.years[0].ca),l:'CA an 1 (PRÉVI)'}}
+  const L=lotsOf(p.id);if(L.length)return {v:eur0(L.reduce((a,l)=>a+lotLoyer(l),0))+'/mois',l:'loyer à la SCI'};
+  const o=gPrev(p);return o.years[0].ca!=null?{v:kE(o.years[0].ca),l:'CA an 1'}:{v:'À renseigner',l:'prévisionnel'}}
+function pcard(p,K){const k=poleKey(p,K);return `<div class="pc" data-act="pole" data-p="${p.id}"><span class="pi" style="background:${PCOL[p.id]}"><svg viewBox="0 0 24 24">${PIC[p.ic]||IC.poles}</svg></span><div class="pn">${esc(p.nom)}</div><div class="ps">${esc(p.court)} · ${esc(p.niveau)}</div><div class="pk">${esc(k.v)}<small>${esc(k.l)}</small></div></div>`}
+function vPoleGrid(K){if(!CX())return noCx();return `<h1>Les pôles</h1><p class="lead">Touche un pôle pour entrer dedans.</p><div class="pgrid">${visPoles().map(p=>pcard(p,K)).join('')}</div>`}
+function vCx(K){if(!CX())return noCx();const T=TODAY(),S=slots(),N=+PAD().terrains||8,vis=visPoles().map(p=>p.id);
+  const free=[];for(const m of S)if(plein(T,m)&&m>=new Date().getHours()*60){const f=[...Array(N)].map((_,t)=>t+1).filter(t=>!resaAt(T,t,m));if(f.length)free.push({m,f})}
+  const nav=CX().espaces.filter(e=>e.conf!=='Relevé').length+CX().poles.reduce((a,p)=>a+(p.a_verifier||[]).length,0);
+  return `${vIcon()}${vAsk()}<h1>Le complexe</h1><p class="say">LMF Padel au Muy : <b>${CX().poles.length} pôles</b> sur trois niveaux. ${PV()?(()=>{const Y=lmfFin().Y[0];return `L'exploitation prévoit <b>${kE(Y.CA)}</b> de CA en année 1 pour <b>${kE(Y.NET)}</b> de bénéfice net ; la SCI encaisse <b>${kE(Y.LO+Y.ext)}</b> de loyers. <a href="#" data-tab="fin">Voir les finances</a>`})():`La restauration prévoit <b>${kE(K.ca1)}</b> de CA en année 1.`}</p>
+  <div class="pgrid">${visPoles().map(p=>pcard(p,K)).join('')}</div>
+  ${vis.includes('padel')?`<h2>Créneaux libres ce soir et en heures pleines</h2><div class="card">${PAD().fictif?'<div class="xs muted" style="margin-bottom:6px">Calculé avec les réservations fictives.</div>':''}${free.length?free.slice(0,5).map(x=>`<div class="rowf"><div class="lab"><b>${hm(x.m)}</b></div><span>libre : T${x.f.join(', T')}</span></div>`).join(''):'<div class="small muted">Plus de créneau libre en heures pleines aujourd\'hui.</div>'}<button class="btn sm" style="margin-top:8px" data-act="pole" data-p="padel">Ouvrir le calendrier</button></div>`:''}
+  ${vis.includes('seminaires')?`<h2>Prochains séminaires</h2><div class="list">${upcoming().slice(0,3).map(evRow).join('')||'<div class="it"><div class="m"><div class="sub">Aucun.</div></div></div>'}</div>`:''}
+  <h2>À vérifier</h2><div class="alert i"><span class="ic">i</span><div><b>${nav} points</b> restent à confirmer (surfaces non cotées, 9e terrain, salles du R+2, modèles des praticiens). <a href="#" data-tab="plan">Voir le plan</a></div></div>
+  ${vLast()}`}
+function vPlan(){if(!CX())return noCx();const C=CX();const sum=(l)=>l.reduce((a,e)=>a+(e.m2||0),0);
+  return `<h1>Le complexe</h1><p class="lead">Répartition par niveau et par pôle, lue sur les plans V2 (${esc(C.src_plans.nom)}). Les surfaces non cotées sur les plans restent vides : rien n'est deviné.</p>
+  <div class="big"><div class="kp"><div class="l">Surface de plancher RDC</div><div class="v">${nf0.format(C.sdp_rdc.m2)} m²</div><div class="s">${esc(C.sdp_rdc.src)}</div></div><div class="kp"><div class="l">Parking</div><div class="v">${C.parking.places}</div><div class="s">places · ${esc(C.parking.src)}</div></div></div>
+  ${C.niveaux.map(n=>{const es=C.espaces.filter(e=>e.niveau===n.id),known=sum(es),byP={};es.forEach(e=>{byP[e.pole]=(byP[e.pole]||0)+(e.m2||0)});
+   return `<h2>${esc(n.nom)} <span class="xs muted">${esc(n.cote)}</span></h2><div class="card">${known?`<div class="lvl">${Object.keys(byP).filter(k=>byP[k]).map(k=>`<i style="width:${byP[k]/known*100}%;background:${PCOL[k]}" title="${k}"></i>`).join('')}</div><div class="xs muted">${nf1.format(known)} m² cotés sur le plan ; les autres espaces ne sont pas cotés.</div>`:''}
+    ${es.map(e=>`<div class="rowf"><div class="lab"><span><i class="sq" style="background:${PCOL[e.pole]}"></i><b style="font-weight:600">${esc(e.nom)}</b></span><span class="xs muted">${e.pole==='commun'?'Commun':esc((pole(e.pole)||{}).nom||e.pole)} · ${esc(e.src)}${e.note?' · '+esc(e.note):''}</span></div><span>${e.m2!=null?nf1.format(e.m2)+' m²':'<span class="tag t-V">non coté</span>'}</span></div>`).join('')}</div>`}).join('')}
+  ${PV()?`<h2>Lots de la SCI LMFAB</h2><div class="card calw"><table class="tbl xl"><tr><th>Lot</th><th class="n">m²</th><th class="n">Loyer/mois</th><th class="n">€/m²/an</th></tr>${PV().sci.lots.map(l=>`<tr ${l.pole?`data-act="pole" data-p="${l.pole}" style="cursor:pointer"`:''}><td><i class="sq" style="background:${PCOL[l.pole]||'#999'}"></i>${esc(l.lot)}<div class="xs muted">${esc(l.niveau)} · ${esc(l.locataire)}</div></td><td class="n">${nf0.format(l.m2)}</td><td class="n">${eur0(lotLoyer(l))}</td><td class="n">${eur0(lotLoyer(l)*12/l.m2)}</td></tr>`).join('')}<tr class="tot"><td><b>Total</b></td><td class="n"><b>${nf0.format(PV().sci.lots.reduce((a,l)=>a+l.m2,0))}</b></td><td class="n"><b>${eur0(PV().sci.lots.reduce((a,l)=>a+lotLoyer(l),0))}</b></td><td></td></tr></table><div class="xs muted" style="margin-top:6px">Source : PRÉVI GLOBAL, onglet SCI LMFAB. Les surfaces des lots sont celles de l'Excel, pas celles cotées sur le plan.</div></div>`:''}
+  <h2>CA par m²</h2><div class="card small">${C.poles.map(p=>{const es=C.espaces.filter(e=>e.pole===p.id),full=es.length&&es.every(e=>e.m2!=null),m2=sum(es);const ca=p.id==='restauration'?keyFigures().ca1:p.id==='padel'?padPrev().years[0].ca:p.id==='seminaires'?null:gPrev(p).years[0].ca;
+    return `<div class="rowf"><div class="lab">${esc(p.nom)}</div><span>${full&&ca!=null?eur0(ca/m2)+' / m²':full?'CA à renseigner':'surface incomplète sur le plan'}</span></div>`}).join('')}</div>
+  <h2>À vérifier sur les plans</h2><div class="card small"><p>Le RDC montre 8 terrains plus un « Cours N°9 1/1 » (terrain simple) ; l'appli compte 8 terrains comme confirmé.</p><p>Salons VIP du R+1 : surfaces non cotées sur le plan V2 (plaquette 80 et 60 m², anciennes notes 65 et 67 m²).</p><p>R+2 : une salle de séminaire de 510,69 m² sur le plan, découpée en amphithéâtre et 3 salles dans la plaquette.</p><p>Raccords entre niveaux (+7,23 / +5,30 et +11,12 / +9,20) et position du noyau escalier ascenseur : à valider avec l'architecte.</p></div>`}
+function vFin(K){if(!CX())return noCx();if(!PV())return vFinOld(K);const F=lmfFin(),Y=F.Y,P=PV(),C=P.commun,ctl=P.controle,yr=[0,1,2];
+  const tr=(l,f,cls,det)=>`<tr class="${cls||''}"><td>${l}${det?`<div class="xs muted">${det}</div>`:''}</td>${yr.map(y=>{const v=f(Y[y])||0;return `<td class="n ${v<0?'neg':''}">${eur0(v)}</td>`}).join('')}</tr>`;
+  const th='<tr><th></th><th class="n">An 1</th><th class="n">An 2</th><th class="n">An 3</th></tr>';
+  const same=yr.every(y=>Math.abs(Y[y].CA-ctl.ca[y])<1&&Math.abs(Y[y].EBE-ctl.ebe[y])<1&&Math.abs(Y[y].NET-ctl.net[y])<1);
+  const act={padel:'padel',bar:'bar',vip:'seminaires',sem:'seminaires',pilates:'pilates',bienetre:'bienetre'};const M=Math.max(...F.A.map(a=>a.R[0].CA));
+  const Ky=K.Y,lo=D.charges.fixes.find(x=>x.id==='loyer'),lr=lotsOf('restauration')[0];
+  return `<h1>Finances du complexe</h1><p class="lead">Le PRÉVI GLOBAL recalculé en direct : LMF Padel (l'exploitation), la SCI LMFAB (les murs) et les deux ensemble. Montants HT.</p>
+  <div class="alert ${same?'i':'w'}"><span class="ic">${same?'✓':'!'}</span><div>${same?`Identique à l'Excel PRÉVI GLOBAL (relevé le ${dateFR(P.src.date)}).`:`Hypothèses modifiées par rapport à l'Excel : bénéfice net an 1 de ${eur0(Y[0].NET)} contre ${eur0(ctl.net[0])} dans l'Excel.`}</div></div>
+  <div class="big" style="margin-top:12px"><div class="kp"><div class="l">CA LMF Padel an 1</div><div class="v">${kE(Y[0].CA)}</div><div class="s">${kE(Y[2].CA)} en année 3</div></div>
+   <div class="kp"><div class="l">EBE an 1</div><div class="v ${sgn(Y[0].EBE)}">${kE(Y[0].EBE)}</div><div class="s">après loyers et frais communs</div></div>
+   <div class="kp"><div class="l">Bénéfice net an 1</div><div class="v ${sgn(Y[0].NET)}">${kE(Y[0].NET)}</div><div class="s">${kE(Y[2].NET)} en année 3</div></div>
+   <div class="kp"><div class="l">Trésorerie des 2 sociétés</div><div class="v ${sgn(Y[0].tot)}">${kE(Y[0].tot)}</div><div class="s">dégagée en année 1</div></div></div>
+  <h2>CA an 1 par activité</h2><div class="card"><div class="bars">${F.A.map(a=>`<div class="br" data-act="pole" data-p="${act[a.id]}"><div class="bl"><span class="bn">${esc(XM[a.id].nom)}</span><span class="bv">${kE(a.R[0].CA)} · résultat ${kE(a.R[0].RES)}</span></div><div class="bt"><i class="bm" style="width:${a.R[0].CA/M*100}%;background:${PCOL[act[a.id]]}"></i></div></div>`).join('')}</div></div>
+  <h2>LMF Padel, activité par activité</h2><div class="card calw"><table class="tbl xl" style="font-size:11px"><tr><th></th><th class="n">CA an 1</th><th class="n">Rés. an 1</th><th class="n">CA an 3</th><th class="n">Rés. an 3</th></tr>
+   ${F.A.map(a=>`<tr data-act="pole" data-p="${act[a.id]}" style="cursor:pointer"><td style="min-width:0"><b style="font-weight:600">${esc(XM[a.id].nom)}</b></td>${[0,2].map(y=>`<td class="n">${kE(a.R[y].CA)}</td><td class="n ${sgn(a.R[y].RES)}">${kE(a.R[y].RES)}</td>`).join('')}</tr>`).join('')}
+   <tr class="tot"><td><b>Total</b></td>${[0,2].map(y=>`<td class="n"><b>${kE(Y[y].CA)}</b></td><td class="n"><b class="${sgn(Y[y].RES)}">${kE(Y[y].RES)}</b></td>`).join('')}</tr></table><div class="xs muted" style="margin-top:6px">Résultat après loyer versé à la SCI. Touche une ligne pour ouvrir le pôle.</div></div>
+  <h2>Compte de LMF Padel</h2><div class="card calw"><table class="tbl xl">${th}
+   ${tr('<b>Chiffre d\'affaires</b>',x=>x.CA,'tot')}${tr('Frais d\'exploitation',x=>-x.FR)}${tr('Loyers versés à la SCI',x=>-x.LO)}${tr('Frais communs',x=>-x.com,'',`comptable, assurances, divers, cartes ${pct0(C.cb)} du CA`)}
+   ${tr('<b>EBE</b>',x=>x.EBE,'tot')}${tr('Prêt des terrains',x=>-x.pPad,'',`${eur0(P.padel.pret.montant)} à ${nf2.format(P.padel.pret.taux*100)} % sur ${P.padel.pret.duree} ans`)}${tr('Emprunt aménagements',x=>-x.pEmp,'',`${eur0(C.amenag)} à ${nf2.format(C.taux_emp*100)} % sur ${C.duree_emp} ans`)}
+   ${tr('<b>Trésorerie avant impôt</b>',x=>x.TR,'tot')}${tr('Amortissements',x=>-x.amort)}${tr('Intérêts',x=>-x.INT)}${tr('Bénéfice avant impôt',x=>x.BAI)}${tr('Impôt sur les sociétés',x=>-x.IS,'',`${pct0(C.is_reduit)} jusqu'à ${eur0(C.is_seuil)}, ${pct0(C.is_normal)} au-delà`)}
+   ${tr('<b>Bénéfice net</b>',x=>x.NET,'tot')}</table></div>
+  <h2>SCI LMFAB, les murs</h2><div class="card calw"><table class="tbl xl">${th}
+   ${tr('Loyers de LMF Padel',x=>x.LO)}${tr('Loyers des locataires extérieurs',x=>x.ext,'','HYROX, shop, restaurant, cardio, yoga, kiné et ostéo')}${tr('Charges de la SCI',x=>-(+P.sci.charges||0))}
+   ${tr('Échéances du prêt',x=>-x.ech,'',`${eur0(P.sci.pret.montant)} à ${nf2.format(P.sci.pret.taux*100)} % sur ${P.sci.pret.duree} ans, assurance comprise`)}${tr('<b>Reste à la SCI</b>',x=>x.sciR,'tot')}
+   <tr><td>Couverture du prêt <div class="xs muted">les banques demandent souvent 1,25</div></td>${yr.map(y=>`<td class="n"><b class="${Y[y].cov<1.25?'neg':'pos'}">${nf2.format(Y[y].cov)}</b></td>`).join('')}</tr></table>
+   <div class="rowf"><div class="lab">Durée du prêt de la SCI</div>${sel('complexe.previ.sci.pret.duree',[[15,'15 ans'],[20,'20 ans']])}</div>
+   <div class="rowf"><div class="lab">Montant et taux</div><span class="fld">${field('complexe.previ.sci.pret.montant',{cls:'s',noreset:1})}<span class="u">€ à</span>${field('complexe.previ.sci.pret.taux',{pct:1,cls:'s',noreset:1})}<span class="u">%</span></span></div>
+   <div class="rowf"><div class="lab">Charges payées par la SCI <span class="xs muted">taxe foncière, parties communes</span></div>${field('complexe.previ.sci.charges',{cls:'s',suf:'€/an'})}</div>
+   ${Y[0].cov<1.25?`<div class="alert w" style="margin-top:8px"><span class="ic">!</span><div>Couverture sous 1,25 en année 1 : un prêt sur 20 ans, plus d'apport ou des loyers plus hauts la remontent.</div></div>`:''}</div>
+  <h2>Les deux sociétés ensemble</h2><div class="card calw"><table class="tbl xl">${th}${tr('Trésorerie de LMF Padel après impôt',x=>x.TRai)}${tr('Reste à la SCI après le prêt',x=>x.sciR)}${tr('<b>Trésorerie totale dégagée</b>',x=>x.tot,'tot')}</table><div class="xs muted" style="margin-top:6px">Les loyers de LMF Padel sont une charge pour LMF Padel et une recette pour la SCI : ils s'annulent dans le total.</div></div>
+  <h2>Besoin de financement au démarrage</h2><div class="card"><div class="rowf"><div class="lab">Terrains de padel (prêt)</div><b>${eur0(P.padel.pret.montant)}</b></div><div class="rowf"><div class="lab">Équipements bien-être et Pilates (sur l'apport)</div><b>${eur0(C.equip)}</b></div><div class="rowf"><div class="lab">Aménagement bar, séminaire, salons, sono</div><b>${eur0(C.amenag)}</b></div><div class="rowf"><div class="lab">Stock de départ du bar</div><b>${eur0(C.stock)}</b></div><div class="rowf"><div class="lab"><b>Total</b></div><b>${eur0(F.besoin)}</b></div></div>
+  <h2>Frais communs</h2><div class="card"><div class="rowf"><div class="lab">Expert-comptable, juridique</div>${field('complexe.previ.commun.compta',{cls:'s',suf:'€/an'})}</div><div class="rowf"><div class="lab">Assurances</div>${field('complexe.previ.commun.assur',{cls:'s',suf:'€/an'})}</div><div class="rowf"><div class="lab">Divers</div>${field('complexe.previ.commun.divers',{cls:'s',suf:'€/an'})}</div><div class="rowf"><div class="lab">Frais bancaires et cartes</div>${field('complexe.previ.commun.cb',{pct:1,cls:'s',suf:'% du CA'})}</div></div>
+  <h2>Hors LMF Padel : le restaurant</h2><div class="card"><div class="rowf"><div class="lab">Restauration (prévisionnel de l'appli), CA an 1 / an 3</div><b>${kE(Ky.years[0].ca)} / ${kE(Ky.years[2].ca)}</b></div><div class="rowf"><div class="lab">EBITDA an 1 / an 3</div><b>${kE(Ky.years[0].ebitda)} / ${kE(Ky.years[2].ebitda)}</b></div>
+   ${lr&&lo&&+lo.mensuel!==+lr.loyer?`<div class="alert w" style="margin-top:8px"><span class="ic">!</span><div><b>Loyer à arbitrer</b> : la restauration compte ${eur0(lo.mensuel)} par mois, le PRÉVI GLOBAL fait payer ${eur0(lr.loyer)} par mois au restaurant (${lr.m2} m², ${esc(lr.lot)}). Rien n'a été changé dans la restauration.</div></div>`:''}</div>
+  ${xlSrc()}`}
+function vFinOld(K){if(!CX())return noCx();const Y=K.Y;const rows=[{p:pole('restauration'),y:Y.years.map(y=>({ca:y.ca,res:y.ebitda})),note:'EBITDA ; inclut bar du R+1, séminaires et repas de groupe'}];
+  rows.push({p:pole('padel'),y:padPrev().years});
+  rows.push({p:pole('seminaires'),y:null,note:'Compté dans la restauration (séminaires et repas de groupe) : pas de double compte'});
+  CX().poles.filter(p=>!['restauration','padel','seminaires'].includes(p.id)).forEach(p=>rows.push({p,y:gPrev(p).years}));
+  const tot=[0,1,2].map(i=>rows.reduce((a,r)=>{const y=r.y&&r.y[i];if(y&&ok(y.ca)){a.ca+=y.ca}if(y&&ok(y.res)){a.res+=y.res;}return a},{ca:0,res:0}));
+  const done=rows.filter(r=>r.y&&r.y[0].ca!=null).length,need=rows.filter(r=>r.y).length,M=Math.max(...rows.map(r=>r.y&&r.y[0].ca||0),1);
+  return `<h1>Finances du complexe</h1><p class="lead">Consolidé de tous les pôles, montants HT avant amortissements. Un pôle sans prévisionnel affiche « À renseigner » et ne compte pas dans le total.</p>${scenSeg()}
+  <div class="big" style="margin-top:12px"><div class="kp"><div class="l">CA consolidé an 1</div><div class="v">${kE(tot[0].ca)}</div><div class="s">${kE(tot[2].ca)} en année 3</div></div>
+   <div class="kp"><div class="l">Résultat consolidé an 1</div><div class="v ${sgn(tot[0].res)}">${kE(tot[0].res)}</div><div class="s">${kE(tot[2].res)} en année 3</div></div>
+   <div class="kp"><div class="l">Pôles chiffrés</div><div class="v">${done} / ${need}</div><div class="s">les autres restent à renseigner</div></div></div>
+  <h2>CA an 1 par pôle</h2><div class="card"><div class="bars">${rows.filter(r=>r.y).map(r=>`<div class="br" data-act="pole" data-p="${r.p.id}"><div class="bl"><span class="bn">${esc(r.p.nom)}</span><span class="bv">${kEn(r.y[0].ca)}</span></div><div class="bt"><i class="bm" style="width:${(r.y[0].ca||0)/M*100}%;background:${PCOL[r.p.id]}"></i></div></div>`).join('')}</div></div>
+  <h2>Par pôle sur trois ans</h2><div class="card" style="overflow-x:auto"><table class="tbl"><tr><th>Pôle</th><th class="n">CA an 1</th><th class="n">Résultat an 1</th><th class="n">CA an 3</th><th class="n">Résultat an 3</th></tr>
+  ${rows.map(r=>`<tr data-act="pole" data-p="${r.p.id}" style="cursor:pointer"><td><b style="font-weight:600">${esc(r.p.nom)}</b>${r.note?`<div class="xs muted">${r.note}</div>`:''}</td>${r.y?[0,2].map(i=>`<td class="n">${kEn(r.y[i].ca)}</td><td class="n ${ok(r.y[i].res)?sgn(r.y[i].res):''}">${kEn(r.y[i].res)}</td>`).join(''):'<td class="n muted" colspan="4">—</td>'}</tr>`).join('')}
+  <tr class="tot"><td><b>Total chiffré</b></td><td class="n"><b>${kE(tot[0].ca)}</b></td><td class="n"><b class="${sgn(tot[0].res)}">${kE(tot[0].res)}</b></td><td class="n"><b>${kE(tot[2].ca)}</b></td><td class="n"><b class="${sgn(tot[2].res)}">${kE(tot[2].res)}</b></td></tr></table></div>
+  <div class="alert i" style="margin-top:12px"><span class="ic">i</span><div>Financement et montage juridique pas encore définis : ni intérêts, ni remboursements, ni répartition entre sociétés. Trésorerie consolidée à faire quand chaque pôle aura son prévisionnel.</div></div>`}
+// ================= PRÉVI GLOBAL (Excel de Sacha, 29/11/2026) : mêmes formules que l'Excel, hypothèses modifiables
+// Données : complexe.previ (importé par sources/scripts/import_previ_global.py). h = valeurs par année [A1,A2,A3] ; f = frais de l'année 1 (puis hausse annuelle) ; loyer = loyer mensuel A1 (puis indexation).
+function PV(){return CX()&&CX().previ}
+const XACT=['padel','bar','vip','sem','pilates','bienetre'];
+const XPOLE={padel:['padel'],bar:['bar'],seminaires:['vip','sem'],pilates:['pilates'],bienetre:['bienetre']};
+function cumF(a,y){let f=1;for(let i=1;i<=y;i++)f*=1+(+a[i]||0);return f}
+const infl=y=>cumF(PV().commun.hausse,y),idxL=y=>cumF(PV().commun.index,y);
+function pmt(r,n,pv){return r?pv*r/(1-Math.pow(1+r,-n)):pv/n}
+function cumI(r,n,pv,a,b){const m=pmt(r,n,pv);let bal=pv,I=0;for(let k=1;k<=b;k++){const i=bal*r;if(k>=a)I+=i;bal-=m-i}return I}
+const n0=v=>nf0.format(Math.round(v));
+// Hypothèses : [clé, libellé, unité] ; unité '%' = pourcentage. Frais : [clé, libellé, unité (mois|an|soirée|location|entrée), inclus dans la synthèse, à confirmer]
+const XM={
+ padel:{nom:'Padel',H:[['terrains','Terrains',''],['semaines','Semaines d\'ouverture','sem.'],['pleins_sem','Créneaux pleins par terrain, en semaine','/jour'],['pleins_we','Créneaux pleins par terrain, le week-end','/jour'],['prix_plein','Prix par joueur, heure pleine','€ TTC'],['creux_sem','Créneaux creux loués par terrain, en semaine','/jour'],['prix_creux','Prix par joueur, heure creuse','€ TTC'],['tva','TVA','%'],
+   ['enfants','Académie : enfants inscrits',''],['cotisation','Académie : cotisation annuelle','€ TTC'],['coach_h','Académie : heures de coach le mercredi','h'],['coach_tarif','Académie : tarif du coach','€/h'],['sem_payees','Académie : semaines payées','sem.'],
+   ['tournois_sem','Tournois par semaine',''],['inscr','Inscriptions par tournoi (24 équipes)','€ TTC'],['arbitre','Juge-arbitre par tournoi','€'],['balles','Balles par tournoi','€'],['midi_tournoi','Créneaux du midi pris par tournoi',''],
+   ['coachs','Coachs indépendants (heures creuses)',''],['coach_hj','Heures de coaching par jour et par coach','h'],['redev_h','Redevance par heure','€'],['jours_mois','Jours facturés par mois','j']],
+  F:[['masse','Masse salariale (≈ 3,5 ETP)','mois',1],['elec','Électricité et eau','mois',1],['nettoyage','Nettoyage','mois',1],['com','Communication','mois',1],['appli','Application de réservation','mois',1],['charges_loc','Charges locatives (15 €/m² × 2 400 m²)','an',0,1],['entretien','Entretien des terrains (≈ 2 000 € par terrain)','an',0,1]],
+  calc(g,f,y){const T=g('terrains'),W=g('semaines'),pl=T*(g('pleins_sem')*5+g('pleins_we')*2)*W,to=g('tournois_sem')*W,mi=to*g('midi_tournoi'),cr=T*g('creux_sem')*5*W,tv=1+g('tva'),pp=4*g('prix_plein')/tv,pc=4*g('prix_creux')/tv;
+   return {ca:[['Location en heure pleine',pl*pp,`${n0(pl)} créneaux × ${eur(pp)} HT`],['Créneaux du midi pris par les tournois',-mi*pp,`${n0(mi)} créneaux (demies et finales)`],['Location en heure creuse',cr*pc,`${n0(cr)} créneaux × ${eur(pc)} HT`],['Académie',g('enfants')*g('cotisation')/tv,`${n0(g('enfants'))} enfants × ${eur0(g('cotisation'))} TTC`],['Tournois (inscriptions)',to*g('inscr')/tv,`${nf1.format(to)} tournois`],['Redevance des coachs',g('coachs')*g('coach_hj')*g('redev_h')*g('jours_mois')*12,`${g('coachs')} coachs × ${g('coach_hj')} h × ${g('redev_h')} € × ${g('jours_mois')} j × 12`]],
+    fr:[['Coach de l\'académie',g('coach_h')*g('coach_tarif')*g('sem_payees')],['Frais de tournoi (arbitre et balles)',to*(g('arbitre')+g('balles'))]],
+    vol:[['Créneaux pleins par an',n0(pl)],['Créneaux creux loués par an',n0(cr)],['Passages joueurs par an',n0((pl-mi+cr)*4)],['Prix d\'un créneau plein HT',eur(pp)]]}}},
+ bar:{nom:'Bar & soirées',H:[['semaines','Semaines d\'ouverture','sem.'],['terrains','Terrains',''],['joueurs','Joueurs par créneau',''],['resa_sem','Créneaux réservés par terrain, en semaine','/jour'],['resa_we','Créneaux réservés par terrain, le week-end','/jour'],['part_conso','Joueurs qui consomment','%'],['conso','Consommation moyenne d\'un joueur','€ TTC'],['ext_jour','Clients extérieurs par jour',''],['conso_ext','Consommation moyenne d\'un client extérieur','€ TTC'],['cout_conso','Coût d\'une consommation','€'],['tva','TVA moyenne du bar','%'],
+   ['participants','Soirées : participants par vendredi',''],['conso_soiree','Soirées : dépense moyenne par personne','€ TTC'],['consos_pers','Soirées : consommations par personne',''],['cout_soiree','Soirées : coût d\'une consommation','€'],['tva_soiree','Soirées : TVA','%']],
+  F:[['masse','Masse salariale (≈ 2,5 ETP)','mois',1],['energie','Énergie, petit matériel, consommables','an',1,1],['licence','Licence IV, SACEM du bar','an',1,1],['dj','DJ','soirée',1],['securite','Sécurité (2 agents)','soirée',1,1],['sacem','SACEM des soirées','soirée',1,1],['charges_loc','Charges locatives','an',0,1]],
+  calc(g,f,y){const W=g('semaines'),jw=g('terrains')*g('joueurs')*(g('resa_sem')*5+g('resa_we')*2),cj=jw*g('part_conso')*W,ce=g('ext_jour')*7*W,cs=W*g('participants')*g('consos_pers'),tv=1+g('tva');
+   return {ca:[['Bar : ventes aux joueurs',cj*g('conso')/tv,`${n0(cj)} consommations`],['Bar : clients extérieurs',ce*g('conso_ext')/tv,`${n0(ce)} consommations`],['Soirées du vendredi',W*g('participants')*g('conso_soiree')/(1+g('tva_soiree')),`${W} soirées × ${g('participants')} personnes`]],
+    fr:[['Coût des boissons du bar',(cj+ce)*g('cout_conso')],['Coût des boissons en soirée',cs*g('cout_soiree')]],vol:[['Joueurs par semaine',n0(jw)],['Consommations par an',n0(cj+ce+cs)]]}},
+  n:{soirée:g=>g('semaines')}},
+ vip:{nom:'Salons VIP',H:[['salons','Salons (50 m² chacun)',''],['prix','Prix d\'une demi-journée','€ HT'],['demi','Demi-journées louées par salon et par mois',''],['mois','Mois d\'activité','']],
+  F:[['menage','Ménage, café, eau','location',1,1],['materiel','Écran, wifi, petit matériel','an',1,1],['charges_loc','Charges locatives','an',0,1]],
+  calc(g){const n=g('salons')*g('demi')*g('mois');return {ca:[['Locations des salons',n*g('prix'),`${n0(n)} demi-journées × ${eur0(g('prix'))}`]],fr:[],vol:[['Demi-journées louées par an',n0(n)],['Occupation des demi-journées ouvrées',pct0(g('demi')/44)]]}},
+  n:{location:g=>g('salons')*g('demi')*g('mois')}},
+ sem:{nom:'Salle de séminaire',H:[['salles','Salle (500 m²)',''],['prix','Prix d\'une location (hors café et repas)','€ HT'],['locs','Locations par mois',''],['mois','Mois d\'activité','']],
+  F:[['menage','Ménage et mise en place','location',1,1],['energie','Énergie et climatisation','an',1,1],['audio','Audiovisuel, wifi, petit matériel','an',1,1],['charges_loc','Charges locatives','an',0,1]],
+  calc(g){const n=g('salles')*g('locs')*g('mois');return {ca:[['Locations de la salle',n*g('prix'),`${n0(n)} locations × ${eur0(g('prix'))}`]],fr:[],vol:[['Locations par an',n0(n)],['Occupation des jours ouvrés',pct0(g('locs')/22)]]}},
+  n:{location:g=>g('salles')*g('locs')*g('mois')}},
+ pilates:{nom:'Pilates Reformer',H:[['machines','Machines Reformer',''],['prix_machine','Prix d\'une machine','€ HT'],['duree_amort','Amortissement des machines','ans'],['cours_jour','Cours par jour',''],['jours','Jours de cours par an','j'],['remplissage','Taux de remplissage','%'],['prix','Prix d\'une séance','€ TTC'],['prof','Professeur par heure de cours','€'],['tva','TVA sur les cours','%']],
+  F:[['entretien','Entretien des machines','an',1,1],['marketing','Marketing et logiciel de réservation','an',1,1],['charges_loc','Charges locatives','an',0,1]],
+  calc(g){const c=g('cours_jour')*g('jours'),pl=c*g('machines')*g('remplissage');return {ca:[['Cours',pl*g('prix')/(1+g('tva')),`${n0(pl)} places vendues × ${eur0(g('prix'))} TTC`]],fr:[['Professeur',c*g('prof')]],vol:[['Cours par an',n0(c)],['Élèves par cours',nf1.format(g('machines')*g('remplissage'))],['Investissement machines',eur0(g('machines')*g('prix_machine'))]]}}},
+ bienetre:{nom:'Espace bien-être',H:[['e_sem','Entrées par jour en semaine',''],['e_we','Entrées par jour le week-end',''],['pp_sem','Part en heure pleine, en semaine','%'],['pp_we','Part en heure pleine, le week-end','%'],['prix_creux','Prix en heure creuse','€ TTC'],['prix_plein','Prix en heure pleine','€ TTC'],['capacite','Capacité maximale','pers./h'],['semaines','Semaines d\'ouverture','sem.'],['invest','Investissement (bains, sauna, hammam)','€ HT'],['duree','Amortissement','ans'],['tva','TVA sur les entrées','%']],
+  F:[['nettoyage','Nettoyage','mois',1],['elec','Électricité et eau','mois',1],['blanch','Blanchisserie des serviettes','entrée',1,1],['maint','Maintenance et analyses de l\'eau','an',1,1],['acces','Système d\'accès par carte','mois',1,1],['charges_loc','Charges locatives','an',0,1]],
+  calc(g){const ent=(g('e_sem')*5+g('e_we')*2)*g('semaines'),pp=g('prix_plein'),pc=g('prix_creux'),rs=g('e_sem')*5*(g('pp_sem')*pp+(1-g('pp_sem'))*pc)+g('e_we')*2*(g('pp_we')*pp+(1-g('pp_we'))*pc);
+   return {ca:[['Entrées',rs*g('semaines')/(1+g('tva')),`${n0(ent)} entrées, ${eur(rs/(g('e_sem')*5+g('e_we')*2))} TTC en moyenne`]],fr:[],vol:[['Entrées par an',n0(ent)],['Heures d\'ouverture utiles le week-end',nf1.format(g('e_we')/g('capacite'))+' h à '+g('capacite')+' pers./h']]}},
+  n:{entrée:g=>(g('e_sem')*5+g('e_we')*2)*g('semaines')}}};
+const FU={mois:'€/mois',an:'€/an',soirée:'€/soirée',location:'€/location',entrée:'€/entrée'};
+function xlY(id,y){const M=XM[id],d=PV()[id],g=k=>+((d.h[k]||[])[y])||0,I=infl(y),r=M.calc(g,d.f,y);
+  const mult=u=>u==='mois'?12:u==='an'?1:(M.n&&M.n[u]?M.n[u](g):0);
+  const fr=r.fr.map(x=>[x[0],x[1]]),acf=[];
+  M.F.forEach(([k,l,u,inc,c])=>{const v=(+d.f[k]||0)*mult(u)*I;(inc?fr:acf).push([l,v,c,k])});
+  const CA=r.ca.reduce((a,x)=>a+x[1],0),FR=fr.reduce((a,x)=>a+x[1],0),LO=(+d.loyer||0)*12*idxL(y),AC=acf.reduce((a,x)=>a+x[1],0);
+  return {ca:r.ca,fr,acf,vol:r.vol,CA,FR,LO,EBE:CA-FR,RES:CA-FR-LO,RESc:CA-FR-LO-AC,cov:LO?(CA-FR)/LO:null}}
+function xlRun(id){return [0,1,2].map(y=>xlY(id,y))}
+function poleXL(pid){const ids=XPOLE[pid];if(!ids||!PV())return null;const R=ids.map(xlRun);const years=[0,1,2].map(y=>({ca:R.reduce((a,r)=>a+r[y].CA,0),charges:R.reduce((a,r)=>a+r[y].FR+r[y].LO,0),res:R.reduce((a,r)=>a+r[y].RES,0)}));
+  const lo=R.reduce((a,r)=>a+r[0].LO,0),eb=R.reduce((a,r)=>a+r[0].EBE,0);return {years,cov:lo?eb/lo:null,lo,empty:0}}
+function lmfFin(){const P=PV(),C=P.commun,A=XACT.map(id=>({id,R:xlRun(id)})),pr=P.padel.pret,S=P.sci;
+  const pPad=pmt(pr.taux/12,pr.duree*12,pr.montant)*12,pEmp=pmt(C.taux_emp/12,C.duree_emp*12,C.amenag)*12;
+  const amort=pr.montant/pr.duree+(+P.pilates.h.machines[0])*(+P.pilates.h.prix_machine[0])/(+P.pilates.h.duree_amort[0])+(+P.bienetre.h.invest[0])/(+P.bienetre.h.duree[0])+C.amenag/C.duree_emp;
+  const ext=S.lots.filter(l=>!l.act).reduce((a,l)=>a+(+l.loyer||0)*12,0),sp=S.pret,ech=(pmt(sp.taux/12,sp.duree*12,sp.montant)+sp.montant*(sp.assurance||0)/12)*12;
+  const Y=[0,1,2].map(y=>{const s=k=>A.reduce((a,x)=>a+x.R[y][k],0),CA=s('CA'),FR=s('FR'),LO=s('LO'),RES=s('RES'),com=C.compta+C.assur+C.divers+CA*C.cb,EBE=RES-com,TR=EBE-pPad-pEmp;
+    const INT=cumI(pr.taux/12,pr.duree*12,pr.montant,12*y+1,12*y+12)+cumI(C.taux_emp/12,C.duree_emp*12,C.amenag,12*y+1,12*y+12),BAI=EBE-amort-INT,IS=BAI<=0?0:Math.min(BAI,C.is_seuil)*C.is_reduit+Math.max(BAI-C.is_seuil,0)*C.is_normal;
+    const sciIn=LO+ext-(+S.charges||0);return {CA,FR,LO,RES,com,EBE,pPad,pEmp,TR,amort,INT,BAI,IS,NET:BAI-IS,TRai:TR-IS,ext,sciIn,ech,sciR:sciIn-ech,cov:ech?sciIn/ech:null,tot:TR-IS+sciIn-ech}});
+  return {A,Y,ext,ech,besoin:pr.montant+C.equip+C.amenag+C.stock}}
+// ---------- affichage d'une activité du PRÉVI
+function xlSrc(){const s=PV().src;return `<div class="xs muted" style="margin-top:8px">Source : ${esc(s.nom)}, relevé le ${dateFR(s.date)}. Montants HT. ${esc(s.note)}.</div>`}
+function xlView(id,solo){const M=XM[id],d=PV()[id],R=xlRun(id),b=`complexe.previ.${id}`,yr=[0,1,2];
+  const row=(l,vs,cls,det)=>`<tr class="${cls||''}"><td>${l}${det?`<div class="xs muted">${det}</div>`:''}</td>${vs.map(v=>`<td class="n">${v}</td>`).join('')}</tr>`;
+  const money=v=>`<span class="${v<0?'neg':''}">${eur0(v)}</span>`;
+  return `${solo===false?`<h2 style="margin-top:22px">${esc(M.nom)}</h2>`:''}
+  <div class="big"><div class="kp"><div class="l">CA an 1</div><div class="v">${kE(R[0].CA)}</div><div class="s">${kE(R[2].CA)} en année 3</div></div>
+   <div class="kp"><div class="l">Résultat après loyer an 1</div><div class="v ${sgn(R[0].RES)}">${kE(R[0].RES)}</div><div class="s">${kE(R[2].RES)} en année 3</div></div>
+   <div class="kp"><div class="l">Loyer à la SCI</div><div class="v">${eur0(d.loyer)}</div><div class="s">par mois en année 1, puis indexé</div></div>
+   <div class="kp"><div class="l">Couverture du loyer</div><div class="v">${R[0].cov==null?'—':nf2.format(R[0].cov)}</div><div class="s">EBE avant loyer ÷ loyer (an 1)</div></div></div>
+  <h3>Compte de résultat</h3><div class="card calw"><table class="tbl xl"><tr><th></th><th class="n">An 1</th><th class="n">An 2</th><th class="n">An 3</th></tr>
+   ${R[0].ca.map((x,i)=>row(x[0],yr.map(y=>money(R[y].ca[i][1])),'',x[2])).join('')}
+   ${row('<b>Chiffre d\'affaires</b>',yr.map(y=>`<b>${eur0(R[y].CA)}</b>`),'tot')}
+   ${R[0].fr.map((x,i)=>row(x[0],yr.map(y=>money(-R[y].fr[i][1])))).join('')}
+   ${row('<b>EBE avant loyer</b>',yr.map(y=>`<b>${money(R[y].EBE)}</b>`),'tot')}
+   ${row('Loyer versé à la SCI LMFAB',yr.map(y=>money(-R[y].LO)))}
+   ${row('<b>Résultat après loyer</b>',yr.map(y=>`<b class="${sgn(R[y].RES)}">${eur0(R[y].RES)}</b>`),'tot')}
+   ${R[0].acf.length?`<tr><td colspan="4" class="xs muted" style="padding-top:12px">À confirmer, non inclus (comme dans la synthèse de l'Excel)</td></tr>${R[0].acf.map((x,i)=>row(x[0],yr.map(y=>money(-R[y].acf[i][1])))).join('')}${row('Résultat avec ces frais',yr.map(y=>`<span class="${sgn(R[y].RESc)}">${eur0(R[y].RESc)}</span>`))}`:''}
+  </table></div>
+  <h3>Hypothèses <span class="xs muted">année 1, 2, 3 · modifiables</span></h3><div class="card calw"><table class="tbl xh"><tr><th></th><th class="n">An 1</th><th class="n">An 2</th><th class="n">An 3</th></tr>
+   ${M.H.map(([k,l,u])=>`<tr><td>${l}${u&&u!=='%'?` <span class="xs muted">${u}</span>`:''}</td>${yr.map(y=>`<td class="n">${field(`${b}.h.${k}.${y}`,{pct:u==='%'?1:0,noreset:1})}</td>`).join('')}</tr>`).join('')}</table></div>
+  <h3>Frais <span class="xs muted">montants de l'année 1, puis +${pct0(PV().commun.hausse[1])} par an</span></h3><div class="card">
+   ${M.F.map(([k,l,u,inc,c])=>`<div class="rowf"><div class="lab">${l} ${c?'<span class="tag t-V">À confirmer</span>':''}${inc?'':' <span class="xs muted">non inclus</span>'}</div>${field(`${b}.f.${k}`,{cls:'s',suf:FU[u]})}</div>`).join('')}
+   <div class="rowf"><div class="lab">Loyer mensuel versé à la SCI LMFAB <span class="xs muted">puis +${pct0(PV().commun.index[1])} par an</span></div>${field(`${b}.loyer`,{cls:'s',suf:'€/mois'})}</div></div>
+  <h3>Volumes</h3><div class="card calw"><table class="tbl"><tr><th></th><th class="n">An 1</th><th class="n">An 2</th><th class="n">An 3</th></tr>${R[0].vol.map((x,i)=>row(x[0],yr.map(y=>R[y].vol[i][1]))).join('')}</table></div>${xlSrc()}`}
+// ---------- pilotage des pôles du PRÉVI, repères marché, séminaires
+function mktCard(k,titre){const M=CX().marche&&CX().marche[k];if(!M)return '';const c=x=>x==null?'<span class="muted">non public</span>':eur0(x);
+  return `<h2>${titre||'Repères de prix du marché'}</h2><div class="card calw"><table class="tbl"><tr><th>Salle</th><th class="n">Unité</th><th class="n">Carnet 10</th><th class="n">Mensuel</th></tr>
+  ${M.salles.map(s=>`<tr><td><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.nom)}</a><div class="xs muted">${esc(s.ville)}${s.note?' · '+esc(s.note):''}</div></td><td class="n">${c(s.prix.unite)}</td><td class="n">${c(s.prix.carnet10)}</td><td class="n">${c(s.prix.mensuel)}</td></tr>`).join('')}
+  ${M.reco?`<tr class="tot"><td><b>Grille conseillée</b> <span class="tag t-E">Estimation</span><div class="xs muted">médiane des relevés PACA</div></td><td class="n"><b>${eur0(M.reco.unite)}</b></td><td class="n"><b>${eur0(M.reco.carnet10)}</b></td><td class="n"><b>${eur0(M.reco.mensuel)}</b></td></tr>`:''}</table>
+  <div class="xs muted" style="margin-top:6px">Prix TTC lus sur les pages publiques le ${dateFR(CX().marche.date)}. ${esc(M.note||'')}.</div></div>`}
+function hyMarket(){return mktCard('hyrox','Prix des concurrents HYROX')}
+function vXPilot(p){const ids=XPOLE[p.id],o=poleXL(p.id),R=ids.map(xlRun),b=`complexe.poles.${pIdx(p.id)}`,es=CX().espaces.filter(e=>e.pole===p.id);
+  return `<div class="big"><div class="kp"><div class="l">CA an 1</div><div class="v">${kE(o.years[0].ca)}</div><div class="s">${kE(o.years[2].ca)} en année 3</div></div>
+  <div class="kp"><div class="l">Résultat après loyer an 1</div><div class="v ${sgn(o.years[0].res)}">${kE(o.years[0].res)}</div><div class="s">${kE(o.years[2].res)} en année 3</div></div>
+  <div class="kp"><div class="l">Loyer à la SCI</div><div class="v">${eur0(o.lo/12)}</div><div class="s">par mois en année 1</div></div>
+  <div class="kp"><div class="l">Couverture du loyer</div><div class="v">${o.cov==null?'—':nf2.format(o.cov)}</div><div class="s">au moins 1,5 conseillé</div></div></div>
+  <h2>Les chiffres clés</h2><div class="card">${R.map((r,i)=>r[0].vol.map(v=>`<div class="rowf"><div class="lab">${ids.length>1?esc(XM[ids[i]].nom)+' · ':''}${v[0]}</div><b>${v[1]}</b></div>`).join('')).join('')}<a href="#" data-set="sub=prev" class="small">Voir et modifier les hypothèses</a></div>
+  ${(p.a_verifier||[]).length?`<h2>À regarder</h2><div class="stack">${p.a_verifier.map(x=>`<div class="alert i"><span class="ic">i</span><div>${esc(x)}</div></div>`).join('')}</div>`:''}
+  ${lotCard(p.id)}${p.id==='pilates'?mktCard('pilates'):p.id==='bienetre'?mktCard('bienetre'):''}
+  <h2>Exploitation</h2><div class="card"><div class="rowf"><div class="lab">Exploitant / périmètre</div>${field(b+'.exploitant',{type:'text'})}</div>${p.modele!=null?`<div class="rowf"><div class="lab">Modèle économique</div>${field(b+'.modele',{type:'text'})}</div>`:''}</div>
+  ${es.length?`<h2>Espaces (plan V2)</h2><div class="list">${es.map(e=>`<div class="it" style="cursor:default"><div class="m"><div class="n">${esc(e.nom)}</div><div class="sub">${esc(nivNom(e.niveau))} · ${e.m2!=null?nf1.format(e.m2)+' m²':'surface non cotée'} · ${esc(e.src)}</div></div><div class="r">${conf(e.conf)}</div></div>`).join('')}</div>`:''}`}
+function vSemPrev(){return `<p class="lead">Location des salles par LMF Padel, chiffres du PRÉVI GLOBAL. Café et repas (restaurant) non comptés ici : ils sont dans les devis et la restauration.</p>
+  <div class="alert w"><span class="ic">!</span><div>Prix à mettre d'accord : le PRÉVI compte <b>${eur0(PV().vip.h.prix[0])} HT la demi-journée par salon VIP</b> et <b>${eur0(PV().sem.h.prix[0])} HT la location de la salle du R+2</b>, la plaquette ${eur0((SEM().salles.find(x=>x.id==='grande')||{}).demi)} et ${eur0((SEM().salles.find(x=>x.id==='petite')||{}).demi)} la demi-journée pour les salles vitrées, ${eur0((SEM().salles.find(x=>x.id==='amphi')||{}).jour)} la journée pour l'amphithéâtre.</div></div>
+  ${xlView('vip',false)}${xlView('sem',false)}`}
+// ---------- migration d'une copie locale ancienne (garde les modifs, ajoute ce qui manque)
+function cxMigrate(d){const B=BASE.complexe,C=d.complexe;if(!B||!C||(C.version||1)>=(B.version||1))return;
+  ['previ','marche'].forEach(k=>{if(!C[k]&&B[k])C[k]=clone(B[k])});
+  B.poles.forEach(bp=>{const cp=C.poles.find(x=>x.id===bp.id);if(!cp)C.poles.push(clone(bp));else{cp.ordre=bp.ordre;['exploitant','offres','a_verifier'].forEach(k=>{const v=cp[k];if(bp[k]!==undefined&&(v==null||v==='À confirmer'||(Array.isArray(v)&&!v.length)))cp[k]=clone(bp[k])})}});
+  ['tarif_plein','tarif_creux','hp_debut','hp_midi','tarif_src','bar'].forEach(k=>{if(B.padel[k]!==undefined)C.padel[k]=clone(B.padel[k])});C.version=B.version}
 
 // ---------- mode en ligne (Supabase) : comptes personnels, valeurs partagées, journal
 let NET=null;const PEND={edits:new Map()};let EDITS={},NAMES={},MEMBRES=[],INVITES=[],HISTO=[],LATER=false,FLUSHING=false,FT=null;
-function applyShared(){if(!BASE)return;D=clone(BASE);for(const k in EDITS){try{setP(D,k,clone(EDITS[k].v))}catch(_){}}D.historique=HISTO;_ctx=null}
+function applyShared(){if(!BASE)return;D=clone(BASE);for(const k of Object.keys(EDITS).sort((a,b)=>String(EDITS[a].le||'')<String(EDITS[b].le||'')?-1:1)){try{setP(D,k,clone(EDITS[k].v))}catch(_){}}D.historique=HISTO;_ctx=null}
 function softRender(){const a=document.activeElement;if(a&&a.closest&&a.closest('#view')&&(a.tagName==='INPUT'||a.tagName==='SELECT'||a.tagName==='TEXTAREA')&&a.type!=='range'){LATER=true;return}LATER=false;render()}
 document.addEventListener('focusout',()=>{if(LATER)setTimeout(()=>{if(LATER)softRender()},60)});
 function flushNet(){clearTimeout(FT);FT=setTimeout(doFlush,350)}
