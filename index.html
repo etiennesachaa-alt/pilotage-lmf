@@ -6,7 +6,6 @@
 <meta name="theme-color" content="#EDEAE4">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Pilotage">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" type="image/png" href="icon-180.png">
 <title>Pilotage de la table LMF</title>
@@ -247,12 +246,26 @@ body.gated header .ticker,body.gated nav.tabs,body.gated .who{display:none}
 .stk{display:flex;height:16px;border-radius:8px;overflow:hidden;margin:14px 0 8px;gap:2px}.stk i{display:block;height:100%}
 .stl{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12.5px;color:var(--ink2)}.stl span{display:flex;align-items:center;gap:6px}.stl i{width:10px;height:10px;border-radius:3px;display:block}.stl b{font-weight:700;color:var(--ink)}
 .seg.sm button{padding:6px 10px;font-size:12px}
+.gm.err:empty{display:none}
+.gform{display:flex;flex-direction:column;gap:8px;text-align:left}
+.gform label{font-size:13px;color:var(--ink2);font-weight:600;margin-top:4px}
+.gform .btn{margin-top:12px}
+.gate .btn{min-height:50px;font-size:13px}
+body.gated header{display:none}
+body.gated{padding-bottom:0}
+body.gated #view{padding-top:env(safe-area-inset-top)}
+.gate{margin-top:6vh;padding-bottom:calc(env(safe-area-inset-bottom) + 24px)}
+.inst{border:1px solid var(--line);background:var(--card);border-radius:var(--r);padding:14px 16px;text-align:left;font-size:14px}
+.inst ol{margin:8px 0 8px;padding-left:20px}.inst li{margin:3px 0}
+.inst svg{width:17px;height:17px;vertical-align:-3px;fill:none;stroke:currentColor;stroke-width:1.8}
+html,body{overscroll-behavior-y:none}
+button,.it,nav{-webkit-user-select:none;user-select:none;touch-action:manipulation}
 .only-d{display:none}
 @media(min-width:760px){.only-m{display:none}.only-d{display:block}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 @media print{header,nav.tabs,.noprint{display:none!important} body{background:#fff;color:#000;padding:0}}
 </style>
-<link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Pilotage LMF"><meta name="robots" content="noindex,nofollow"></head>
+<link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="LMF"><meta name="robots" content="noindex,nofollow"></head>
 <body>
 <header>
   <div class="hd"><div class="mono">LMF</div><div><div class="t">Pilotage de la table</div><div class="s" id="hs"></div></div><span class="sp"></span><div class="who" id="who"></div></div>
@@ -538,7 +551,7 @@ function vHome(K){
   const best=mains.slice().sort((a,b)=>b.c.mb-a.c.mb).slice(0,3),worst=rows.filter(r=>r.c.fc>fcC).sort((a,b)=>b.c.fc-a.c.fc).slice(0,3);
   const est=D.ingredients.filter(i=>i.confiance!=='Relevé').length;
   const marge=pm.covPrevu/pm.covJour-1;
-  return `<h1>L'essentiel</h1>
+  return `${vAsk()}<h1>L'essentiel</h1>
   <p class="say">Avec <b>${nf0.format(pm.covPrevu)} couverts par jour</b> à maturité, la restauration dégage <b class="${sgn(y3.ebitda)}">${kE(y3.ebitda)}</b> d'EBITDA en année 3. Il faut <b>${nf0.format(pm.covJour)} couverts par jour</b> pour couvrir les charges${marge>0?`, soit une marge de sécurité de ${pct0(marge)}`:''}.</p>
   ${scenSeg()}
   <div class="big" style="margin-top:12px">
@@ -710,7 +723,7 @@ function vPlus(){
   const it=(go,t,s)=>`<div class="it" data-go="${go}"><div class="m"><div class="n">${t}</div><div class="sub">${s}</div></div><span class="chev">›</span></div>`;
   return `<h1>Plus</h1>
   <div class="list">${it('io',NET?'Exporter':'Sauvegarder et partager',NET?'Tableurs, sauvegarde, valeurs de départ':'Exporter, importer, revenir à la base')}${it('hist','Historique',NET?'Qui a modifié quoi, et quand':D.historique.length+' modification(s), annuler')}</div>
-  ${NET?`<div class="grp">Accès</div><div class="list">${it('equipe','Associés et accès',MEMBRES.filter(m=>m.actif).length+' membre(s)'+(NET.owner?', code d\'invitation':''))}${it('compte','Mon compte',esc(NET.nom)+', code personnel, déconnexion')}</div>`:''}
+  ${NET?`<div class="grp">Accès</div><div class="list">${it('equipe','Équipe',MEMBRES.filter(m=>m.actif).length+' membre(s)'+(NET.owner?(MEMBRES.some(m=>m.attente)?', '+MEMBRES.filter(m=>m.attente).length+' demande(s) à accepter':', inviter'):''))}${it('compte','Mon compte',esc(NET.nom)+', mot de passe, déconnexion')}</div>`:''}
   <div class="grp">Réglages</div><div class="list">${it('charges','Équipe et charges','Salaires, loyer, charges fixes, paramètres')}${it('scen','Scénarios','Prudent, central, ambitieux côte à côte')}</div>
   <div class="grp">Informations</div><div class="list">${it('all','Tableau des allergènes','Les 14 allergènes, plat par plat')}${it('src','Sources et points à vérifier','D\'où vient chaque chiffre')}</div>`;
 }
@@ -785,7 +798,7 @@ document.addEventListener('drop',e=>{const d=e.target.closest&&e.target.closest(
 function route(){const h=decodeURIComponent(location.hash.slice(1));if(!h)return;const [t,id]=h.split('/');if(TABS.some(x=>x[0]===t))UI.tab=t;if(t==='carte'&&id)UI.plat=id;if(t==='plus'&&id)UI.view=id}
 
 // ---------- mode en ligne (Supabase) : comptes personnels, valeurs partagées, journal
-let NET=null;const PEND={edits:new Map()};let EDITS={},NAMES={},MEMBRES=[],HISTO=[],LATER=false,FLUSHING=false,FT=null;
+let NET=null;const PEND={edits:new Map()};let EDITS={},NAMES={},MEMBRES=[],INVITES=[],HISTO=[],LATER=false,FLUSHING=false,FT=null;
 function applyShared(){if(!BASE)return;D=clone(BASE);for(const k in EDITS){try{setP(D,k,clone(EDITS[k].v))}catch(_){}}D.historique=HISTO;_ctx=null}
 function softRender(){const a=document.activeElement;if(a&&a.closest&&a.closest('#view')&&(a.tagName==='INPUT'||a.tagName==='SELECT'||a.tagName==='TEXTAREA')&&a.type!=='range'){LATER=true;return}LATER=false;render()}
 document.addEventListener('focusout',()=>{if(LATER)setTimeout(()=>{if(LATER)softRender()},60)});
@@ -805,68 +818,88 @@ function whoLine(path){const e=NET&&EDITS[path];return e?`Modifié par ${e.nom||
 function drawWho(){const el=document.getElementById('who');if(!el||!NET||!NET.ch)return;const st=NET.ch.presenceState();const seen=new Map();Object.values(st).flat().forEach(p=>{if(p&&p.uid&&!seen.has(p.uid))seen.set(p.uid,p)});const list=[...seen.values()].sort((a,b)=>(b.uid===NET.uid)-(a.uid===NET.uid));
   el.innerHTML=list.slice(0,5).map(p=>{const me=p.uid===NET.uid,n=me?'Toi':(p.nom||'Associé');return `<span class="av ${me?'me':''}" title="${esc(n)} ${me?'es':'est'} connecté">${esc((p.nom||'?').slice(0,1).toUpperCase())}</span>`}).join('')+(list.length>1?`<span class="wl">${list.length} en ligne</span>`:'')}
 function gate(html){document.body.classList.add('gated');document.getElementById('view').innerHTML=`<div class="gate"><div class="mono big">LMF</div><div class="gt">Pilotage de la table</div>${html}</div>`}
-const idNorm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim().replace(/\s+/g,'.').replace(/[^a-z0-9._-]/g,'');
-const idMail=s=>idNorm(s)+'@'+(window.LMF_CFG&&LMF_CFG.domaine||'equipe.lmf-pilotage.app');
 const fv=id=>{const e=document.getElementById(id);return e?e.value:''};
 function gmsg(t){const m=document.getElementById('gmsg');if(m)m.textContent=t}
-function vLogin(){UI.auth='login';gate(`<p class="gm">Connecte-toi avec ton identifiant et ton code personnel.</p>
-  <input id="g_id" class="gin2" placeholder="Identifiant" autocomplete="username" autocapitalize="none" spellcheck="false">
-  <input id="g_pw" class="gin2" type="password" placeholder="Code personnel" autocomplete="current-password">
-  <button class="btn pri full" data-act="login">Se connecter</button><p class="gm err" id="gmsg" role="status"></p>
-  <p class="gm small">Première connexion ? <a href="#" data-act="toSignup">Créer mon accès</a></p>`)}
-function vSignup(){UI.auth='signup';gate(`<p class="gm">Crée ton accès. Il te faut le code d'invitation donné par Sacha.</p>
-  <input id="g_nom" class="gin2" placeholder="Prénom (visible par l'équipe)" autocomplete="given-name">
-  <input id="g_id" class="gin2" placeholder="Identifiant (ex. flo)" autocomplete="username" autocapitalize="none" spellcheck="false">
-  <input id="g_pw" class="gin2" type="password" placeholder="Code personnel (6 caractères minimum)" autocomplete="new-password">
-  <input id="g_inv" class="gin2" placeholder="Code d'invitation" autocomplete="off" autocapitalize="characters" spellcheck="false">
-  <button class="btn pri full" data-act="signup">Créer mon accès</button><p class="gm err" id="gmsg" role="status"></p>
-  <p class="gm small">Déjà un accès ? <a href="#" data-act="toLogin">Se connecter</a></p>`)}
-function vJoin(){gate(`<p class="gm">Ton compte existe mais n'est pas encore rattaché à l'équipe. Entre le code d'invitation.</p>
-  <input id="g_nom" class="gin2" placeholder="Prénom (visible par l'équipe)"><input id="g_inv" class="gin2" placeholder="Code d'invitation" autocapitalize="characters">
-  <button class="btn pri full" data-act="join">Rejoindre l'équipe</button><p class="gm err" id="gmsg" role="status"></p><p class="gm small"><a href="#" data-act="logout">Changer de compte</a></p>`)}
-ACT.toSignup=()=>vSignup();ACT.toLogin=()=>vLogin();
-ACT.login=async()=>{const id=idNorm(fv('g_id')),pw=fv('g_pw');if(!id||!pw){gmsg('Remplis les deux champs.');return}gmsg('Connexion…');
-  const r=await NET.sb.auth.signInWithPassword({email:idMail(id),password:pw});if(r.error){gmsg(/invalid/i.test(r.error.message)?'Identifiant ou code incorrect.':'Connexion impossible : '+r.error.message);return}enter()};
-ACT.signup=async()=>{const nom=fv('g_nom').trim(),id=idNorm(fv('g_id')),pw=fv('g_pw'),inv=fv('g_inv');
-  if(!nom||!id||!pw||!inv){gmsg('Remplis tous les champs.');return}if(id.length<3){gmsg('Identifiant : 3 caractères minimum (lettres, chiffres, point).');return}if(pw.length<6){gmsg('Code personnel : 6 caractères minimum.');return}
-  gmsg('Création…');const r=await NET.sb.auth.signUp({email:idMail(id),password:pw,options:{data:{nom}}});
-  if(r.error){gmsg(/already|registered|exists/i.test(r.error.message)?'Cet identifiant est déjà pris.':'Création impossible : '+r.error.message);return}
-  if(!r.data.session){const s=await NET.sb.auth.signInWithPassword({email:idMail(id),password:pw});if(s.error){gmsg('Compte créé, mais connexion impossible : '+s.error.message);return}}
-  const j=await NET.sb.rpc('rejoindre',{p_code:inv,p_identifiant:id,p_nom:nom});
-  if(j.error||j.data==='code'){gmsg(j.data==='code'?'Code d\'invitation incorrect. Ton compte est créé : reconnecte-toi avec le bon code.':'Erreur : '+j.error.message);if(j.data==='code')setTimeout(vJoin,1800);return}enter()};
-ACT.join=async()=>{const nom=fv('g_nom').trim(),inv=fv('g_inv');const u=(await NET.sb.auth.getUser()).data.user;if(!nom||!inv||!u){gmsg('Remplis les deux champs.');return}
-  const id=(u.email||'').split('@')[0];const j=await NET.sb.rpc('rejoindre',{p_code:inv,p_identifiant:id,p_nom:nom});if(j.error||j.data==='code'){gmsg(j.data==='code'?'Code d\'invitation incorrect.':'Erreur : '+j.error.message);return}enter()};
-ACT.logout=async()=>{try{if(NET.ch)await NET.sb.removeChannel(NET.ch);if(NET.chDb)await NET.sb.removeChannel(NET.chDb)}catch(_){}await NET.sb.auth.signOut();location.hash='';location.reload()};
-document.addEventListener('keydown',e=>{if(e.key!=='Enter'||!document.body.classList.contains('gated'))return;const b=document.querySelector('.gate .btn.pri');if(b){e.preventDefault();b.click()}});
-function vEquipe(){const ad=NET&&NET.owner;
-  return backPlus+`<h1>Équipe</h1><p class="lead">Chaque associé a son identifiant et son code personnel. Toutes les modifications sont signées dans l'historique.</p>
-  <div class="list">${MEMBRES.map(m=>`<div class="it" style="cursor:default"><div class="m"><div class="n">${esc(m.nom)}${m.user_id===NET.uid?' <span class="tag">toi</span>':''}${m.role==='admin'?' <span class="tag t-mod">admin</span>':''}${m.actif?'':' <span class="tag" style="color:var(--bad)">suspendu</span>'}</div><div class="sub">identifiant ${esc(m.identifiant)} · depuis le ${dateFR(m.cree_le)}</div></div>
-   ${ad&&m.user_id!==NET.uid?`<button class="btn sm" data-act="memToggle" data-u="${m.user_id}">${m.actif?'Suspendre':'Réactiver'}</button>`:''}</div>`).join('')}</div>
-  ${ad?`<h2>Code d'invitation</h2><div class="card"><p class="small muted" style="margin-top:0">Le code à donner à un nouvel associé pour sa première connexion. Le changer n'affecte pas les comptes déjà créés.</p><input id="newcode" type="text" class="wide" autocomplete="off" placeholder="Nouveau code (6 caractères minimum)" style="margin:4px 0 12px;text-transform:uppercase"><button class="btn pri full" data-act="setCode">Enregistrer le code</button></div>`:''}`}
+const isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const installed=()=>navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;
+function installCard(){if(installed()||!isIOS)return'';let off=false;try{off=sessionStorage.getItem('lmf-noinstall')}catch(_){}if(off)return'';
+  return `<div class="inst"><b>Installe l'appli sur ton iPhone</b><ol><li>Touche le bouton Partager <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg></li><li>Choisis « Sur l'écran d'accueil »</li><li>Ouvre l'icône LMF et connecte-toi</li></ol><a href="#" data-act="noInstall">Continuer dans Safari</a></div>`}
+ACT.noInstall=t=>{try{sessionStorage.setItem('lmf-noinstall','1')}catch(_){}const c=t.closest('.inst');if(c)c.remove()};
+function lastMail(){try{return localStorage.getItem('lmf-mail')||''}catch(_){return''}}
+function vLogin(){gate(`${installCard()}<form class="gform" data-auth="login">
+  <label for="g_mail">Adresse e-mail</label><input id="g_mail" name="email" type="email" class="gin2" autocomplete="username" autocapitalize="none" spellcheck="false" value="${esc(lastMail())}">
+  <label for="g_pw">Mot de passe</label><input id="g_pw" name="password" type="password" class="gin2" autocomplete="current-password">
+  <button type="submit" class="btn pri full">Se connecter</button></form><p class="gm err" id="gmsg" role="status"></p>
+  <button class="btn full" data-act="toSignup">Créer un compte</button>
+  <p class="gm small"><a href="#" data-act="forgot">Mot de passe oublié ?</a></p>`)}
+function vSignup(){gate(`<p class="gm">Créer mon compte</p><form class="gform" data-auth="signup">
+  <label for="g_nom">Prénom</label><input id="g_nom" name="given-name" class="gin2" autocomplete="given-name">
+  <label for="g_mail">Adresse e-mail</label><input id="g_mail" name="email" type="email" class="gin2" autocomplete="username" autocapitalize="none" spellcheck="false">
+  <label for="g_pw">Mot de passe (8 caractères minimum)</label><input id="g_pw" name="new-password" type="password" class="gin2" autocomplete="new-password" minlength="8">
+  <button type="submit" class="btn pri full">Créer mon compte</button></form><p class="gm err" id="gmsg" role="status"></p>
+  <p class="gm small">Déjà un compte ? <a href="#" data-act="toLogin">Se connecter</a></p>`)}
+function vWait(){gate(`<p class="gm"><b>Ta demande est envoyée.</b><br>Sacha doit l'accepter. Tu entreras ensuite automatiquement.</p>
+  <button class="btn pri full" data-act="recheck">Vérifier maintenant</button><p class="gm err" id="gmsg" role="status"></p><p class="gm small"><a href="#" data-act="logout">Changer de compte</a></p>`);
+  clearTimeout(NET.wt);NET.wt=setTimeout(()=>enter(true),12000)}
+ACT.recheck=()=>enter();ACT.toSignup=()=>vSignup();ACT.toLogin=()=>vLogin();
+ACT.forgot=()=>gmsg('Demande à Sacha : il te donne un mot de passe provisoire depuis l\'appli.');
+async function doLogin(){const mail=fv('g_mail').trim().toLowerCase(),pw=fv('g_pw');if(!mail||!pw){gmsg('Remplis les deux champs.');return}gmsg('Connexion…');
+  const r=await NET.sb.auth.signInWithPassword({email:mail,password:pw});if(r.error){gmsg(/invalid/i.test(r.error.message)?'E-mail ou mot de passe incorrect.':'Connexion impossible. Vérifie ta connexion internet.');return}
+  try{localStorage.setItem('lmf-mail',mail)}catch(_){}enter()}
+async function doSignup(){const nom=fv('g_nom').trim(),mail=fv('g_mail').trim().toLowerCase(),pw=fv('g_pw');
+  if(!nom||!mail||!pw){gmsg('Remplis les trois champs.');return}if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(mail)){gmsg('Adresse e-mail incorrecte.');return}if(pw.length<8){gmsg('Mot de passe : 8 caractères minimum.');return}
+  gmsg('Création…');const r=await NET.sb.auth.signUp({email:mail,password:pw,options:{data:{nom}}});
+  if(r.error){gmsg(/already|registered|exists/i.test(r.error.message)?'Un compte existe déjà avec cet e-mail : connecte-toi.':/password/i.test(r.error.message)?'Mot de passe refusé : choisis-en un plus long.':'Création impossible : '+r.error.message);return}
+  try{localStorage.setItem('lmf-mail',mail)}catch(_){}
+  if(!r.data.session){const s=await NET.sb.auth.signInWithPassword({email:mail,password:pw});if(s.error){gmsg('Compte créé, reconnecte-toi.');return}}enter()}
+document.addEventListener('submit',e=>{const f=e.target.closest('form[data-auth]');if(!f)return;e.preventDefault();(f.dataset.auth==='login'?doLogin:doSignup)()});
+ACT.logout=async()=>{clearTimeout(NET.wt);try{if(NET.ch)await NET.sb.removeChannel(NET.ch);if(NET.chDb&&NET.chDb!==1)await NET.sb.removeChannel(NET.chDb)}catch(_){}await NET.sb.auth.signOut();location.hash='';location.reload()};
+function vEquipe(){const ad=NET&&NET.owner,act=MEMBRES.filter(m=>!m.attente),att=MEMBRES.filter(m=>m.attente);
+  const row=(m,btns)=>`<div class="it" style="cursor:default;flex-wrap:wrap"><div class="m"><div class="n">${esc(m.nom)}${m.user_id===NET.uid?' <span class="tag">toi</span>':''}${m.role==='admin'?' <span class="tag t-mod">admin</span>':''}${!m.actif&&!m.attente?' <span class="tag" style="color:var(--bad)">suspendu</span>':''}</div><div class="sub">${esc(m.identifiant)}</div></div>${btns||''}</div>`;
+  return backPlus+`<h1>Équipe</h1>
+  ${ad&&att.length?`<h2>Demandes à accepter</h2><div class="list">${att.map(m=>row(m,`<div style="display:flex;gap:6px"><button class="btn sm pri" data-act="memOk" data-u="${m.user_id}">Accepter</button><button class="btn sm" data-act="memNo" data-u="${m.user_id}">Refuser</button></div>`)).join('')}</div>`:''}
+  <h2>Membres</h2><div class="list">${act.map(m=>row(m,ad&&m.user_id!==NET.uid?`<div style="display:flex;gap:6px"><button class="btn sm" data-act="memToggle" data-u="${m.user_id}">${m.actif?'Suspendre':'Réactiver'}</button><button class="btn sm" data-act="memPw" data-u="${m.user_id}">Mot de passe</button></div>`:'')).join('')}</div>
+  <p class="small muted" id="tmpw"></p>
+  ${ad?`<h2>Inviter</h2><div class="card"><p class="small muted" style="margin-top:0">Ajoute l'adresse d'un associé : il entrera directement en créant son compte. Sans invitation, sa demande arrive ici et tu l'acceptes.</p>
+   <input id="invmail" type="email" class="wide" placeholder="adresse@exemple.fr" autocapitalize="none" style="margin:4px 0 12px"><button class="btn pri full" data-act="invite">Inviter</button>
+   ${INVITES.length?`<div class="small" style="margin-top:12px">${INVITES.map(i=>`<div class="rowf"><div class="lab">${esc(i.email)}</div><button class="btn sm" data-act="uninvite" data-m="${esc(i.email)}">Retirer</button></div>`).join('')}</div>`:''}</div>
+   <h2>Partager l'appli</h2><button class="btn full" data-act="shareApp">Envoyer le lien</button>`:''}`}
 function vCompte(){const me=MEMBRES.find(m=>m.user_id===NET.uid)||{};
-  return backPlus+`<h1>Mon compte</h1><div class="card"><div class="rowf"><div class="lab">Prénom</div><div class="v">${esc(me.nom||'')}</div></div><div class="rowf"><div class="lab">Identifiant</div><div class="v">${esc(me.identifiant||'')}</div></div><div class="rowf"><div class="lab">Rôle</div><div class="v">${me.role==='admin'?'Administrateur':'Associé'}</div></div></div>
-  <h2>Changer mon code personnel</h2><div class="card"><input id="newpw" type="password" class="wide" autocomplete="new-password" placeholder="Nouveau code (6 caractères minimum)" style="margin-bottom:12px"><button class="btn full" data-act="setPw">Changer mon code</button></div>
+  return backPlus+`<h1>Mon compte</h1><div class="card"><div class="rowf"><div class="lab">Prénom</div><div class="v">${esc(me.nom||'')}</div></div><div class="rowf"><div class="lab">E-mail</div><div class="v" style="font-size:14px">${esc(me.identifiant||'')}</div></div><div class="rowf"><div class="lab">Rôle</div><div class="v">${me.role==='admin'?'Administrateur':'Associé'}</div></div></div>
+  <h2>Changer mon mot de passe</h2><div class="card"><input id="newpw" type="password" class="wide" autocomplete="new-password" placeholder="Nouveau (8 caractères minimum)" style="margin-bottom:12px"><button class="btn full" data-act="setPw">Changer</button></div>
   <button class="btn full" style="margin-top:16px" data-act="logout">Se déconnecter</button>`}
-ACT.setCode=async()=>{const v=fv('newcode');if(v.trim().length<6){toast('6 caractères minimum');return}const r=await NET.sb.rpc('changer_code_invitation',{p_code:v});toast(r.error?'Code non enregistré':'Code d\'invitation enregistré');if(!r.error){UI.view=null;render()}};
-ACT.setPw=async()=>{const v=fv('newpw');if(v.length<6){toast('6 caractères minimum');return}const r=await NET.sb.auth.updateUser({password:v});toast(r.error?'Code non changé : '+r.error.message:'Code personnel changé');if(!r.error){UI.view=null;render()}};
-ACT.memToggle=async(t)=>{const m=MEMBRES.find(x=>x.user_id===t.dataset.u);if(!m)return;const r=await NET.sb.rpc('gerer_membre',{p_user:m.user_id,p_actif:!m.actif,p_role:m.role});toast(r.error?'Action refusée':(m.actif?m.nom+' est suspendu':m.nom+' est réactivé'))};
+const rpcToast=async(fn,args,ok)=>{const r=await NET.sb.rpc(fn,args);toast(r.error?'Action refusée':ok);if(!r.error)await refreshTeam();return !r.error};
+ACT.memOk=t=>{const m=MEMBRES.find(x=>x.user_id===t.dataset.u);if(m)rpcToast('gerer_membre',{p_user:m.user_id,p_actif:true,p_role:m.role},m.nom+' a maintenant accès')};
+ACT.memNo=t=>rpcToast('refuser',{p_user:t.dataset.u},'Demande refusée');
+ACT.memToggle=t=>{const m=MEMBRES.find(x=>x.user_id===t.dataset.u);if(m)rpcToast('gerer_membre',{p_user:m.user_id,p_actif:!m.actif,p_role:m.role},m.actif?m.nom+' est suspendu':m.nom+' est réactivé')};
+ACT.memPw=async t=>{const m=MEMBRES.find(x=>x.user_id===t.dataset.u);if(!m)return;const a='abcdefghjkmnpqrstuvwxyz23456789',v=[...crypto.getRandomValues(new Uint8Array(10))].map(x=>a[x%a.length]).join('');
+  const r=await NET.sb.rpc('mot_de_passe_provisoire',{p_user:m.user_id,p_mdp:v});const el=document.getElementById('tmpw');if(r.error){toast('Action refusée');return}if(el)el.innerHTML=`Mot de passe provisoire de ${esc(m.nom)} : <b style="user-select:all">${v}</b>. Transmets-le, puis il le change dans Mon compte.`};
+ACT.invite=async()=>{const v=fv('invmail').trim().toLowerCase();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){toast('Adresse e-mail incorrecte');return}await rpcToast('inviter',{p_email:v},'Invitation enregistrée')};
+ACT.uninvite=t=>rpcToast('inviter',{p_email:t.dataset.m,p_retirer:true},'Invitation retirée');
+ACT.shareApp=async()=>{const url=location.origin+location.pathname,d={title:'Pilotage LMF',text:'L\'appli de pilotage LMF. Ouvre le lien dans Safari, ajoute-la à l\'écran d\'accueil, puis crée ton compte.',url};try{if(navigator.share)await navigator.share(d);else{await navigator.clipboard.writeText(url);toast('Lien copié')}}catch(_){}};
+ACT.setPw=async()=>{const v=fv('newpw');if(v.length<8){toast('8 caractères minimum');return}const r=await NET.sb.auth.updateUser({password:v});toast(r.error?'Mot de passe non changé':'Mot de passe changé');if(!r.error){UI.view=null;render()}};
+async function refreshTeam(){const [m,i]=await Promise.all([NET.sb.from('membres').select('*').order('cree_le'),NET.sb.from('invites').select('*').order('le')]);if(!m.error){MEMBRES=m.data;MEMBRES.forEach(x=>NAMES[x.user_id]=x.nom)}INVITES=i.data||[];const me=MEMBRES.find(x=>x.user_id===NET.uid);if(me&&!me.actif){location.reload();return}if(me)NET.owner=me.role==='admin';softRender()}
+function vAsk(){if(!NET||!NET.owner)return'';const n=MEMBRES.filter(m=>m.attente).length;return n?`<div class="alert w" style="margin-bottom:12px"><span class="ic">!</span><div><b>${n} demande(s) d'accès</b> à accepter. <a href="#" data-go="equipe">Voir</a></div></div>`:''}
 function vLast(){if(!NET)return'';const l=HISTO.filter(h=>h.chemin).slice(0,5);if(!l.length)return'';
   return `<h2>Dernières modifications</h2><div class="list">${l.map(h=>`<div class="it" data-go="hist"><div class="m"><div class="n" style="font-size:14.5px">${esc(h.libelle)}</div><div class="sub">${esc(h.nom||'Un associé')} · ${ago(h.quand)}</div></div><span class="chev">›</span></div>`).join('')}</div>`}
 function ago(t){const s=(Date.now()-new Date(t))/1000;if(s<60)return 'à l\'instant';if(s<3600)return 'il y a '+Math.round(s/60)+' min';if(s<86400)return 'il y a '+Math.round(s/3600)+' h';return new Date(t).toLocaleString('fr-FR',{dateStyle:'short',timeStyle:'short'})}
 const mapJ=x=>({id:x.id,quand:x.le,qui:x.par,nom:x.par_nom,chemin:x.chemin,libelle:x.libelle,avant:x.avant,apres:x.apres});
 async function loadAll(){const sb=NET.sb;const [b,v,j,m]=await Promise.all([sb.from('base').select('data,version').eq('id',1).maybeSingle(),sb.from('valeurs').select('*'),sb.from('journal').select('*').order('le',{ascending:false}).limit(1000),sb.from('membres').select('*').order('cree_le')]);
+  const iv=await sb.from('invites').select('*').order('le');INVITES=iv.data||[];
   const e=b.error||v.error||j.error||m.error;if(e)throw e;if(!b.data)throw new Error('base vide');
   BASE=b.data.data;EDITS={};(v.data||[]).forEach(x=>EDITS[x.chemin]={v:x.valeur,par:x.par,nom:x.par_nom,le:x.le});HISTO=(j.data||[]).map(mapJ);MEMBRES=m.data||[];MEMBRES.forEach(x=>NAMES[x.user_id]=x.nom)}
-async function enter(){gate('<p class="gm">Chargement…</p>');const u=(await NET.sb.auth.getUser()).data.user;if(!u){vLogin();return}NET.uid=u.id;
-  const me=await NET.sb.from('membres').select('*').eq('user_id',u.id).maybeSingle();if(me.error){gate('<p class="gm">Connexion au serveur impossible. Vérifie ta connexion puis recharge.</p>');return}
-  if(!me.data){vJoin();return}if(!me.data.actif){gate(`<p class="gm">Ton accès est suspendu. Vois avec Sacha.</p><p class="gm small"><a href="#" data-act="logout">Se déconnecter</a></p>`);return}
-  NET.nom=me.data.nom;NET.owner=me.data.role==='admin';
-  try{await loadAll()}catch(e){gate('<p class="gm">Les données n\'ont pas pu être chargées. Recharge la page.</p>');return}
+async function enter(quiet){if(!quiet)gate('<p class="gm">Chargement…</p>');const ses=(await NET.sb.auth.getSession()).data.session;if(!ses){vLogin();return}const u=ses.user;NET.uid=u.id;
+  let me=await NET.sb.from('membres').select('*').eq('user_id',u.id).maybeSingle();if(me.error){gate('<p class="gm">Connexion au serveur impossible.</p><button class="btn pri full" data-act="recheck">Réessayer</button>');return}
+  if(!me.data){const j=await NET.sb.rpc('rejoindre',{p_nom:(u.user_metadata&&u.user_metadata.nom)||''});if(j.error){gate('<p class="gm">Inscription impossible pour le moment.</p><button class="btn pri full" data-act="recheck">Réessayer</button>');return}me=await NET.sb.from('membres').select('*').eq('user_id',u.id).maybeSingle()}
+  const d=me.data;if(!d){vLogin();return}if(d.attente){vWait();return}if(!d.actif){gate(`<p class="gm">Ton accès est suspendu. Vois avec Sacha.</p><p class="gm small"><a href="#" data-act="logout">Se déconnecter</a></p>`);return}
+  clearTimeout(NET.wt);NET.nom=d.nom;NET.owner=d.role==='admin';
+  try{await loadAll()}catch(e){gate('<p class="gm">Les données n\'ont pas pu être chargées.</p><button class="btn pri full" data-act="recheck">Réessayer</button>');return}
   document.body.classList.remove('gated');applyShared();route();render();live()}
 async function live(){const sb=NET.sb;if(NET.chDb)return;NET.chDb=1;try{await sb.realtime.setAuth()}catch(_){}
   NET.chDb=sb.channel('donnees').on('postgres_changes',{event:'*',schema:'public',table:'valeurs'},p=>{if(p.eventType==='DELETE'){delete EDITS[p.old.chemin]}else{const x=p.new;EDITS[x.chemin]={v:x.valeur,par:x.par,nom:x.par_nom,le:x.le}}if(!FLUSHING&&!PEND.edits.size){applyShared();softRender()}})
    .on('postgres_changes',{event:'INSERT',schema:'public',table:'journal'},p=>{if(HISTO.some(h=>h.id===p.new.id))return;HISTO.unshift(mapJ(p.new));if(D)D.historique=HISTO;if(p.new.par!==NET.uid&&p.new.chemin)toast((p.new.par_nom||'Un associé')+' : '+p.new.libelle);if(UI.tab==='home'||UI.view==='hist')softRender()})
-   .on('postgres_changes',{event:'*',schema:'public',table:'membres'},async()=>{const m=await sb.from('membres').select('*').order('cree_le');if(!m.error){MEMBRES=m.data;MEMBRES.forEach(x=>NAMES[x.user_id]=x.nom);const me=MEMBRES.find(x=>x.user_id===NET.uid);if(me&&!me.actif){location.reload();return}if(me)NET.owner=me.role==='admin';if(UI.view==='equipe')softRender()}})
+   .on('postgres_changes',{event:'*',schema:'public',table:'membres'},p=>{if(NET.owner&&p.eventType==='INSERT'&&p.new.attente)toast(p.new.nom+' demande à rejoindre l\'équipe');refreshTeam()})
+   .on('postgres_changes',{event:'*',schema:'public',table:'invites'},()=>refreshTeam())
    .on('postgres_changes',{event:'*',schema:'public',table:'base'},async()=>{const b=await sb.from('base').select('data').eq('id',1).maybeSingle();if(b.data){BASE=b.data.data;applyShared();softRender();toast('Nouvelle version de l\'appli chargée')}})
    .subscribe();
   NET.ch=sb.channel('equipe',{config:{presence:{key:NET.uid}}});NET.ch.on('presence',{event:'sync'},drawWho).subscribe(s=>{if(s==='SUBSCRIBED')NET.ch.track({uid:NET.uid,nom:NET.nom})});
@@ -874,6 +907,7 @@ async function live(){const sb=NET.sb;if(NET.chDb)return;NET.chDb=1;try{await sb
 async function bootOnline(){const C=window.LMF_CFG;if(!C||!window.supabase){gate('<p class="gm">Configuration manquante.</p>');return}
   NET={sb:window.supabase.createClient(C.url,C.key,{auth:{persistSession:true,autoRefreshToken:true}}),uid:null,nom:'',owner:false,ro:false,dlcap:null};
   const s=(await NET.sb.auth.getSession()).data.session;if(s)enter();else vLogin()}
+if(ONLINE_BUILD&&'serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 async function boot(){
   if(ONLINE_BUILD){bootOnline();return}
   BASE=JSON.parse(document.getElementById('base').textContent);D=load();route();render();
